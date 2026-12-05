@@ -13,6 +13,8 @@ ourselves, and the software we rely on.
 
 * [Coloured metalibraries](/math/libraries/) — R. Mikhailov's lecture
   “Coloured metalibraries. The mind of space” (2016) and our recomputation of it
+* [Category theory](/math/category-theory/) — where to start and where to go next:
+  sites, papers, books from easy to hard, courses and video lectures
 * [The D₅ problem](/d5/) — is D₅(G) ⊆ γ₄(G) for every group
   (Kourovka notebook, Problem 20.84)? What is proved and what is computed, coverage maps, the paper draft
 
