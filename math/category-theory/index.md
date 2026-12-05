@@ -49,9 +49,9 @@ Theory, and papers on sheaves, toposes, higher categories and string diagrams.
 
 The applied line, the theory of co-design:
 
-* A. Censi. A Mathematical Theory of Co-Design (2015)
-* A. Censi. Uncertainty in monotone co-design problems (2017)
-* G. Zardini et al. Towards a Co-Design Framework for Future Mobility Systems (2019)
+* A. Censi. [A Mathematical Theory of Co-Design](https://arxiv.org/abs/1512.08055) (2015)
+* A. Censi. [Uncertainty in Monotone Co-Design Problems](https://arxiv.org/abs/1609.03103) (2017)
+* G. Zardini et al. [Towards a Co-Design Framework for Future Mobility Systems](https://arxiv.org/abs/1910.07714) (2019)
 
 ## Books
 
