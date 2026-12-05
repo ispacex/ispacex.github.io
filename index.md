@@ -31,5 +31,6 @@ The main tasks of the institute:
 * [Ship](/en/ship/)
 * [Mathematics](/math/)
   * [Coloured metalibraries](/math/libraries/) — R. Mikhailov's lecture and our recomputation
+  * [Category theory](/math/category-theory/) — where to start: books, courses, Russian translations
   * [The D₅ problem](/d5/) — Kourovka notebook, Problem 20.84
   * [ANUPQ: a correctness audit](/gap/) — the GAP package the D₅ computations rely on
