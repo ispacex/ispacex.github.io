@@ -31,3 +31,4 @@ The main tasks of the institute:
   * [Category theory](/math/category-theory/) — where to start: books, courses, Russian translations
   * [The D₅ problem](/d5/) — Kourovka notebook, Problem 20.84
   * [ANUPQ: a correctness audit](/gap/) — the GAP package the D₅ computations rely on
+  * [Research tools](/math/tools/) — wlr, a Wolfram Language interpreter in Rust, and what comes next
