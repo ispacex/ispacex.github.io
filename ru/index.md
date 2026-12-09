@@ -4,9 +4,7 @@ en: /
 description: "Синтез нового знания — и гуманитарного, и естественнонаучного, донесение культурного кода через произведения искусства и сохранение культурного наследия человечества (Pax culture)."
 ---
 
-# Inner space exploration institute
-
-![Banner of Peace](/900_pax_culture.jpg)
+![Banner of Peace](/900_pax_culture.jpg){: style="max-width: 420px; width: 100%;"}
 
 Основные задачи института:
 

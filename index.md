@@ -5,10 +5,7 @@ ru: /ru/
 description: "Synthesis of new knowledge in the humanities and the natural sciences, conveying the cultural code through works of art, and preservation of humanity's cultural heritage (Pax culture)."
 ---
 
-
-# Inner space exploration institute
-
-![Banner of Peace](/900_pax_culture.jpg)
+![Banner of Peace](/900_pax_culture.jpg){: style="max-width: 420px; width: 100%;"}
 
 The main tasks of the institute:
 
