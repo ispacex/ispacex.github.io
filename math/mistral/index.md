@@ -2,7 +2,7 @@
 title: "Mistral models on research mathematics: three case studies"
 lang: en
 ru: /ru/math/mistral/
-description: "Mistral OCR and Mistral Large 4 read a table of homotopy groups from a 2003 scan; Magistral tries three lemmas of a Lean formalization; Mistral Medium 3.5 adds two builtins to a Wolfram Language interpreter. Every result checked against an independent reference; failures included."
+description: "Mistral OCR and Mistral Large 4 read a table of homotopy groups from a 2003 scan; Mistral Medium 3.5 (also served as Magistral Medium) tries three lemmas of a Lean formalization and adds two builtins to a Wolfram Language interpreter. Every result checked against an independent reference; failures included."
 ---
 
 # Mistral models on research mathematics: three case studies
@@ -89,9 +89,9 @@ API use for this case: 4 OCR pages and 32 calls of mistral-large-4 (15 streams e
   79 % of the non-zero cells right once its format slips were undone.
 - Reasoning effort: the first call (default effort, pipeline A) and the first vision call
   (medium effort) each spent all 32,000 output tokens on reasoning and returned nothing; one more
-  medium-effort vision call was aborted. Medium effort did work for pipeline A on pages 67 and 80.
-  We switched vision to low effort; its successful answers took 2–3 minutes, and up to 11 minutes
-  for page 80. Two calls are too few to call this a rule.
+  medium-effort vision call was aborted. Medium effort worked for pipeline A on pages 67 and 80 and
+  failed on 68 and 81. We switched vision to low effort; its successful answers took 2–3 minutes,
+  and up to 9 and 11 minutes for pages 81 and 80. Two calls are too few to call this a rule.
 
 **Limitations.** One scan, four pages, three runs; no prompt tuning beyond the format
 description; images at 150 dpi only.
@@ -113,7 +113,7 @@ the model has not seen. Build errors or the failed reference cases go back to th
 
 The loops reported below are the third try for each builtin; the first two were lost to errors
 in our harness, not the model's (`runs/discarded/`, with a note on each): a parser that wanted
-code fences; for `ExtendedGCD`, a missing step that every new System` name needs (after which the
+code fences; for `ExtendedGCD`, a missing step that every new name in the ``System` `` context needs (after which the
 prompt says so); for `Residue`, a build reported as failed while it was still queued. One of these
 discarded `Residue` runs went further than the reported one: 14 of 15 checks at its second
 attempt (it also got `1/z^2` at infinity, which is 0).
