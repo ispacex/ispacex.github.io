@@ -19,9 +19,10 @@ Software we write for our own computations and publish openly.
   Mathematica 15 on real packages, among them N. Strickland's package on the homotopy
   groups of spheres, KnotTheory and Combinatorica. It also carries ports of Catlab.jl,
   AlgebraicPetri.jl and CellularSheaves.jl. Licence: MIT or Apache-2.0.
-* **ocwl** (*planned*): a second, independent Wolfram Language core, written in
-  OCaml 5 to a common specification, with native and WebAssembly builds. Both cores
-  are checked against one conformance suite. Open source from its first commit.
+* **[ocwl](https://gitlab.com/ispacex/ocwl)** (*experimental*): a second, independent
+  Wolfram Language core, written in OCaml 5 to a common specification, with native and
+  WebAssembly builds. Both cores are checked against one conformance suite. For now a
+  spike that measures what such a core costs. Licence: MIT or Apache-2.0.
 
 ## Compilers
 
