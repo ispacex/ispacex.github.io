@@ -23,6 +23,9 @@ ourselves, and the software we rely on.
 
 * [Research tools](/math/tools/) — wlr, a Wolfram Language interpreter in Rust
   (in development), and the tools we plan to publish next
+* [Mistral models on research mathematics](/math/mistral/) — three case studies: reading a table
+  of homotopy groups from a scan, two builtins for wlr, three Lean lemmas; every result checked
+  against an independent reference, failures included
 * [ANUPQ: a correctness audit](/gap/) — the GAP package for p-groups
   (`PqDescendants`, `PqPCover`, `PqStandardPresentation`) that the D₅ computations rely on:
   nine defects with a reproducer each, the fixes proposed upstream, differential checks
