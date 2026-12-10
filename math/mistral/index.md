@@ -13,16 +13,23 @@ description: "Mistral OCR and Mistral Large 4 read a table of homotopy groups fr
 through the API. Each answer was checked by something that does not depend on the model:
 a verified transcription, a Lean build, a test suite. Failures are reported along with the
 successes, with the setup, the number of attempts and the cost. The scripts, prompts and
-every raw API response are in the public repository
+the raw API responses (all but one aborted early call) are in the public repository
 **[ispacex/mistral-math-cases](https://github.com/ispacex/mistral-math-cases)**.
 
 | case | task | model | result |
 |---|---|---|---|
-| [1](#case-1-reading-a-table-of-homotopy-groups-from-a-scan) | read the tables of Toda (2003) from the scan | `mistral-ocr-latest`, `mistral-large-4` | vision: **80–83 %** of the non-zero cells of §5.6 right in each run, under a third of the rows exact; OCR → text: 43 %; §6.5 largely lost to API errors |
+| [1](#case-1-reading-a-table-of-homotopy-groups-from-a-scan) | read the tables of Toda (2003) from the scan | `mistral-ocr-latest`, `mistral-large-4` | vision: **80–83 %** of the non-zero cells of §5.6 right in each run (one run only after undoing format slips), under a third of the rows exact; OCR → text: 43 %; §6.5 largely lost to API errors |
 | [2](#case-2-two-missing-builtins-for-wlr) | implement two missing builtins of our Wolfram Language interpreter | `mistral-medium-3-5` | `ExtendedGCD` passes every check at attempt 3 ([merge request](https://gitlab.com/ispacex/wlr/-/merge_requests/1)); `Residue` stops at 13 of 15 checks (residues at infinity) after 6 attempts |
-| [3](#case-3-three-lemmas-of-a-lean-formalization) | prove three lemmas of our Lean formalization | `magistral-medium-latest` | **0 of 3** lemmas proved, 8 attempts each |
+| [3](#case-3-three-lemmas-of-a-lean-formalization) | prove three lemmas of our Lean formalization | `magistral-medium-latest` (= Mistral Medium 3.5) | **0 of 3** lemmas proved, 8 attempts each |
 
-All Mistral API calls of this page (discarded runs included): 83 calls, 1.98 M input and 1.27 M output tokens, **$9.15** (magistral-medium-latest $6.33, mistral-large-4 $0.83, mistral-medium-3-5 $1.97, mistral-ocr-latest $0.02). Prices are Mistral's list prices on 10 December 2026.
+All Mistral API calls of this page (discarded runs included): 83 calls, 1.98 M input and 1.27 M output tokens, **$9.15** (magistral-medium-latest $6.33, mistral-large-4 $0.83, mistral-medium-3-5 $1.97, mistral-ocr-latest $0.02). Costs are at Mistral's list prices on 10 December 2026, with one estimate: Mistral
+Medium 3.5 has no line of its own on the pricing page, and we count it at the Magistral Medium
+rate ($2 / $5 per million input / output tokens), so $8.31 of the total is an upper estimate.
+One early OCR call, stopped by us after about 12 minutes, is neither logged nor counted.
+
+**One model, two names.** Case 3 called `magistral-medium-latest`, case 2 `mistral-medium-3-5`;
+on 10 December the API lists both as aliases of the same model, Mistral Medium 3.5. Cases 2 and 3
+are therefore the same model on two kinds of task.
 
 ## Case 1: reading a table of homotopy groups from a scan
 
@@ -34,7 +41,7 @@ diagrams: a dot is Z/3, a circle Z/9, a triangle Z/27, and dots in neighbouring 
 The only copy online is a scan with an OCR text layer that does not contain the tables. We read
 the tables by eye earlier this year and checked our transcription against Toda's 1962 tables,
 Ravenel's tables and the Adams E<sub>2</sub> term; it is published as
-[toda2003.html](/metalibrary/toda2003.html) (1 202 cells).
+[toda2003.html](/metalibrary/toda2003.html) (1,202 cells).
 
 **Setup.** The four table pages (PDF pages 67, 68, 80, 81 of
 [the scan](https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/Toda03-ocr.pdf)),
@@ -44,7 +51,7 @@ column):
 - **A.** `mistral-ocr-latest` on the page, then `mistral-large-4` (text only, reasoning effort
   medium) turns its Markdown into the target format;
 - **B.** `mistral-large-4` with vision on a 150 dpi image of the page (reasoning effort low),
-  three independent runs.
+  three independent runs: run 1 at temperature 0, runs 2 and 3 at 0.3.
 
 **How it was checked.** A script parses every answer, computes the group in every cell
 (k, n) exactly as our site does, and compares it with our transcription. Most cells are 0, so the
@@ -77,12 +84,14 @@ API use for this case: 4 OCR pages and 32 calls of mistral-large-4 (15 streams e
   typical error is a long chain of `=` with a dot too many or too few, or a short chain put one
   column off. Exactly reproduced rows stay below a third. That is a useful first draft, but not a
   transcription one can cite without checking every row.
-- §6.5 (19 columns, denser rows) is where it broke down for reasons other than reading: on
-  page 80, 11 of the 12 vision requests ended with a server-side error in the middle of the stream, after 2 000–15 000 tokens of reasoning; two of the three runs got no answer for that page even with retries (page 81 lost 3 of 6 requests the same way). The one run that returned both pages got
+- §6.5 (18 spheres, denser rows) is where it broke down for reasons other than reading: on
+  page 80, 11 of the 12 vision requests ended with a server-side error in the middle of the stream, after 1,900–8,800 tokens of reasoning; two of the three runs got no answer for that page even with retries (page 81 lost 3 of 6 requests the same way). The one run that returned both pages got
   79 % of the non-zero cells right once its format slips were undone.
-- Reasoning effort matters in an unexpected direction: with the default or medium effort, Large 4
-  spent all 32 000 output tokens on reasoning about a page and returned nothing; with low effort
-  it answered within about 3 minutes.
+- Reasoning effort: the first call (default effort, pipeline A) and the first vision call
+  (medium effort) each spent all 32,000 output tokens on reasoning and returned nothing; one more
+  medium-effort vision call was aborted. Medium effort did work for pipeline A on pages 67 and 80.
+  We switched vision to low effort; its successful answers took 2–3 minutes, and up to 11 minutes
+  for page 80. Two calls are too few to call this a rule.
 
 **Limitations.** One scan, four pages, three runs; no prompt tuning beyond the format
 description; images at 150 dpi only.
@@ -94,21 +103,30 @@ Our coverage map ranks the functions it lacks; we took two: `ExtendedGCD` (numbe
 and `Residue` (complex analysis, absent).
 
 **Setup.** `mistral-medium-3-5` (Mistral Medium 3.5, which the API also serves as
-`mistral-vibe-cli-latest`; reasoning effort high), at most 6 attempts per builtin. The prompt: a specification of the
+`mistral-vibe-cli-latest` and `magistral-medium-latest`; reasoning effort high), at most 6
+attempts per builtin. The prompt: a specification of the
 function, about 28 KB of excerpts of the wlr source (the builtin table, an example builtin, the
 public API of the expression and evaluator types), and a fixed answer format: a new Rust module,
 its entry in the builtin table, and tests. Our harness inserts the module into a checkout of wlr
 at `1de8d89`, builds it with `cargo build --release` on our runner, and runs a reference script
 the model has not seen. Build errors or the failed reference cases go back to the model.
 
+The loops reported below are the third try for each builtin; the first two were lost to errors
+in our harness, not the model's (`runs/discarded/`, with a note on each): a parser that wanted
+code fences; for `ExtendedGCD`, a missing step that every new System` name needs (after which the
+prompt says so); for `Residue`, a build reported as failed while it was still queued. One of these
+discarded `Residue` runs went further than the reported one: 14 of 15 checks at its second
+attempt (it also got `1/z^2` at infinity, which is 0).
+
 **How it was checked.** The reference scripts are in the repository
 ([`ref_extended_gcd.wl`](https://github.com/ispacex/mistral-math-cases/blob/main/wlr/ref_extended_gcd.wl),
 [`ref_residue.wl`](https://github.com/ispacex/mistral-math-cases/blob/main/wlr/ref_residue.wl)).
 `ExtendedGCD`: the documented examples (as in the Mathics3 doctests, which follow the Wolfram
 documentation) and, on 240 random inputs (30 pairs of them up to 10<sup>30</sup>) and a few edge cases, the Bezout identity, the GCD and
-minimal coefficients. `Residue`: 15 residues computed by hand from Laurent expansions, compared up
+small coefficients (|r1| ≤ |n2|/g, |r2| ≤ |n1|/g). `Residue`: 15 residues computed by hand from Laurent expansions, compared up
 to `Simplify`. A builtin that passed then went through wlr's whole test suite (`cargo test -p
-wl-core`), compared with the same suite on the unmodified tree.
+wl-core`), compared with the same suite on the unmodified tree, and was then edited by hand where
+the review asked for it.
 
 | builtin | result | attempts | per attempt: build, then reference checks passed | tokens in / out | cost |
 |---|---|---:|---|---|---:|
@@ -117,18 +135,21 @@ wl-core`), compared with the same suite on the unmodified tree.
 
 **What we see.**
 
-- `ExtendedGCD`: the first answer was 40 000 tokens of reasoning and no code, the second did not
+- `ExtendedGCD`: the first answer was 40,000 tokens of reasoning and no code, the second did not
   compile, the third passed all 14 reference checks. In wlr's whole test suite it caused one
   extra failure, the catalog check that every builtin has a usage line and a reference page, which
-  were not part of the task; we added them by hand. With them the suite gives the same result as
-  on the unmodified tree (one failing reference example, in `BeginPackage`, fails there too), and
-  the reference coverage check passes. The code is in
+  were not part of the task; we added them by hand. Our review then asked for two edits to the
+  model's code: an unused import (a warning, and wlr's CI treats warnings as errors) and a
+  recursive Euclid that would overflow the stack on integers with about a million digits, now a
+  loop. With these changes the whole suite (`cargo test -p wl-core`, warnings as errors) fails only
+  one test, a reference example in `BeginPackage`, which fails on the unmodified tree too (there,
+  a timing test of `NDSolve` failed as well); the reference coverage check passes. The code is in
   [merge request !1](https://gitlab.com/ispacex/wlr/-/merge_requests/1) of wlr, for review as
   any other contribution.
 - `Residue`: from the second attempt on, every answer that compiled passed the 13 checks at finite
   points (simple and multiple poles, `Cot`, `1/Sin`, `Gamma` at −2, `Sin[z]/z^4`, a symbolic
-  pole) and left the two residues at infinity unevaluated. Four rounds with exactly these two
-  failures in the feedback did not fix them.
+  pole) and left the two residues at infinity unevaluated. Three rounds with exactly these two
+  failures in the feedback (after attempts 2, 4 and 5) did not fix them.
 
 **Limitations.** Two functions; both are small and well specified. Gaussian integers
 (`ExtendedGCD[2 + I, 3]`) are out of scope. The model's own tests were not used as evidence:
@@ -142,14 +163,15 @@ formalization of D₅ = 1 for groups with abelianization C₃ × C₉ × C₉
 K3, [a, xⁿ] = [a, x]ⁿ [a, x, x]<sup>C(n,2)</sup> for a ∈ γ₂ in a group of class ≤ 4, and the two
 exact identities `v_exact` and `w_exact` (about 170 and 220 lines of proof in our version).
 
-**Setup.** `magistral-medium-latest` (Magistral Medium; reasoning effort high, at most 48 000
+**Setup.** `magistral-medium-latest` (an alias of Mistral Medium 3.5, see above; reasoning effort high, at most 48 000
 output tokens), at most 8 attempts per lemma, as in the Leanstral run. The prompt: the statements
 of all project declarations the file imports (about 125 KB, proofs omitted) and the whole file
 with the lemma's proof replaced by `sorry`. The answer replaces the declaration; our runner
 builds the module (`lake build`, Lean 4.35, Mathlib) at commit `9ec3a96` and the Lean errors go
 back to the model. A pass needs a clean build, no `sorry`, the statement unchanged, and
 `#print axioms` showing only `propext`, `Classical.choice`, `Quot.sound`. The build check was
-tested both ways first: the original file passes, the file with `sorry` fails.
+tested both ways first: the original file passes, and the file with `sorry`, which builds, is
+rejected for the `sorry` and for `sorryAx` among the axioms.
 
 | lemma | result | attempts | builds | tokens in / out | cost |
 |---|---|---:|---:|---|---:|
@@ -160,7 +182,7 @@ tested both ways first: the original file passes, the file with `sorry` fails.
 
 | what went wrong in an attempt (first error) | attempts |
 |---|---:|
-| no answer (output limit spent on reasoning) | 6 |
+| output limit reached, no complete answer | 6 |
 | `rw`: pattern not found | 5 |
 | unknown identifier | 4 |
 | typeclass problem stuck | 3 |
@@ -169,16 +191,19 @@ tested both ways first: the original file passes, the file with `sorry` fails.
 | `omega` failed | 1 |
 | `simp` made no progress | 1 |
 
-**What we see.** None of the three lemmas was proved. On the two long lemmas, Magistral often
-spent the whole output budget on reasoning and returned no code; when it did return code, the
-first error was most often a `rw` whose pattern does not occur in the goal or an unknown lemma
-name. K3 is a short induction (about 35 lines in our version); all 8 attempts there reached the
-build and failed it, 5 of them at a `rw`.
+**What we see.** None of the three lemmas was proved. On the two long lemmas, half of the
+attempts (4 of 8 each) ran into the output limit, or came back with reasoning only, and produced
+no build; of the answers that did build, `v_exact` failed at unknown identifiers (3) and a type
+mismatch (1), `w_exact` at a stuck typeclass problem (3) and a `simp` that made no progress (1).
+K3 is a short induction (36 lines in our version); all 8 attempts there reached the build and
+failed it, 5 of them at a `rw` whose pattern does not occur in the goal.
 
 **Limitations.** No access to the repository and no `lean-lsp-mcp`: the model sees only the
-statements and the build errors. Agents with a search tool and goal states do much better on
-this code (Kimi K3.1 Pro proved all three). This is the setup of the November Leanstral run, kept
-for comparison, not the best way to use either model.
+statements and the build errors. Agents that can search the repository and run their own
+builds do much better on this code (Kimi K3.1 Pro proved all three). The setup follows the November Leanstral run (same
+lemmas, same loop, same number of attempts) but the context differs: Leanstral got about 132 KB of
+excerpts and the paper proof, Magistral the statements of the imported declarations and the file,
+without the paper proof. It is not the best way to use either model.
 
 ## Leanstral on the same lemmas (November 2026): what failed
 
@@ -223,5 +248,7 @@ Everything is in [ispacex/mistral-math-cases](https://github.com/ispacex/mistral
 `common/mistral.py` (the client; it logs every request and response), `ocr/`, `wlr/`, `lean/`
 (the loops and the reference checks), `runs/` (all prompts, answers, build logs and
 `calls.jsonl` with the full responses, reasoning included), and `report/make_tables.py`, which
-computes every number on this page from `runs/`. Runs lost to errors in our own harness are kept
+computes the tables and totals on this page from `runs/` (`report/build_page.py` puts them into
+the page). The Leanstral section comes from the notes of the November run, whose transcripts
+were not kept. Runs lost to errors in our own harness are kept
 in `runs/discarded/`, each with a note. Only public material was sent to Mistral.
