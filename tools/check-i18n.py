@@ -110,6 +110,10 @@ SOURCE = re.compile(r'^source:\s*(\S+)\s*$', re.M)
 # Английская пара, написанная руками. Не перевод — сличать построчно нечего:
 # ссылок, помет и полужирных у неё столько, сколько нужно ей самой.
 BYHAND = re.compile(r'^byhand:\s*true\s*$', re.M)
+# Английская пара, которую собирает свой конвейер, а не перевод: у «Тантралоки»
+# это авторский английский, перенесённый tools/trika/build-ta.py. Сличать её с
+# русской страницей построчно так же нечего — тексты у них разные по праву.
+BUILT = re.compile(r'^built:\s*(\S+)\s*$', re.M)
 RU = re.compile(r'^ru:\s*(\S+)\s*$', re.M)
 # Строка front matter. Front matter на этом сайте плоский: продолжений и
 # вложенности не бывает ни на одной странице.
@@ -119,7 +123,7 @@ FMLINE = re.compile(r'^([A-Za-z_][\w-]*):\s*(.*)$')
 # страницам, у которых своего текста нет. Сличать их с исходником нечего — там
 # их и не было. Всё остальное, `search` в том числе, — своё у страницы и
 # обязано доехать.
-MINE = ('title', 'lang', 'ru', 'source', 'byhand')
+MINE = ('title', 'lang', 'ru', 'source', 'byhand', 'built')
 # Проза: переводится, а не переносится. Сличается наличием.
 PROSE = ('description',)
 TITLE = re.compile(r'^title:\s*"?(.*?)"?\s*$', re.M)
@@ -235,6 +239,7 @@ def main():
 
     lost_pages, missing, tts_bad, mark_bad, mark_soft, markup_bad = [], [], [], [], [], []
     stubs, stub_bad, ru_title, byhand, fm_bad, link_bad = [], [], [], [], [], []
+    built = []
     shifted, frame_bad = [], []
     in_markup = 0
     for en_rel, ru_path in rows:
@@ -262,6 +267,10 @@ def main():
         # уцелело от исходника при переводе, и к ней неприменимы все до одной.
         if BYHAND.search(en[:en.index('---', 4)] if '---' in en[4:] else en):
             byhand.append(en_rel)
+            continue
+        head = en[:en.index('---', 4)] if '---' in en[4:] else en
+        if BUILT.search(head):
+            built.append(en_rel)
             continue
 
         # Страница-заместитель: текста нет, есть две ссылки, и обе обязаны быть
@@ -365,7 +374,8 @@ def main():
             lost_pages.append((en_rel, len(prose)))
 
     print('страниц переведено: %d, из них со ссылкой на подлинник: %d, '
-          'написано руками: %d' % (len(rows), len(stubs), len(byhand)))
+          'написано руками: %d, собрано своим конвейером: %d'
+          % (len(rows), len(stubs), len(byhand), len(built)))
 
     print('\nу заместителя порвана ссылка: %d' % len(stub_bad))
     for rel, why in stub_bad[:20]:

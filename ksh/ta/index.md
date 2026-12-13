@@ -1,5 +1,5 @@
 ---
-title: "Тантралока: санскрит целиком, с поиском по строфам"
+title: "Тантралока: санскрит и перевод целиком, с поиском по строфам"
 ---
 
 <p class="pv-crumbs nosearch" markdown="1">[КШ](/ksh/) · [Словарь терминов](/ksh/ta/glossary/) · [Писания Трики](/ksh/scriptures/) · [Поиск по сайту](/search/) · [Тантралока у источника](https://www.sanskrit-trikashaivism.com/ru/node/581)</p>
@@ -10,16 +10,17 @@ title: "Тантралока: санскрит целиком, с поиском
 обширный труд традиции: **37 глав, 5 849 строф**, больше половины всего
 [собрания писаний](/ksh/scriptures/) по объёму.
 
-Это местная копия — ради того, чтобы строфу можно было найти по любому слову и
-сослаться на неё по номеру. Первые **16 глав (3 988 строф)** лежат здесь
-целиком: деванагари, транслитерация и русский перевод при каждой строфе.
-Остальные — одной транслитерацией.
+Это местная копия — ради того, чтобы строфу можно было найти по любому слову,
+сослаться на неё по номеру и прочитать текст без помех. При каждой строфе
+стоят деванагари, транслитерация и перевод. Первые **16 глав (3 988 строф)** —
+с русским переводом; у глав 17–37 перевод английский: по-русски их у автора
+пока нет, а по-английски переведена вся «Тантралока».
 
 Перевод и весь санскритский аппарат принадлежат **[Габриэлю
 Pradīpaka](https://www.sanskrit-trikashaivism.com/)** и перенесены с его сайта
-без изменений: ни строки перевода здесь не сделано нами. По-русски у него
-готовы главы 1–16, и работа продолжается — главы 17–37 читаются пока только
-по-английски, и от каждой из них стоит ссылка туда.
+без изменений: ни строки перевода здесь не сделано нами. От каждой главы стоит
+ссылка на неё же у источника. Тот же текст целиком по-английски —
+[на английской странице](/en/ksh/ta/).
 
 ## Найти строфу
 
@@ -29,8 +30,8 @@ Pradīpaka](https://www.sanskrit-trikashaivism.com/)** и перенесены �
 
 <ul id="results"></ul>
 
-<p class="ta-hint nosearch"><em>Ищет по всем 5 849 строфам и по переводу первых
-16 глав; находка ведёт прямо к строфе или к её переводу, а не в начало главы.
+<p class="ta-hint nosearch"><em>Ищет по всем 5 849 строфам и по переводу при
+них; находка ведёт прямо к строфе или к её переводу, а не в начало главы.
 Искать можно и по-русски, и в транслитерации, и деванагари. Ни диакритика, ни
 письменность не важны: «srngara» найдёт śṛṅgāra, «matrka» — mātṛkā, а
 «шактипата» — śaktipāta. Несколько слов —
@@ -57,34 +58,34 @@ Pradīpaka](https://www.sanskrit-trikashaivism.com/)** и перенесены �
 | [14](/ksh/ta/ch14/) | [Dīkṣopakramaṇam](/ksh/ta/ch14/) | 46 | деванагари, IAST, русский | [русский](https://www.sanskrit-trikashaivism.com/ru/node/878) |
 | [15](/ksh/ta/ch15/) | [Dīkṣā sāmayī](/ksh/ta/ch15/) | 615 | деванагари, IAST, русский | [русский](https://www.sanskrit-trikashaivism.com/ru/node/879) |
 | [16](/ksh/ta/ch16/) | [Pautrikavidhiḥ](/ksh/ta/ch16/) | 311 | деванагари, IAST, русский | [русский](https://www.sanskrit-trikashaivism.com/ru/node/883) |
-| [17](/ksh/ta/ch17/) | [Prameyaprakriyā](/ksh/ta/ch17/) | 122 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/885) |
-| [18](/ksh/ta/ch18/) | [Sūkṣmā dīkṣā](/ksh/ta/ch18/) | 11 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/886) |
-| [19](/ksh/ta/ch19/) | [Sadyaḥsamutkrama](/ksh/ta/ch19/) | 56 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/887) |
-| [20](/ksh/ta/ch20/) | [Tulādīkṣā](/ksh/ta/ch20/) | 15 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/888) |
-| [21](/ksh/ta/ch21/) | [Pārokṣī](/ksh/ta/ch21/) | 61 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/889) |
-| [22](/ksh/ta/ch22/) | [Liṅgoddhāraḥ](/ksh/ta/ch22/) | 48 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/890) |
-| [23](/ksh/ta/ch23/) | [Abhiṣecanam](/ksh/ta/ch23/) | 103 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/891) |
-| [24](/ksh/ta/ch24/) | [Antyeṣṭiḥ](/ksh/ta/ch24/) | 24 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/892) |
-| [25](/ksh/ta/ch25/) | [Śrāddhakḷptiḥ](/ksh/ta/ch25/) | 29 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/893) |
-| [26](/ksh/ta/ch26/) | [Śeṣavṛttinirūpaṇam](/ksh/ta/ch26/) | 76 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/894) |
-| [27](/ksh/ta/ch27/) | [Liṅgārcā](/ksh/ta/ch27/) | 59 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/895) |
-| [28](/ksh/ta/ch28/) | [Bahubhitparvapavitrādi nimittajam](/ksh/ta/ch28/) | 434 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/896) |
-| [29](/ksh/ta/ch29/) | [Rahasyacaryā](/ksh/ta/ch29/) | 291 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/899) |
-| [30](/ksh/ta/ch30/) | [Mantraughaḥ](/ksh/ta/ch30/) | 123 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/901) |
-| [31](/ksh/ta/ch31/) | [Maṇḍalam](/ksh/ta/ch31/) | 163 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/902) |
-| [32](/ksh/ta/ch32/) | [Mudrikāvidhiḥ](/ksh/ta/ch32/) | 67 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/903) |
-| [33](/ksh/ta/ch33/) | [Ekīkāraḥ](/ksh/ta/ch33/) | 32 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/904) |
-| [34](/ksh/ta/ch34/) | [Svasvarūpe praveśaḥ](/ksh/ta/ch34/) | 3 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/905) |
-| [35](/ksh/ta/ch35/) | [Śāstramelanam](/ksh/ta/ch35/) | 44 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/906) |
-| [36](/ksh/ta/ch36/) | [Āyātikathanam](/ksh/ta/ch36/) | 15 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/907) |
-| [37](/ksh/ta/ch37/) | [Śāstropādeyatvanirūpaṇam](/ksh/ta/ch37/) | 85 | IAST | [английский](https://www.sanskrit-trikashaivism.com/en/node/908) |
+| [17](/ksh/ta/ch17/) | [Prameyaprakriyā](/ksh/ta/ch17/) | 122 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/885) |
+| [18](/ksh/ta/ch18/) | [Sūkṣmā dīkṣā](/ksh/ta/ch18/) | 11 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/886) |
+| [19](/ksh/ta/ch19/) | [Sadyaḥsamutkrama](/ksh/ta/ch19/) | 56 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/887) |
+| [20](/ksh/ta/ch20/) | [Tulādīkṣā](/ksh/ta/ch20/) | 15 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/888) |
+| [21](/ksh/ta/ch21/) | [Pārokṣī](/ksh/ta/ch21/) | 61 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/889) |
+| [22](/ksh/ta/ch22/) | [Liṅgoddhāraḥ](/ksh/ta/ch22/) | 48 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/890) |
+| [23](/ksh/ta/ch23/) | [Abhiṣecanam](/ksh/ta/ch23/) | 103 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/891) |
+| [24](/ksh/ta/ch24/) | [Antyeṣṭiḥ](/ksh/ta/ch24/) | 24 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/892) |
+| [25](/ksh/ta/ch25/) | [Śrāddhakḷptiḥ](/ksh/ta/ch25/) | 29 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/893) |
+| [26](/ksh/ta/ch26/) | [Śeṣavṛttinirūpaṇam](/ksh/ta/ch26/) | 76 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/894) |
+| [27](/ksh/ta/ch27/) | [Liṅgārcā](/ksh/ta/ch27/) | 59 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/895) |
+| [28](/ksh/ta/ch28/) | [Bahubhitparvapavitrādi nimittajam](/ksh/ta/ch28/) | 434 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/896) |
+| [29](/ksh/ta/ch29/) | [Rahasyacaryā](/ksh/ta/ch29/) | 291 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/899) |
+| [30](/ksh/ta/ch30/) | [Mantraughaḥ](/ksh/ta/ch30/) | 123 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/901) |
+| [31](/ksh/ta/ch31/) | [Maṇḍalam](/ksh/ta/ch31/) | 163 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/902) |
+| [32](/ksh/ta/ch32/) | [Mudrikāvidhiḥ](/ksh/ta/ch32/) | 67 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/903) |
+| [33](/ksh/ta/ch33/) | [Ekīkāraḥ](/ksh/ta/ch33/) | 32 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/904) |
+| [34](/ksh/ta/ch34/) | [Svasvarūpe praveśaḥ](/ksh/ta/ch34/) | 3 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/905) |
+| [35](/ksh/ta/ch35/) | [Śāstramelanam](/ksh/ta/ch35/) | 44 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/906) |
+| [36](/ksh/ta/ch36/) | [Āyātikathanam](/ksh/ta/ch36/) | 15 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/907) |
+| [37](/ksh/ta/ch37/) | [Śāstropādeyatvanirūpaṇam](/ksh/ta/ch37/) | 85 | деванагари, IAST, английский | [английский](https://www.sanskrit-trikashaivism.com/en/node/908) |
 
 ## Как читать эти страницы
 
-У глав 1–16 при каждой строфе стоит <span class="pv-sa">деванагари</span>, под
+При каждой строфе стоит <span class="pv-sa">деванагари</span>, под
 ним *та же строфа в транслитерации IAST*, а следом — перевод. В переводе
 санскритское слово стоит <ruby>подстрочником<rp> (</rp><rt>saṁskṛta</rt><rp>)</rp></ruby>
-над своим русским, а не скобкой в строке: скобка через каждое второе слово рвала
+над своим русским (или английским), а не скобкой в строке: скобка через каждое второе слово рвала
 фразу. Скобки при этом никуда не делись — они видны при копировании и в поиске.
 
 Слово, у которого есть статья в **[словаре терминов](/ksh/ta/glossary/)**, —
@@ -102,8 +103,10 @@ Pradīpaka](https://www.sanskrit-trikashaivism.com/)** и перенесены �
 Транслитерация взята из собрания `Trika_Scriptures_IAST_transliteration` — оно
 снято с «IAST only»-версий сайта
 [sanskrit-trikashaivism.com](https://www.sanskrit-trikashaivism.com/en/node/696)
-и содержит один санскрит. Деванагари и русский перевод перенесены со страниц
-того же сайта без изменений; их автор — **Габриэль Pradīpaka**. Что в собрании
+и содержит один санскрит. Деванагари, русский и английский перевод перенесены
+со страниц того же сайта без изменений; их автор — **Габриэль Pradīpaka**.
+Служебные пометки источника о ходе работы («Untranslated yet» над уже
+переведённой строфой и подобные) не перенесены: это новости сайта, а не текст. Что в собрании
 есть и чего нет по-русски — на странице [«Писания Трики»](/ksh/scriptures/).
 
 В санскрит внесена одна правка, и она из тех, что видны только при сверке: у
@@ -130,8 +133,8 @@ Pradīpaka](https://www.sanskrit-trikashaivism.com/)** и перенесены �
 /* Тот же движок, что и у поиска по сайту, только указатель один — строфы
    «Тантралоки». Раздел в выдаче не повторяем: он тут у всех один.
 
-   defer — карта слов весит под мегабайт: 5849 строф санскрита плюс перевод
-   первых шестнадцати глав. Тому, кто зашёл посмотреть оглавление, везти её
+   defer — карта слов весит не один мегабайт: 5849 строф санскрита плюс
+   перевод при них. Тому, кто зашёл посмотреть оглавление, везти её
    незачем; она поедет с первым же запросом. */
 SiteSearch.mount({
     input: 'q', status: 'status', results: 'results',
