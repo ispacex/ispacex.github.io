@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""«Тантралока» — в страницы Jekyll под /ksh/ta/.
+"""«Тантралока» — в страницы Jekyll под /ksh/ta/ и /en/ksh/ta/.
 
-Санскрит берётся из файла собрания IAST: 37 глав, 5849 строф. Русский перевод —
-со страниц источника, где его сделал **Габриэль Pradīpaka**; переведены главы
-1–16, и вместе с переводом оттуда переносится деванагари. Главы 17–37 по-русски
-у источника не выложены и стоят здесь одной транслитерацией, со ссылкой на
-английский перевод.
+Санскрит берётся из файла собрания IAST: 37 глав, 5849 строф. Перевод — со
+страниц источника, где его сделал **Габриэль Pradīpaka**, и вместе с переводом
+оттуда переносится деванагари:
+
+* по-английски он перевёл все 37 глав — они ложатся на /en/ksh/ta/;
+* по-русски — главы 1–16. Они ложатся на /ksh/ta/, а у глав 17–37 там стоит
+  его английский: русского у него пока нет, и одна транслитерация без перевода
+  отсылала бы читать на сайт источника, где текст читается плохо.
 
 Ни строки перевода здесь не сделано нами: это перенос, а не перевод. От каждой
-главы стоит ссылка на неё же у источника.
+главы стоит ссылка на неё же у источника. Английские страницы глав собираются
+здесь, а не tools/translate.py: прогонять перевод через машину незачем, когда
+авторский английский есть.
 
     python3 tools/trika/build-ta.py            # собрать ksh/ta/
     python3 tools/trika/build-ta.py --check    # только сверить, ничего не писать
@@ -57,6 +62,7 @@ from common.page import markup
 from common.check import verify
 import words
 OUT = os.path.join(ROOT, 'ksh', 'ta')
+EN_OUT = os.path.join(ROOT, 'en', 'ksh', 'ta')
 SRC = os.path.expanduser(
     '~/Downloads/Trika_Scriptures_IAST_transliteration/Tantrāloka/Tantrāloka.rtf')
 NODE = 'https://www.sanskrit-trikashaivism.com/%s/node/%d'
@@ -165,7 +171,7 @@ def merge(chapters, groups):
     by_no = {ch['no']: ch for ch in chapters}
     for no, page in sorted(groups.items()):
         ch, gs = by_no[no], page['groups']
-        ch['pre'] = {flat(' '.join(p['iast'])): p['ru'] for p in page['pre']}
+        ch['pre'] = {flat(' '.join(p['iast'])): p['text'] for p in page['pre']}
         at = {s: lines for _, s, lines in ch['stanzas']}
         for g in gs:
             want = ' '.join(' '.join(at.get(n, [])) for n in g['nums'])
@@ -294,7 +300,7 @@ def label(c, nums):
     return '%d.%d–%d' % (c, nums[0], nums[-1])
 
 
-def tr_html(c, nums, paras):
+def tr_html(c, nums, paras, link=None, lang=None):
     """Перевод группы строф — отдельными абзацами, с подстрочником.
 
     Абзац перевода — своя находка в поиске, со своим якорем: запрос по-русски
@@ -317,101 +323,148 @@ def tr_html(c, nums, paras):
         # двумя колонками сетки, а сетка раскладывает по ячейкам **каждого**
         # своего ребёнка. Без обёртки каждый подстрочник стал бы ячейкой, и
         # абзац рассыпался бы на слова.
-        out.append('<p class="ta-tr" id="%s" markdown="1">%s<span class="ta-body">%s</span></p>'
-                   % (ident, mark, markup(t, words.link).replace('\n', '<br />\n')))
+        out.append('<p class="ta-tr" id="%s"%s markdown="1">%s<span class="ta-body">%s</span></p>'
+                   % (ident, ' lang="%s"' % lang if lang else '', mark,
+                      markup(t, link or words.link).replace('\n', '<br />\n')))
     return out
 
 
-def chapter_page(ch, prev, nxt):
-    ru = bool(ch.get('tr'))
-    src = NODE % ('ru' if ru else 'en', SOURCE[ch['no']])
-    what = ('деванагари, транслитерация IAST и русский перевод' if ru
-            else 'только санскрит в транслитерации IAST')
-    where = ('эта глава у источника' if ru
-             else 'английский перевод у источника — русского там нет')
+# Подписи страниц на двух языках. Русская страница главы 17–37 несёт
+# английский перевод — и говорит об этом прямо, а не выдаёт его за русский.
+TEXT = {
+    'ru': {
+        'home': '/ksh/ta/', 'title': 'Тантралока, глава %d — %s', 'head': 'Глава %d — %s',
+        'crumbs': ['[КШ](/ksh/)', '[Тантралока](/ksh/ta/)',
+                   '[Словарь терминов](/ksh/ta/glossary/)', '[Поиск по сайту](/search/)'],
+        'what': {'ru': 'деванагари, транслитерация IAST и русский перевод',
+                 'en': 'деванагари, транслитерация IAST и английский перевод автора — '
+                       'по-русски этой главы у него пока нет'},
+        'where': {'ru': 'эта глава у источника', 'en': 'эта глава у источника'},
+        'back': 'Тантралока', 'chapter': 'Глава %d — %s', 'word': stanzas_word,
+    },
+    'en': {
+        'home': '/en/ksh/ta/', 'title': 'Tantrāloka, chapter %d — %s', 'head': 'Chapter %d — %s',
+        'crumbs': ['[Kashmir Shaivism](/en/ksh/)', '[Tantrāloka](/en/ksh/ta/)',
+                   '[Glossary](/en/ksh/ta/glossary/)', '[Site search](/en/search/)'],
+        'what': {'en': 'Devanagari, IAST transliteration and English translation'},
+        'where': {'en': 'this chapter at the source'},
+        'back': 'Tantrāloka', 'chapter': 'Chapter %d — %s',
+        'word': lambda n: 'stanza' if n == 1 else 'stanzas',
+    },
+}
+
+
+def en_link(word):
+    """Ссылка на словарь с английской страницы — в английский словарь."""
+    href = words.link(word)
+    return href.replace('/ksh/', '/en/ksh/', 1) if href else None
+
+
+def chapter_page(ch, prev, nxt, lang='ru'):
+    L = TEXT[lang]
+    tr = ch.get('tr_lang', lang)
+    src = NODE % (tr, SOURCE[ch['no']])
+    link = en_link if lang == 'en' else words.link
+    # Перевод на языке, отличном от страницы, помечается `lang`: читалка и
+    # переносы слов должны знать, что это английский.
+    mark = tr if tr != lang else None
+    home = L['home']
 
     out = ['---',
-           'title: "Тантралока, глава %d — %s"' % (ch['no'], ch['name']),
-           '# Текст этих страниц попадает в поиск через ksh/ta/search-index.json:',
-           '# он собирает строфу целиком и ставит на неё якорь. Указателю по сайту',
-           '# нечего добавить, а текст в двух указателях — это он же дважды.',
-           'search: false',
-           '---',
-           '']
-    crumbs = ['[КШ](/ksh/)', '[Тантралока](/ksh/ta/)']
-    # Словарь толкует пометы перевода, и в непереведённой главе ему нечего
-    # объяснять: там одна транслитерация.
-    if ru:
-        crumbs.append('[Словарь терминов](/ksh/ta/glossary/)')
-    crumbs.append('[Поиск по сайту](/search/)')
-    out.append('<p class="pv-crumbs nosearch" markdown="1">%s</p>' % ' · '.join(crumbs))
+           'title: "%s"' % (L['title'] % (ch['no'], ch['name']))]
+    if lang == 'en':
+        out += ['lang: en']
+    out += ['# Текст этих страниц попадает в поиск через ksh/ta/search-index.json:',
+            '# он собирает строфу целиком и ставит на неё якорь. Указателю по сайту',
+            '# нечего добавить, а текст в двух указателях — это он же дважды.',
+            'search: false']
+    if lang == 'en':
+        # `built` говорит tools/check-i18n.py, что это не машинный перевод
+        # русской страницы, а своя пара: сличать их построчно нечего.
+        out += ['source: %s' % src, 'ru: /ksh/ta/ch%d/' % ch['no'],
+                'built: tools/trika/build-ta.py']
+    out += ['---', '']
+    out.append('<p class="pv-crumbs nosearch" markdown="1">%s</p>' % ' · '.join(L['crumbs']))
     out.append('')
-    out.append('# Глава %d — %s' % (ch['no'], ch['name']))
+    out.append('# ' + L['head'] % (ch['no'], ch['name']))
     out.append('')
+    n = len(ch['stanzas'])
     out.append('<p class="ta-meta nosearch" markdown="1">%d %s · %s · [%s](%s)</p>'
-               % (len(ch['stanzas']), stanzas_word(len(ch['stanzas'])), what, where, src))
+               % (n, L['word'](n), L['what'][tr], L['where'][tr], src))
     out.append('')
 
     pager = []
     pager.append('[← %s](%s)' % (
-        ('Глава %d — %s' % (prev['no'], prev['name'])) if prev else 'Тантралока',
-        ('/ksh/ta/ch%d/' % prev['no']) if prev else '/ksh/ta/'))
+        (L['chapter'] % (prev['no'], prev['name'])) if prev else L['back'],
+        ('%sch%d/' % (home, prev['no'])) if prev else home))
     if nxt:
-        pager.append('[Глава %d — %s →](/ksh/ta/ch%d/)' % (nxt['no'], nxt['name'], nxt['no']))
+        pager.append('[%s →](%sch%d/)' % (L['chapter'] % (nxt['no'], nxt['name']), home, nxt['no']))
     out.append('<p class="pv-pager nosearch" markdown="1">%s</p>' % ' · '.join(pager))
     out.append('')
 
-    for line in [ch['opening']] + ch.get('extra', []):
-        if not line:
-            continue
+    def frame(line):
+        """Строка вне строф — открывающая или колофон — и её перевод."""
         out.append('<p class="ta-open pv-iast">%s</p>' % esc(line))
         out.append('')
         for t in ch.get('pre', {}).get(flat(line), []):
-            out.append('<p class="ta-tr ta-open-tr" markdown="1">'
+            out.append('<p class="ta-tr ta-open-tr"%s markdown="1">'
                        '<span class="ta-num"></span><span class="ta-body">%s</span></p>'
-                       % markup(t, words.link).replace('\n', '<br />\n'))
+                       % (' lang="%s"' % mark if mark else '',
+                          markup(t, link).replace('\n', '<br />\n')))
             out.append('')
+
+    for line in [ch['opening']] + ch.get('extra', []):
+        if line:
+            frame(line)
 
     deva = ch.get('deva', {})
     at = {s: lines for _, s, lines in ch['stanzas']}
-    groups = ch.get('tr') or [{'nums': [s], 'ru': []} for _, s, _ in ch['stanzas']]
+    groups = ch.get('tr') or [{'nums': [s], 'text': []} for _, s, _ in ch['stanzas']]
     for g in groups:
-        for n in g['nums']:
-            out.append(stanza_html(ch['no'], n, at[n], deva.get(n)))
+        for k in g['nums']:
+            out.append(stanza_html(ch['no'], k, at[k], deva.get(k)))
             out.append('')
-        for line in tr_html(ch['no'], g['nums'], g['ru']):
+        for line in tr_html(ch['no'], g['nums'], g['text'], link, mark):
             out.append(line)
             out.append('')
 
     if ch['closing']:
-        out.append('<p class="ta-open pv-iast">%s</p>' % esc(ch['closing']))
-        out.append('')
+        frame(ch['closing'])
 
     out.append('<p class="pv-pager nosearch" markdown="1">%s</p>' % ' · '.join(pager))
     out.append('')
     return '\n'.join(out)
 
 
-def index_page(chapters):
+def spaced(n):
+    return '{:,}'.format(n).replace(',', ' ')
+
+
+def index_page(chapters, lang='ru'):
     total = sum(len(ch['stanzas']) for ch in chapters)
+    home = TEXT[lang]['home']
     rows = []
     for ch in chapters:
-        ru = bool(ch.get('tr'))
-        src = NODE % ('ru' if ru else 'en', SOURCE[ch['no']])
-        rows.append('| [%d](/ksh/ta/ch%d/) | [%s](/ksh/ta/ch%d/) | %d | %s | [%s](%s) |'
-                    % (ch['no'], ch['no'], ch['name'], ch['no'], len(ch['stanzas']),
-                       'деванагари, IAST, русский' if ru else 'IAST',
-                       'русский' if ru else 'английский', src))
+        tr = ch.get('tr_lang', lang)
+        src = NODE % (tr, SOURCE[ch['no']])
+        if lang == 'ru':
+            what = 'деванагари, IAST, ' + ('русский' if tr == 'ru' else 'английский')
+            there = 'русский' if tr == 'ru' else 'английский'
+        else:
+            what, there = 'Devanagari, IAST, English', 'English'
+        rows.append('| [%d](%sch%d/) | [%s](%sch%d/) | %d | %s | [%s](%s) |'
+                    % (ch['no'], home, ch['no'], ch['name'], home, ch['no'],
+                       len(ch['stanzas']), what, there, src))
 
-    done = sum(len(ch['stanzas']) for ch in chapters if ch.get('tr'))
-    page = PAGE.replace('@ROWS@', '\n'.join(rows))
-    page = page.replace('@RU@', '{:,}'.format(done).replace(',', ' '))
-    page = page.replace('@RUCH@', str(sum(1 for ch in chapters if ch.get('tr'))))
-    return page.replace('@TOTAL@', '{:,}'.format(total).replace(',', ' '))
+    done = [ch for ch in chapters if ch.get('tr_lang', lang) == lang]
+    page = (PAGE if lang == 'ru' else EN_PAGE).replace('@ROWS@', '\n'.join(rows))
+    page = page.replace('@RU@', spaced(sum(len(ch['stanzas']) for ch in done)))
+    page = page.replace('@RUCH@', str(len(done)))
+    return page.replace('@TOTAL@', spaced(total))
 
 
 PAGE = """---
-title: "Тантралока: санскрит целиком, с поиском по строфам"
+title: "Тантралока: санскрит и перевод целиком, с поиском по строфам"
 ---
 
 <p class="pv-crumbs nosearch" markdown="1">[КШ](/ksh/) · [Словарь терминов](/ksh/ta/glossary/) · [Писания Трики](/ksh/scriptures/) · [Поиск по сайту](/search/) · [Тантралока у источника](https://www.sanskrit-trikashaivism.com/ru/node/581)</p>
@@ -422,16 +475,17 @@ title: "Тантралока: санскрит целиком, с поиском
 обширный труд традиции: **37 глав, @TOTAL@ строф**, больше половины всего
 [собрания писаний](/ksh/scriptures/) по объёму.
 
-Это местная копия — ради того, чтобы строфу можно было найти по любому слову и
-сослаться на неё по номеру. Первые **@RUCH@ глав (@RU@ строф)** лежат здесь
-целиком: деванагари, транслитерация и русский перевод при каждой строфе.
-Остальные — одной транслитерацией.
+Это местная копия — ради того, чтобы строфу можно было найти по любому слову,
+сослаться на неё по номеру и прочитать текст без помех. При каждой строфе
+стоят деванагари, транслитерация и перевод. Первые **@RUCH@ глав (@RU@ строф)** —
+с русским переводом; у глав 17–37 перевод английский: по-русски их у автора
+пока нет, а по-английски переведена вся «Тантралока».
 
 Перевод и весь санскритский аппарат принадлежат **[Габриэлю
 Pradīpaka](https://www.sanskrit-trikashaivism.com/)** и перенесены с его сайта
-без изменений: ни строки перевода здесь не сделано нами. По-русски у него
-готовы главы 1–16, и работа продолжается — главы 17–37 читаются пока только
-по-английски, и от каждой из них стоит ссылка туда.
+без изменений: ни строки перевода здесь не сделано нами. От каждой главы стоит
+ссылка на неё же у источника. Тот же текст целиком по-английски —
+[на английской странице](/en/ksh/ta/).
 
 ## Найти строфу
 
@@ -441,8 +495,8 @@ Pradīpaka](https://www.sanskrit-trikashaivism.com/)** и перенесены �
 
 <ul id="results"></ul>
 
-<p class="ta-hint nosearch"><em>Ищет по всем @TOTAL@ строфам и по переводу первых
-@RUCH@ глав; находка ведёт прямо к строфе или к её переводу, а не в начало главы.
+<p class="ta-hint nosearch"><em>Ищет по всем @TOTAL@ строфам и по переводу при
+них; находка ведёт прямо к строфе или к её переводу, а не в начало главы.
 Искать можно и по-русски, и в транслитерации, и деванагари. Ни диакритика, ни
 письменность не важны: «srngara» найдёт śṛṅgāra, «matrka» — mātṛkā, а
 «шактипата» — śaktipāta. Несколько слов —
@@ -457,10 +511,10 @@ Pradīpaka](https://www.sanskrit-trikashaivism.com/)** и перенесены �
 
 ## Как читать эти страницы
 
-У глав 1–16 при каждой строфе стоит <span class="pv-sa">деванагари</span>, под
+При каждой строфе стоит <span class="pv-sa">деванагари</span>, под
 ним *та же строфа в транслитерации IAST*, а следом — перевод. В переводе
 санскритское слово стоит <ruby>подстрочником<rp> (</rp><rt>saṁskṛta</rt><rp>)</rp></ruby>
-над своим русским, а не скобкой в строке: скобка через каждое второе слово рвала
+над своим русским (или английским), а не скобкой в строке: скобка через каждое второе слово рвала
 фразу. Скобки при этом никуда не делись — они видны при копировании и в поиске.
 
 Слово, у которого есть статья в **[словаре терминов](/ksh/ta/glossary/)**, —
@@ -478,8 +532,10 @@ Pradīpaka](https://www.sanskrit-trikashaivism.com/)** и перенесены �
 Транслитерация взята из собрания `Trika_Scriptures_IAST_transliteration` — оно
 снято с «IAST only»-версий сайта
 [sanskrit-trikashaivism.com](https://www.sanskrit-trikashaivism.com/en/node/696)
-и содержит один санскрит. Деванагари и русский перевод перенесены со страниц
-того же сайта без изменений; их автор — **Габриэль Pradīpaka**. Что в собрании
+и содержит один санскрит. Деванагари, русский и английский перевод перенесены
+со страниц того же сайта без изменений; их автор — **Габриэль Pradīpaka**.
+Служебные пометки источника о ходе работы («Untranslated yet» над уже
+переведённой строфой и подобные) не перенесены: это новости сайта, а не текст. Что в собрании
 есть и чего нет по-русски — на странице [«Писания Трики»](/ksh/scriptures/).
 
 В санскрит внесена одна правка, и она из тех, что видны только при сверке: у
@@ -506,9 +562,125 @@ Pradīpaka](https://www.sanskrit-trikashaivism.com/)** и перенесены �
 /* Тот же движок, что и у поиска по сайту, только указатель один — строфы
    «Тантралоки». Раздел в выдаче не повторяем: он тут у всех один.
 
-   defer — карта слов весит под мегабайт: 5849 строф санскрита плюс перевод
-   первых шестнадцати глав. Тому, кто зашёл посмотреть оглавление, везти её
+   defer — карта слов весит не один мегабайт: 5849 строф санскрита плюс
+   перевод при них. Тому, кто зашёл посмотреть оглавление, везти её
    незачем; она поедет с первым же запросом. */
+SiteSearch.mount({
+    input: 'q', status: 'status', results: 'results',
+    showSection: false,
+    sources: [{ url: '/ksh/ta/search-index.json', defer: true }],
+});
+</script>
+"""
+
+
+EN_PAGE = """---
+title: "Tantrāloka: the Sanskrit and the translation in full, with search by stanza"
+lang: en
+ru: /ksh/ta/
+built: tools/trika/build-ta.py
+---
+
+<p class="pv-crumbs nosearch" markdown="1">[Kashmir Shaivism](/en/ksh/) · [Glossary of terms](/en/ksh/ta/glossary/) · [Scriptures of Trika](/en/ksh/scriptures/) · [Site search](/en/search/) · [Tantrāloka at the source](https://www.sanskrit-trikashaivism.com/en/node/581)</p>
+
+# Tantrāloka
+
+"The Light of the Tantras" by Abhinavagupta (c. 950–1020) is a compendium of the
+entire teaching of Trika and the most extensive work of the tradition: **37
+chapters, @TOTAL@ stanzas**, more than half of the entire [collection of
+scriptures](/en/ksh/scriptures/) by volume.
+
+This is a local copy — so that a stanza can be found by any word, referred to by
+its number, and read without distraction. All **@RUCH@ chapters (@RU@ stanzas)**
+are here in full: Devanagari, transliteration and English translation with each
+stanza.
+
+The translation and the entire Sanskrit apparatus belong to **[Gabriel
+Pradīpaka](https://www.sanskrit-trikashaivism.com/)** and have been carried over
+from his website without changes: not a single line of the translation here has
+been done by us. Each chapter links to the same chapter at the source. His
+Russian translation of chapters 1–16 is on [the Russian page](/ksh/ta/).
+
+## Find the stanza
+
+<p><input type="search" id="q" placeholder="for example: anuttara, kaulika, mātṛkā" autocomplete="off" spellcheck="false" /></p>
+
+<p id="status"></p>
+
+<ul id="results"></ul>
+
+<p class="ta-hint nosearch"><em>Searches through all @TOTAL@ stanzas and the
+translation beside them; a hit leads directly to the stanza or its translation,
+not to the beginning of the chapter. You can search in English, in
+transliteration, and in Devanagari. Diacritics do not matter: "srngara" will find
+śṛṅgāra, "matrka" — mātṛkā. Several words — paragraphs containing all of them
+will be found. The same is also done by <a href="/en/search/">site search</a>,
+along with everything else.</em></p>
+
+## Chapters
+
+| № | Chapter | Verses | What's here | At the source |
+|---:|---|---:|---|---|
+@ROWS@
+
+## How to read these pages
+
+Each stanza is given in <span class="pv-sa">Devanagari</span>, beneath it *the
+same stanza in IAST transliteration*, and after that — the translation. In the
+translation, the Sanskrit word is placed <ruby>above<rp> (</rp><rt>saṁskṛta</rt><rp>)</rp></ruby>
+its English equivalent rather than in parentheses within the line: a
+parenthesis after every second word tears the sentence apart. The parentheses
+have not gone anywhere — they are there when you copy the text and in search.
+Words in italics are the translator's own additions, made to complete the sense.
+
+A word that has an article in the **[glossary of terms](/en/ksh/ta/glossary/)**
+is a link there; from the glossary, links lead back to the paragraphs where the
+term is discussed most fully. The explanations in the glossary are written for
+this site: the translation here is someone else's, the explanations are our own,
+and they are not presented as part of the translation.
+
+The translation is not placed at every stanza, but at a **group**: however many
+stanzas the source has combined into one paragraph, that many its translation
+covers. Most often a group is a single stanza, and then the number of the
+translation is the number of the stanza above it; for a group, the number is
+shown as a range — "1.116–121".
+
+## Where this comes from
+
+The transliteration is taken from the collection
+`Trika_Scriptures_IAST_transliteration` — it is based on the "IAST only"
+versions of [sanskrit-trikashaivism.com](https://www.sanskrit-trikashaivism.com/en/node/696)
+and contains only Sanskrit. The Devanagari and the English translation have been
+carried over from the pages of the same site without changes; their author is
+**Gabriel Pradīpaka**. Notes the source keeps about its own progress
+("Untranslated yet" over a stanza already translated, and the like) are left
+out: they are news of the site, not part of the text.
+
+One correction has been made to the Sanskrit, of the kind visible only on
+collation: in chapter 15, stanza 444 is labelled "441" at the source, although
+441 stands two groups above. The number is taken by position.
+
+The pages are built by `tools/trika/build-ta.py` and are edited by it, not by hand.
+
+<style>
+/* The theme is connected remotely and has no extension points, so the page
+   dresses the results itself — just as the site search page does. */
+#q{padding:.45em .6em;width:100%;max-width:32em;font-size:1em}
+#results{margin:1.2em 0;padding:0;list-style:none}
+#results li{margin:0 0 1.2em}
+#results .where{font-size:.85em;opacity:.75;margin-bottom:.15em}
+#results .snippet{margin:0;padding:0}
+#results mark{background:rgba(255,220,120,.35);color:inherit;padding:0 .1em;border-radius:2px}
+</style>
+
+<script src="/sitesearch/search.js"></script>
+<script>
+/* The same engine as the site search, with one index — the stanzas of the
+   Tantrāloka. The section is not repeated in the results: it is the same for all.
+
+   defer — the word map weighs more than a megabyte: 5849 Sanskrit stanzas plus
+   the translation beside them. Someone who came to look at the table of
+   contents need not load it; it comes with the first query. */
 SiteSearch.mount({
     input: 'q', status: 'status', results: 'results',
     showSection: false,
@@ -528,6 +700,14 @@ def write(path, body, check_only, changed):
     open(path, 'w', encoding='utf-8').write(body)
 
 
+def prepare(src, lang):
+    """Собрание + перевод на одном языке → главы, или список расхождений."""
+    chapters = parse(read(src))
+    bad = check(chapters)
+    bad += merge(chapters, ta_ru.collect(lang=lang))
+    return chapters, ['%s: %s' % (lang, b) for b in bad]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--src', default=SRC, help='файл собрания (.rtf или .txt)')
@@ -536,49 +716,60 @@ def main():
     args = ap.parse_args()
 
     if not os.path.exists(args.src):
-        raise SystemExit('нет файла собрания: %s\nпуть задаётся --src' % args.src)
+        raise SystemExit('нет файла собрания: %s\\nпуть задаётся --src' % args.src)
 
-    chapters = parse(read(args.src))
-    bad = check(chapters)
-    bad += merge(chapters, ta_ru.collect())
+    # Два набора глав, а не один: сверка с источником правит главы на месте
+    # (отделяет вводную строку, переразбивает деванагари), и у русской и у
+    # английской страницы источника это своё.
+    ru, bad = prepare(args.src, 'ru')
+    en, bad_en = prepare(args.src, 'en')
+    bad += bad_en
     if bad:
         for b in bad:
             print('разбор разошёлся:', b, file=sys.stderr)
         return 1
-    for ch, said, want in ta_ru.OFF:
-        print('глава %d: номер под строфой «%s», по месту «%s» — взято по месту'
-              % (ch, said, want))
-    for x in odd:
+    for lang, ch, said, want in ta_ru.OFF:
+        print('%s, глава %d: номер под строфой «%s», по месту «%s» — взято по месту'
+              % (lang, ch, said, want))
+    for x in sorted(set(odd)):
         print('строк не поровну (издания расходятся): %s' % x)
-    for ch in chapters:
+    for ch in ru + en:
         if ch.get('extra'):
             print('глава %d: вводная строка отделена от первой строфы: %s'
                   % (ch['no'], ch['extra'][0][:60]))
 
+    # Главы, которых по-русски у автора нет, получают на русской странице его
+    # английский — со своей разбивкой, деванагари и вводной строкой.
+    for i, ch in enumerate(ru):
+        if not ch.get('tr'):
+            ru[i] = dict(en[i], tr_lang='en')
+
     # Подстрочник не должен менять текста абзаца: указатель поиска собирает
     # Jekyll, снимая теги, и строка обязана совпасть с прежней знак в знак.
-    if verify((('глава %d' % ch['no'], label(ch['no'], g['nums']), t)
-               for ch in chapters for g in ch.get('tr', []) for t in g['ru'])):
+    if verify((('%s, глава %d' % (lang, ch['no']), label(ch['no'], g['nums']), t)
+               for lang, chs in (('ru', ru), ('en', en))
+               for ch in chs for g in ch.get('tr', []) for t in g['text'])):
         return 1
 
     changed = []
-    write(os.path.join(OUT, 'index.md'), index_page(chapters), args.check, changed)
-    for i, ch in enumerate(chapters):
-        write(os.path.join(OUT, 'ch%d' % ch['no'], 'index.md'),
-              chapter_page(ch, chapters[i - 1] if i else None,
-                           chapters[i + 1] if i + 1 < len(chapters) else None),
-              args.check, changed)
+    for lang, chs, out in (('ru', ru, OUT), ('en', en, EN_OUT)):
+        write(os.path.join(out, 'index.md'), index_page(chs, lang), args.check, changed)
+        for i, ch in enumerate(chs):
+            write(os.path.join(out, 'ch%d' % ch['no'], 'index.md'),
+                  chapter_page(ch, chs[i - 1] if i else None,
+                               chs[i + 1] if i + 1 < len(chs) else None, lang),
+                  args.check, changed)
 
-    total = sum(len(ch['stanzas']) for ch in chapters)
-    ru = sum(len(ch['stanzas']) for ch in chapters if ch.get('tr'))
+    total = sum(len(ch['stanzas']) for ch in ru)
+    by_ru = sum(len(ch['stanzas']) for ch in ru if ch.get('tr_lang', 'ru') == 'ru')
     if args.check:
         for c in changed:
             print('разошлось:', c)
-        print('глав %d, строф %d (с переводом %d); расхождений %d'
-              % (len(chapters), total, ru, len(changed)))
+        print('глав %d, строф %d (по-русски %d, по-английски все); расхождений %d'
+              % (len(ru), total, by_ru, len(changed)))
         return 1 if changed else 0
-    print('глав %d, строф %d (с переводом %d) — собрано в ksh/ta/'
-          % (len(chapters), total, ru))
+    print('глав %d, строф %d (по-русски %d, по-английски все) — собрано в ksh/ta/ и en/ksh/ta/'
+          % (len(ru), total, by_ru))
     return 0
 
 

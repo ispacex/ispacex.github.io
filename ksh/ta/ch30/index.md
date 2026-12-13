@@ -6,383 +6,671 @@ title: "Тантралока, глава 30 — Mantraughaḥ"
 search: false
 ---
 
-<p class="pv-crumbs nosearch" markdown="1">[КШ](/ksh/) · [Тантралока](/ksh/ta/) · [Поиск по сайту](/search/)</p>
+<p class="pv-crumbs nosearch" markdown="1">[КШ](/ksh/) · [Тантралока](/ksh/ta/) · [Словарь терминов](/ksh/ta/glossary/) · [Поиск по сайту](/search/)</p>
 
 # Глава 30 — Mantraughaḥ
 
-<p class="ta-meta nosearch" markdown="1">123 строфы · только санскрит в транслитерации IAST · [английский перевод у источника — русского там нет](https://www.sanskrit-trikashaivism.com/en/node/901)</p>
+<p class="ta-meta nosearch" markdown="1">123 строфы · деванагари, транслитерация IAST и английский перевод автора — по-русски этой главы у него пока нет · [эта глава у источника](https://www.sanskrit-trikashaivism.com/en/node/901)</p>
 
 <p class="pv-pager nosearch" markdown="1">[← Глава 29 — Rahasyacaryā](/ksh/ta/ch29/) · [Глава 31 — Maṇḍalam →](/ksh/ta/ch31/)</p>
 
 <p class="ta-open pv-iast">Atha śrītantrāloke triṁśamāhnikam|</p>
 
-<p class="ta-st" id="v30.1"><a class="ta-num" href="#v30.1">30.1</a> <span class="pv-iast">Atha yathocitamantrakadambakaṁ trikakulakramayogi nirūpyate|<br />
+<p class="ta-tr ta-open-tr" lang="en" markdown="1"><span class="ta-num"></span><span class="ta-body"><ruby>Here begins<rp> (</rp><rt>atha</rt><rp>)</rp></ruby> <ruby>the thirtieth<rp> (</rp><rt>triṁśam</rt><rp>)</rp></ruby> <ruby>chapter<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-ahnika" class="pv-gl">āhnikam</a></rt><rp>)</rp></ruby> <ruby>in venerable Tantrāloka<rp> (</rp><rt>śrī-tantrāloke</rt><rp>)</rp></ruby>|</span></p>
+
+<p class="ta-st" id="v30.1"><a class="ta-num" href="#v30.1">30.1</a> <span class="pv-sa" lang="sa">अथ यथोचितमन्त्रकदम्बकं त्रिककुलक्रमयोगि निरूप्यते।<br />
+तावद्विमर्शानारूढधियां तत्सिद्धये क्रमात्॥१॥</span><br />
+<span class="pv-iast">Atha yathocitamantrakadambakaṁ trikakulakramayogi nirūpyate|<br />
 Tāvadvimarśānārūḍhadhiyāṁ tatsiddhaye kramāt||30.1||</span></p>
 
-<p class="ta-st" id="v30.2"><a class="ta-num" href="#v30.2">30.2</a> <span class="pv-iast">Pratibuddhā hi te mantrā vimarśaikasvabhāvakāḥ|<br />
+<p class="ta-tr" id="t30.1" lang="en" markdown="1"><a class="ta-num" href="#t30.1">30.1</a><span class="ta-body"><ruby>Now<rp> (</rp><rt>atha</rt><rp>)</rp></ruby> <ruby>the suitable multitude of Mantra-s<rp> (</rp><rt>yathā-ucita-mantra-kadambakam</rt><rp>)</rp></ruby> <ruby>associated with the processes of the Trikakula<rp> (</rp><rt>trikakula-krama-yogi</rt><rp>)</rp></ruby> <ruby>is described<rp> (</rp><rt>nirūpyate</rt><rp>)</rp></ruby>.</span></p>
+
+<p class="ta-tr" id="t30.1-2" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.1-2">·</a><span class="ta-body">_(What for?)_ For those whose intellects are not <ruby>established in such Awareness to attain that<rp> (</rp><rt>tāvat-vimarśa-anārūḍha-dhiyām tad-siddhaye</rt><rp>)</rp></ruby> <ruby>gradually<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-krama" class="pv-gl">kramāt</a></rt><rp>)</rp></ruby>||1||</span></p>
+
+<p class="ta-st" id="v30.2"><a class="ta-num" href="#v30.2">30.2</a> <span class="pv-sa" lang="sa">प्रतिबुद्धा हि ते मन्त्रा विमर्शैकस्वभावकाः।<br />
+स्वतन्त्रस्यैव चिद्धाम्नः स्वातन्त्र्यात्कर्तृतामयाः॥२॥</span><br />
+<span class="pv-iast">Pratibuddhā hi te mantrā vimarśaikasvabhāvakāḥ|<br />
 Svatantrasyaiva ciddhāmnaḥ svātantryātkartṛtāmayāḥ||30.2||</span></p>
 
-<p class="ta-st" id="v30.3"><a class="ta-num" href="#v30.3">30.3</a> <span class="pv-iast">Yamāviśanti cācāryaṁ taṁ tādātmyanirūḍhitaḥ|<br />
+<p class="ta-st" id="v30.3"><a class="ta-num" href="#v30.3">30.3</a> <span class="pv-sa" lang="sa">यमाविशन्ति चाचार्यं तं तादात्म्यनिरूढितः।<br />
+स्वतन्त्रीकुर्वते यान्ति करणान्यपि कर्तृताम्॥३॥</span><br />
+<span class="pv-iast">Yamāviśanti cācāryaṁ taṁ tādātmyanirūḍhitaḥ|<br />
 Svatantrīkurvate yānti karaṇānyapi kartṛtām||30.3||</span></p>
 
-<p class="ta-st" id="v30.4"><a class="ta-num" href="#v30.4">30.4</a> <span class="pv-iast">Ādhāraśaktau hrīṁ pṛthvīprabhṛtau tu catuṣṭaye|<br />
+<p class="ta-tr" id="t30.2" lang="en" markdown="1"><a class="ta-num" href="#t30.2">30.2–3</a><span class="ta-body"><ruby>Those<rp> (</rp><rt>te</rt><rp>)</rp></ruby> <ruby>Mantra-s<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-mantra" class="pv-gl">mantrāḥ</a></rt><rp>)</rp></ruby> <ruby>which have been awakened<rp> (</rp><rt>pratibuddhāḥ hi</rt><rp>)</rp></ruby> <ruby>have Awareness as their only essential nature<rp> (</rp><rt>vimarśa-eka-svabhāvakāḥ</rt><rp>)</rp></ruby>.</span></p>
+
+<p class="ta-tr" id="t30.2-2" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.2-2">·</a><span class="ta-body">_(The Mantra-s)_ are agents <span class="pv-note">— lit. consist/made of agency —</span> <span class="pv-w">(kartṛtā-mayāḥ)</span> <ruby>due to the Absolute Freedom<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-svatantrya" class="pv-gl">svātantryāt</a></rt><rp>)</rp></ruby> <ruby>of the independent Abode of Consciousness<rp> (</rp><rt>svatantrasya eva cit-dhāmnaḥ</rt><rp>)</rp></ruby>.</span></p>
+
+<p class="ta-tr" id="t30.2-3" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.2-3">·</a><span class="ta-body"><ruby>And<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> _(the Mantra-s)_ <ruby>penetrate<rp> (</rp><rt>āviśanti</rt><rp>)</rp></ruby> into the Ācārya <span class="pv-note">— i.e. into the Guru —</span> <span class="pv-w">(yam... ācāryam tam)</span>. Due to _(his)_ establishment in/proficiency with the identity _(with them)_ <span class="pv-w">(tādātmya-nirūḍhitas)</span>, _(the Mantra-s)_ make _(him)_ <ruby>Free<rp> (</rp><rt>svatantrī-kurvate</rt><rp>)</rp></ruby>. <ruby>Although<rp> (</rp><rt>api</rt><rp>)</rp></ruby> _(the Mantra-s are)_ <ruby>instruments<rp> (</rp><rt>karaṇāni</rt><rp>)</rp></ruby>, <ruby>they become agents<rp> (</rp><rt>yānti... kartṛtām</rt><rp>)</rp></ruby>||2-3||</span></p>
+
+<p class="ta-st" id="v30.4"><a class="ta-num" href="#v30.4">30.4</a> <span class="pv-sa" lang="sa">आधारशक्तौ ह्रीं पृथ्वीप्रभृतौ तु चतुष्टये।<br />
+क्ष्लां क्ष्वीं वं क्षमिति प्राहुः क्रमाद्वर्णचतुष्टयम्॥४॥</span><br />
+<span class="pv-iast">Ādhāraśaktau hrīṁ pṛthvīprabhṛtau tu catuṣṭaye|<br />
 Kṣlāṁ kṣvīṁ vaṁ kṣamiti prāhuḥ kramādvarṇacatuṣṭayam||30.4||</span></p>
 
-<p class="ta-st" id="v30.5"><a class="ta-num" href="#v30.5">30.5</a> <span class="pv-iast">Haṁ nāle yaṁ tathā raṁ laṁ vaṁ dharmādicatuṣṭaye|<br />
+<p class="ta-st" id="v30.5"><a class="ta-num" href="#v30.5">30.5</a> <span class="pv-sa" lang="sa">हं नाले यं तथा रं लं वं धर्मादिचतुष्टये।<br />
+ऋं ॠं ऌं ॡं चतुष्के च विपरीतक्रमाद्भवेत्॥५॥</span><br />
+<span class="pv-iast">Haṁ nāle yaṁ tathā raṁ laṁ vaṁ dharmādicatuṣṭaye|<br />
 Ṛṁ ṝṁ ḷṁ ḹṁ catuṣke ca viparītakramādbhavet||30.5||</span></p>
 
-<p class="ta-st" id="v30.6"><a class="ta-num" href="#v30.6">30.6</a> <span class="pv-iast">Oṁ auṁ hastrayamityetadvidyāmāyākalātraye|<br />
+<p class="ta-st" id="v30.6"><a class="ta-num" href="#v30.6">30.6</a> <span class="pv-sa" lang="sa">ॐ औं हस्त्रयमित्येतद्विद्यामायाकलात्रये।<br />
+अनुस्वारविसर्गौ च विद्येशेश्वरतत्त्वयोः॥६॥</span><br />
+<span class="pv-iast">Oṁ auṁ hastrayamityetadvidyāmāyākalātraye|<br />
 Anusvāravisargau ca vidyeśeśvaratattvayoḥ||30.6||</span></p>
 
-<p class="ta-st" id="v30.7"><a class="ta-num" href="#v30.7">30.7</a> <span class="pv-iast">Kādibhāntāḥ kesareṣu prāṇo'ṣṭasvarasaṁyutaḥ|<br />
+<p class="ta-st" id="v30.7"><a class="ta-num" href="#v30.7">30.7</a> <span class="pv-sa" lang="sa">कादिभान्ताः केसरेषु प्राणोऽष्टस्वरसंयुतः।<br />
+सबिन्दुको दलेष्वष्टस्वथ स्वं नाम दीपितम्॥७॥</span><br />
+<span class="pv-iast">Kādibhāntāḥ kesareṣu prāṇo'ṣṭasvarasaṁyutaḥ|<br />
 Sabinduko daleṣvaṣṭasvatha svaṁ nāma dīpitam||30.7||</span></p>
 
-<p class="ta-st" id="v30.8"><a class="ta-num" href="#v30.8">30.8</a> <span class="pv-iast">Śaktīnāṁ navakasya syācchaṣasā maṇḍalatraye|<br />
+<p class="ta-st" id="v30.8"><a class="ta-num" href="#v30.8">30.8</a> <span class="pv-sa" lang="sa">शक्तीनां नवकस्य स्याच्छषसा मण्डलत्रये।<br />
+सबिन्दुकाः क्ष्मं प्रेते ज्रं शूलशृङ्गेषु कल्पयेत्॥८॥</span><br />
+<span class="pv-iast">Śaktīnāṁ navakasya syācchaṣasā maṇḍalatraye|<br />
 Sabindukāḥ kṣmaṁ prete jraṁ śūlaśṛṅgeṣu kalpayet||30.8||</span></p>
 
-<p class="ta-st" id="v30.9"><a class="ta-num" href="#v30.9">30.9</a> <span class="pv-iast">Pṛthagāsanapūjāyāṁ kramānmantrā ime smṛtāḥ|<br />
+<p class="ta-st" id="v30.9"><a class="ta-num" href="#v30.9">30.9</a> <span class="pv-sa" lang="sa">पृथगासनपूजायां क्रमान्मन्त्रा इमे स्मृताः।<br />
+सङ्क्षेपपूजने तु प्रागाद्यमन्त्यं च बीजकम्॥९॥</span><br />
+<span class="pv-iast">Pṛthagāsanapūjāyāṁ kramānmantrā ime smṛtāḥ|<br />
 Saṅkṣepapūjane tu prāgādyamantyaṁ ca bījakam||30.9||</span></p>
 
-<p class="ta-st" id="v30.10"><a class="ta-num" href="#v30.10">30.10</a> <span class="pv-iast">Ādāyādhāraśaktyādiśūlaśṛṅgāntamarcayet|<br />
+<p class="ta-st" id="v30.10"><a class="ta-num" href="#v30.10">30.10</a> <span class="pv-sa" lang="sa">आदायाधारशक्त्यादिशूलशृङ्गान्तमर्चयेत्।<br />
+अग्निमारुतपृथ्व्यम्बुसषष्ठस्वरबिन्दुकम्॥१०॥</span><br />
+<span class="pv-iast">Ādāyādhāraśaktyādiśūlaśṛṅgāntamarcayet|<br />
 Agnimārutapṛthvyambusaṣaṣṭhasvarabindukam||30.10||</span></p>
 
-<p class="ta-st" id="v30.11"><a class="ta-num" href="#v30.11">30.11</a> <span class="pv-iast">Ratiśekharamantro'sya vaktrāṅgaṁ hrasvadīrghakaiḥ|<br />
+<p class="ta-st" id="v30.11"><a class="ta-num" href="#v30.11">30.11</a> <span class="pv-sa" lang="sa">रतिशेखरमन्त्रोऽस्य वक्त्राङ्गं ह्रस्वदीर्घकैः।<br />
+अग्निप्राणाग्निसंहारकालेन्द्राम्बुसमीरणाः॥११॥</span><br />
+<span class="pv-iast">Ratiśekharamantro'sya vaktrāṅgaṁ hrasvadīrghakaiḥ|<br />
 Agniprāṇāgnisaṁhārakālendrāmbusamīraṇāḥ||30.11||</span></p>
 
-<p class="ta-st" id="v30.12"><a class="ta-num" href="#v30.12">30.12</a> <span class="pv-iast">Saṣaṣṭhasvarabindvardhacandrādyāḥ syurnavātmanaḥ|<br />
+<p class="ta-st" id="v30.12"><a class="ta-num" href="#v30.12">30.12</a> <span class="pv-sa" lang="sa">सषष्ठस्वरबिन्द्वर्धचन्द्राद्याः स्युर्नवात्मनः।<br />
+बिन्दुनादादिका व्याप्तिः श्रीमत्त्रैशिरसे मते॥१२॥</span><br />
+<span class="pv-iast">Saṣaṣṭhasvarabindvardhacandrādyāḥ syurnavātmanaḥ|<br />
 Bindunādādikā vyāptiḥ śrīmattraiśirase mate||30.12||</span></p>
 
-<p class="ta-st" id="v30.13"><a class="ta-num" href="#v30.13">30.13</a> <span class="pv-iast">Kṣepākrānticidudbodhadīpanasthāpanānyatha|<br />
+<p class="ta-st" id="v30.13"><a class="ta-num" href="#v30.13">30.13</a> <span class="pv-sa" lang="sa">क्षेपाक्रान्तिचिदुद्बोधदीपनस्थापनान्यथ।<br />
+तत्संवित्तिस्तदापत्तिरिति सञ्ज्ञाभिशब्दिता॥१३॥</span><br />
+<span class="pv-iast">Kṣepākrānticidudbodhadīpanasthāpanānyatha|<br />
 Tatsaṁvittistadāpattiriti sañjñābhiśabditā||30.13||</span></p>
 
-<p class="ta-st" id="v30.14"><a class="ta-num" href="#v30.14">30.14</a> <span class="pv-iast">Etāvatī mahāvyāptirmūrtitvenātra kīrtitā|<br />
+<p class="ta-st" id="v30.14"><a class="ta-num" href="#v30.14">30.14</a> <span class="pv-sa" lang="sa">एतावती महाव्याप्तिर्मूर्तित्वेनात्र कीर्तिता।<br />
+परिणामस्तल्लयश्च नमस्कारः स उच्यते॥१४॥</span><br />
+<span class="pv-iast">Etāvatī mahāvyāptirmūrtitvenātra kīrtitā|<br />
 Pariṇāmastallayaśca namaskāraḥ sa ucyate||30.14||</span></p>
 
-<p class="ta-st" id="v30.15"><a class="ta-num" href="#v30.15">30.15</a> <span class="pv-iast">Eṣa tryarṇojjhito'dhastāddīrghaiḥ ṣaḍbhiḥ svarairyutaḥ|<br />
+<p class="ta-st" id="v30.15"><a class="ta-num" href="#v30.15">30.15</a> <span class="pv-sa" lang="sa">एष त्र्यर्णोज्झितोऽधस्ताद्दीर्घैः षड्भिः स्वरैर्युतः।<br />
+षडङ्गानि हृदादीनि वक्त्राण्यस्य च कल्पयेत्॥१५॥</span><br />
+<span class="pv-iast">Eṣa tryarṇojjhito'dhastāddīrghaiḥ ṣaḍbhiḥ svarairyutaḥ|<br />
 Ṣaḍaṅgāni hṛdādīni vaktrāṇyasya ca kalpayet||30.15||</span></p>
 
-<p class="ta-st" id="v30.16"><a class="ta-num" href="#v30.16">30.16</a> <span class="pv-iast">Kṣayaravalabījaistu dīptairbinduvibhūṣitaiḥ|<br />
+<p class="ta-st" id="v30.16"><a class="ta-num" href="#v30.16">30.16</a> <span class="pv-sa" lang="sa">क्षयरवलबीजैस्तु दीप्तैर्बिन्दुविभूषितैः।<br />
+झकारसंहृतिप्राणाः सषष्ठस्वरबिन्दुकाः॥१६॥</span><br />
+<span class="pv-iast">Kṣayaravalabījaistu dīptairbinduvibhūṣitaiḥ|<br />
 Jhakārasaṁhṛtiprāṇāḥ saṣaṣṭhasvarabindukāḥ||30.16||</span></p>
 
-<p class="ta-st" id="v30.17"><a class="ta-num" href="#v30.17">30.17</a> <span class="pv-iast">Eṣa bhairavasadbhāvaścandrārdhādivibhūṣitaḥ|<br />
+<p class="ta-st" id="v30.17"><a class="ta-num" href="#v30.17">30.17</a> <span class="pv-sa" lang="sa">एष भैरवसद्भावश्चन्द्रार्धादिविभूषितः।<br />
+मातृकामालिनीमन्त्रौ प्रागेव समुदाहृतौ॥१७॥</span><br />
+<span class="pv-iast">Eṣa bhairavasadbhāvaścandrārdhādivibhūṣitaḥ|<br />
 Mātṛkāmālinīmantrau prāgeva samudāhṛtau||30.17||</span></p>
 
-<p class="ta-st" id="v30.18"><a class="ta-num" href="#v30.18">30.18</a> <span class="pv-iast">Oṅkāro'tha caturthyantā sañjñā natiriti kramāt|<br />
+<p class="ta-st" id="v30.18"><a class="ta-num" href="#v30.18">30.18</a> <span class="pv-sa" lang="sa">ओङ्कारोऽथ चतुर्थ्यन्ता सञ्ज्ञा नतिरिति क्रमात्।<br />
+गणेशादिषु मन्त्रः स्याद्बीजं येषु न चोदितम्॥१८॥</span><br />
+<span class="pv-iast">Oṅkāro'tha caturthyantā sañjñā natiriti kramāt|<br />
 Gaṇeśādiṣu mantraḥ syādbījaṁ yeṣu na coditam||30.18||</span></p>
 
-<p class="ta-st" id="v30.19"><a class="ta-num" href="#v30.19">30.19</a> <span class="pv-iast">Nāmādyakṣaramākārabinducandrādidīpitam|<br />
+<p class="ta-st" id="v30.19"><a class="ta-num" href="#v30.19">30.19</a> <span class="pv-sa" lang="sa">नामाद्यक्षरमाकारबिन्दुचन्द्रादिदीपितम्।<br />
+सर्वेषामेव बीजानां तच्चतुर्दशषष्ठयुक्॥१९॥</span><br />
+<span class="pv-iast">Nāmādyakṣaramākārabinducandrādidīpitam|<br />
 Sarveṣāmeva bījānāṁ taccaturdaśaṣaṣṭhayuk||30.19||</span></p>
 
-<p class="ta-st" id="v30.20"><a class="ta-num" href="#v30.20">30.20</a> <span class="pv-iast">Āmantritānyaghoryāditritayasya kramoditaiḥ|<br />
+<p class="ta-st" id="v30.20"><a class="ta-num" href="#v30.20">30.20</a> <span class="pv-sa" lang="sa">आमन्त्रितान्यघोर्यादित्रितयस्य क्रमोदितैः।<br />
+बीजैर्विसर्गिणी माया हुं हकारो विसर्गवान्॥२०॥</span><br />
+<span class="pv-iast">Āmantritānyaghoryāditritayasya kramoditaiḥ|<br />
 Bījairvisargiṇī māyā huṁ hakāro visargavān||30.20||</span></p>
 
-<p class="ta-st" id="v30.21"><a class="ta-num" href="#v30.21">30.21</a> <span class="pv-iast">Punardevītrayasyāpi kramādāmantraṇatrayam|<br />
+<p class="ta-st" id="v30.21"><a class="ta-num" href="#v30.21">30.21</a> <span class="pv-sa" lang="sa">पुनर्देवीत्रयस्यापि क्रमादामन्त्रणत्रयम्।<br />
+द्वितीयस्मिन्पदेऽकार एकारस्येह च स्मृतः॥२१॥</span><br />
+<span class="pv-iast">Punardevītrayasyāpi kramādāmantraṇatrayam|<br />
 Dvitīyasminpade'kāra ekārasyeha ca smṛtaḥ||30.21||</span></p>
 
-<p class="ta-st" id="v30.22"><a class="ta-num" href="#v30.22">30.22</a> <span class="pv-iast">Tataḥ śaktidvayāmantro luptaṁ tatrāntyamakṣaram|<br />
+<p class="ta-st" id="v30.22"><a class="ta-num" href="#v30.22">30.22</a> <span class="pv-sa" lang="sa">ततः शक्तिद्वयामन्त्रो लुप्तं तत्रान्त्यमक्षरम्।<br />
+हेऽग्निवर्णावुभौ पञ्चस्वरयुक्तौ परौ पृथक्॥२२॥</span><br />
+<span class="pv-iast">Tataḥ śaktidvayāmantro luptaṁ tatrāntyamakṣaram|<br />
 He'gnivarṇāvubhau pañcasvarayuktau parau pṛthak||30.22||</span></p>
 
-<p class="ta-st" id="v30.23"><a class="ta-num" href="#v30.23">30.23</a> <span class="pv-iast">Akārayuktāvastraṁ huṁ ha visargī punaḥ śaraḥ|<br />
+<p class="ta-st" id="v30.23"><a class="ta-num" href="#v30.23">30.23</a> <span class="pv-sa" lang="sa">अकारयुक्तावस्त्रं हुं ह विसर्गी पुनः शरः।<br />
+तारेण सह वस्वग्निवर्णार्धार्णद्वयाधिका॥२३॥</span><br />
+<span class="pv-iast">Akārayuktāvastraṁ huṁ ha visargī punaḥ śaraḥ|<br />
 Tāreṇa saha vasvagnivarṇārdhārṇadvayādhikā||30.23||</span></p>
 
-<p class="ta-st" id="v30.24"><a class="ta-num" href="#v30.24">30.24</a> <span class="pv-iast">Eṣā parāparādevyā vidyā śrītrikaśāsane|<br />
+<p class="ta-st" id="v30.24"><a class="ta-num" href="#v30.24">30.24</a> <span class="pv-sa" lang="sa">एषा परापरादेव्या विद्या श्रीत्रिकशासने।<br />
+पञ्चषट्पञ्चवेदाक्षिवह्निनेत्राक्षरं पदम्॥२४॥</span><br />
+<span class="pv-iast">Eṣā parāparādevyā vidyā śrītrikaśāsane|<br />
 Pañcaṣaṭpañcavedākṣivahninetrākṣaraṁ padam||30.24||</span></p>
 
-<p class="ta-st" id="v30.25"><a class="ta-num" href="#v30.25">30.25</a> <span class="pv-iast">Aghoryādau saptake syātpibanyāḥ pariśiṣṭakam|<br />
+<p class="ta-st" id="v30.25"><a class="ta-num" href="#v30.25">30.25</a> <span class="pv-sa" lang="sa">अघोर्यादौ सप्तके स्यात्पिबन्याः परिशिष्टकम्।<br />
+प्रत्येकवर्णगोऽप्युक्तः सिद्धयोगीश्वरीमते॥२५॥</span><br />
+<span class="pv-iast">Aghoryādau saptake syātpibanyāḥ pariśiṣṭakam|<br />
 Pratyekavarṇago'pyuktaḥ siddhayogīśvarīmate||30.25||</span></p>
 
-<p class="ta-st" id="v30.26"><a class="ta-num" href="#v30.26">30.26</a> <span class="pv-iast">Devatācakravinyāsaḥ sa bahutvānna lipyate|<br />
+<p class="ta-st" id="v30.26"><a class="ta-num" href="#v30.26">30.26</a> <span class="pv-sa" lang="sa">देवताचक्रविन्यासः स बहुत्वान्न लिप्यते।<br />
+माया विसर्गिणी हूं फट् चेति मन्त्रोऽपरात्मकः॥२६॥</span><br />
+<span class="pv-iast">Devatācakravinyāsaḥ sa bahutvānna lipyate|<br />
 Māyā visargiṇī hūṁ phaṭ ceti mantro'parātmakaḥ||30.26||</span></p>
 
-<p class="ta-st" id="v30.27"><a class="ta-num" href="#v30.27">30.27</a> <span class="pv-iast">Parāyāstūktasadvyāptirjīvaḥ sahacaturdaśaḥ|<br />
+<p class="ta-st" id="v30.27"><a class="ta-num" href="#v30.27">30.27</a> <span class="pv-sa" lang="sa">परायास्तूक्तसद्व्याप्तिर्जीवः सहचतुर्दशः।<br />
+सानेकभेदा त्रिशिरःशास्त्रे प्रोक्ता महेशिना॥२७॥</span><br />
+<span class="pv-iast">Parāyāstūktasadvyāptirjīvaḥ sahacaturdaśaḥ|<br />
 Sānekabhedā triśiraḥśāstre proktā maheśinā||30.27||</span></p>
 
-<p class="ta-st" id="v30.28"><a class="ta-num" href="#v30.28">30.28</a> <span class="pv-iast">Svarūpato'vibhinnāpi racanānekasaṅkulā|<br />
+<p class="ta-st" id="v30.28"><a class="ta-num" href="#v30.28">30.28</a> <span class="pv-sa" lang="sa">स्वरूपतोऽविभिन्नापि रचनानेकसङ्कुला।<br />
+जीवः प्राणस्थ एवात्र प्राणो वा जीवसंस्थितः॥२८॥</span><br />
+<span class="pv-iast">Svarūpato'vibhinnāpi racanānekasaṅkulā|<br />
 Jīvaḥ prāṇastha evātra prāṇo vā jīvasaṁsthitaḥ||30.28||</span></p>
 
-<p class="ta-st" id="v30.29"><a class="ta-num" href="#v30.29">30.29</a> <span class="pv-iast">Ādhārādheyabhāvenāvinābhāvayogataḥ|<br />
+<p class="ta-st" id="v30.29"><a class="ta-num" href="#v30.29">30.29</a> <span class="pv-sa" lang="sa">आधाराधेयभावेनाविनाभावयोगतः।<br />
+हंसं चामृतमध्यस्थं कालरुद्रविभेदितम्॥२९॥</span><br />
+<span class="pv-iast">Ādhārādheyabhāvenāvinābhāvayogataḥ|<br />
 Haṁsaṁ cāmṛtamadhyasthaṁ kālarudravibheditam||30.29||</span></p>
 
-<p class="ta-st" id="v30.30"><a class="ta-num" href="#v30.30">30.30</a> <span class="pv-iast">Bhuvaneśaśiroyuktamanaṅgadvayayojitam|<br />
+<p class="ta-st" id="v30.30"><a class="ta-num" href="#v30.30">30.30</a> <span class="pv-sa" lang="sa">भुवनेशशिरोयुक्तमनङ्गद्वययोजितम्।<br />
+दीप्ताद्दीप्ततरं ज्ञेयं षट्चक्रक्रमयोजितम्॥३०॥</span><br />
+<span class="pv-iast">Bhuvaneśaśiroyuktamanaṅgadvayayojitam|<br />
 Dīptāddīptataraṁ jñeyaṁ ṣaṭcakrakramayojitam||30.30||</span></p>
 
-<p class="ta-st" id="v30.31"><a class="ta-num" href="#v30.31">30.31</a> <span class="pv-iast">Prāṇaṁ daṇḍāsanasthaṁ tu guhyaśaktīcchayā yutam|<br />
+<p class="ta-st" id="v30.31"><a class="ta-num" href="#v30.31">30.31</a> <span class="pv-sa" lang="sa">प्राणं दण्डासनस्थं तु गुह्यशक्तीच्छया युतम्।<br />
+परेयं वाचिकोद्दिष्टा महाज्ञानस्वरूपतः॥३१॥</span><br />
+<span class="pv-iast">Prāṇaṁ daṇḍāsanasthaṁ tu guhyaśaktīcchayā yutam|<br />
 Pareyaṁ vācikoddiṣṭā mahājñānasvarūpataḥ||30.31||</span></p>
 
-<p class="ta-st" id="v30.32"><a class="ta-num" href="#v30.32">30.32</a> <span class="pv-iast">Sphuṭaṁ bhairavahṛjjñānamidaṁ tvekākṣaraṁ param|<br />
+<p class="ta-st" id="v30.32"><a class="ta-num" href="#v30.32">30.32</a> <span class="pv-sa" lang="sa">स्फुटं भैरवहृज्ज्ञानमिदं त्वेकाक्षरं परम्।<br />
+अमृतं केवलं खस्थं यद्वा सावित्रिकायुतम्॥३२॥</span><br />
+<span class="pv-iast">Sphuṭaṁ bhairavahṛjjñānamidaṁ tvekākṣaraṁ param|<br />
 Amṛtaṁ kevalaṁ khasthaṁ yadvā sāvitrikāyutam||30.32||</span></p>
 
-<p class="ta-st" id="v30.33"><a class="ta-num" href="#v30.33">30.33</a> <span class="pv-iast">Śūnyadvayasamopetaṁ parāyā hṛdayaṁ param|<br />
+<p class="ta-st" id="v30.33"><a class="ta-num" href="#v30.33">30.33</a> <span class="pv-sa" lang="sa">शून्यद्वयसमोपेतं पराया हृदयं परम्।<br />
+युग्मयागे प्रसिद्धं तु कर्तव्यं तत्त्ववेदिभिः॥३३॥</span><br />
+<span class="pv-iast">Śūnyadvayasamopetaṁ parāyā hṛdayaṁ param|<br />
 Yugmayāge prasiddhaṁ tu kartavyaṁ tattvavedibhiḥ||30.33||</span></p>
 
-<p class="ta-st" id="v30.34"><a class="ta-num" href="#v30.34">30.34</a> <span class="pv-iast">Anye'pyekākṣarā ye tvekavīravidhānataḥ|<br />
+<p class="ta-st" id="v30.34"><a class="ta-num" href="#v30.34">30.34</a> <span class="pv-sa" lang="sa">अन्येऽप्येकाक्षरा ये त्वेकवीरविधानतः।<br />
+गुप्ता गुप्ततरास्ते त्वङ्गाभिजनवर्जिताः॥३४॥</span><br />
+<span class="pv-iast">Anye'pyekākṣarā ye tvekavīravidhānataḥ|<br />
 Guptā guptatarāste tvaṅgābhijanavarjitāḥ||30.34||</span></p>
 
-<p class="ta-st" id="v30.35"><a class="ta-num" href="#v30.35">30.35</a> <span class="pv-iast">Yaṣṭavyāḥ sādhakendraistu kulasthāḥ siddhidāyakāḥ|<br />
+<p class="ta-st" id="v30.35"><a class="ta-num" href="#v30.35">30.35</a> <span class="pv-sa" lang="sa">यष्टव्याः साधकेन्द्रैस्तु कुलस्थाः सिद्धिदायकाः।<br />
+कुलक्रमविधानेन सूक्ष्मविज्ञानयोगतः॥३५॥</span><br />
+<span class="pv-iast">Yaṣṭavyāḥ sādhakendraistu kulasthāḥ siddhidāyakāḥ|<br />
 Kulakramavidhānena sūkṣmavijñānayogataḥ||30.35||</span></p>
 
-<p class="ta-st" id="v30.36"><a class="ta-num" href="#v30.36">30.36</a> <span class="pv-iast">Anuṣṭheyāḥ sadā devi striyā vā puruṣeṇa vā|<br />
+<p class="ta-st" id="v30.36"><a class="ta-num" href="#v30.36">30.36</a> <span class="pv-sa" lang="sa">अनुष्ठेयाः सदा देवि स्त्रिया वा पुरुषेण वा।<br />
+सकारो दीर्घषट्केन युक्तोऽङ्गान्याननानि तु॥३६॥</span><br />
+<span class="pv-iast">Anuṣṭheyāḥ sadā devi striyā vā puruṣeṇa vā|<br />
 Sakāro dīrghaṣaṭkena yukto'ṅgānyānanāni tu||30.36||</span></p>
 
-<p class="ta-st" id="v30.37"><a class="ta-num" href="#v30.37">30.37</a> <span class="pv-iast">Syātsa eva paraṁ hrasvapañcasvarakhasaṁyutaḥ|<br />
+<p class="ta-st" id="v30.37"><a class="ta-num" href="#v30.37">30.37</a> <span class="pv-sa" lang="sa">स्यात्स एव परं ह्रस्वपञ्चस्वरखसंयुतः।<br />
+ओङ्कारैः पञ्चभिर्मन्त्रो विद्याङ्गहृदयं भवेत्॥३७॥</span><br />
+<span class="pv-iast">Syātsa eva paraṁ hrasvapañcasvarakhasaṁyutaḥ|<br />
 Oṅkāraiḥ pañcabhirmantro vidyāṅgahṛdayaṁ bhavet||30.37||</span></p>
 
-<p class="ta-st" id="v30.38"><a class="ta-num" href="#v30.38">30.38</a> <span class="pv-iast">Praṇavaścāmṛte tejo mālini svāhayā saha|<br />
+<p class="ta-st" id="v30.38"><a class="ta-num" href="#v30.38">30.38</a> <span class="pv-sa" lang="sa">प्रणवश्चामृते तेजो मालिनि स्वाहया सह।<br />
+एकादशाक्षरं ब्रह्मशिरस्तन्मालिनीमते॥३८॥</span><br />
+<span class="pv-iast">Praṇavaścāmṛte tejo mālini svāhayā saha|<br />
 Ekādaśākṣaraṁ brahmaśirastanmālinīmate||30.38||</span></p>
 
-<p class="ta-st" id="v30.39"><a class="ta-num" href="#v30.39">30.39</a> <span class="pv-iast">Vedavedani hūṁ phaṭca praṇavādiyutā śikhā|<br />
+<p class="ta-st" id="v30.39"><a class="ta-num" href="#v30.39">30.39</a> <span class="pv-sa" lang="sa">वेदवेदनि हूं फट्च प्रणवादियुता शिखा।<br />
+वज्रिणे वज्रधराय स्वाहेत्योङ्कारपूर्वकम्॥३९॥</span><br />
+<span class="pv-iast">Vedavedani hūṁ phaṭca praṇavādiyutā śikhā|<br />
 Vajriṇe vajradharāya svāhetyoṅkārapūrvakam||30.39||</span></p>
 
-<p class="ta-st" id="v30.40"><a class="ta-num" href="#v30.40">30.40</a> <span class="pv-iast">Ekādaśākṣaraṁ varma puruṣṭutamiti smṛtam|<br />
+<p class="ta-st" id="v30.40"><a class="ta-num" href="#v30.40">30.40</a> <span class="pv-sa" lang="sa">एकादशाक्षरं वर्म पुरुष्टुतमिति स्मृतम्।<br />
+तारो द्विजिह्वः खशरस्वरयुग्जीव एव च॥४०॥</span><br />
+<span class="pv-iast">Ekādaśākṣaraṁ varma puruṣṭutamiti smṛtam|<br />
 Tāro dvijihvaḥ khaśarasvarayugjīva eva ca||30.40||</span></p>
 
-<p class="ta-st" id="v30.41"><a class="ta-num" href="#v30.41">30.41</a> <span class="pv-iast">Netrametatprakāśātma sarvasādhāraṇaṁ smṛtam|<br />
+<p class="ta-st" id="v30.41"><a class="ta-num" href="#v30.41">30.41</a> <span class="pv-sa" lang="sa">नेत्रमेतत्प्रकाशात्म सर्वसाधारणं स्मृतम्।<br />
+तारः श्लीं पशु हूं फट्च तदस्त्रं रसवर्णकम्॥४१॥</span><br />
+<span class="pv-iast">Netrametatprakāśātma sarvasādhāraṇaṁ smṛtam|<br />
 Tāraḥ ślīṁ paśu hūṁ phaṭca tadastraṁ rasavarṇakam||30.41||</span></p>
 
-<p class="ta-st" id="v30.42"><a class="ta-num" href="#v30.42">30.42</a> <span class="pv-iast">Laraṭakṣavayairdīrghaiḥ samayuktaiḥ sabindukaiḥ|<br />
+<p class="ta-st" id="v30.42"><a class="ta-num" href="#v30.42">30.42</a> <span class="pv-sa" lang="sa">लरटक्षवयैर्दीर्घैः समयुक्तैः सबिन्दुकैः।<br />
+इन्द्रादयस्तदस्त्राणि ह्रस्वैर्विष्णुप्रजापती॥४२॥</span><br />
+<span class="pv-iast">Laraṭakṣavayairdīrghaiḥ samayuktaiḥ sabindukaiḥ|<br />
 Indrādayastadastrāṇi hrasvairviṣṇuprajāpatī||30.42||</span></p>
 
-<p class="ta-st" id="v30.43"><a class="ta-num" href="#v30.43">30.43</a> <span class="pv-iast">Smṛtau turyadvitīyābhyāṁ hrasvābhyāṁ padmacakrake|<br />
+<p class="ta-st" id="v30.43"><a class="ta-num" href="#v30.43">30.43</a> <span class="pv-sa" lang="sa">स्मृतौ तुर्यद्वितीयाभ्यां ह्रस्वाभ्यां पद्मचक्रके।<br />
+नमः स्वाहा तथा वौषट् हुं वषट् फट् च जातयः॥४३॥</span><br />
+<span class="pv-iast">Smṛtau turyadvitīyābhyāṁ hrasvābhyāṁ padmacakrake|<br />
 Namaḥ svāhā tathā vauṣaṭ huṁ vaṣaṭ phaṭ ca jātayaḥ||30.43||</span></p>
 
-<p class="ta-st" id="v30.44"><a class="ta-num" href="#v30.44">30.44</a> <span class="pv-iast">Aṅgeṣu kramaśaḥ ṣaṭsu karmasvatha tadātmikāḥ|<br />
+<p class="ta-st" id="v30.44"><a class="ta-num" href="#v30.44">30.44</a> <span class="pv-sa" lang="sa">अङ्गेषु क्रमशः षट्सु कर्मस्वथ तदात्मिकाः।<br />
+जपे होमे तथाप्याये समुच्चाटेऽथ शान्तिके॥४४॥</span><br />
+<span class="pv-iast">Aṅgeṣu kramaśaḥ ṣaṭsu karmasvatha tadātmikāḥ|<br />
 Jape home tathāpyāye samuccāṭe'tha śāntike||30.44||</span></p>
 
-<p class="ta-st" id="v30.45"><a class="ta-num" href="#v30.45">30.45</a> <span class="pv-iast">Abhicāre ca mantrāṇāṁ namaskārādijātayaḥ|<br />
+<p class="ta-st" id="v30.45"><a class="ta-num" href="#v30.45">30.45</a> <span class="pv-sa" lang="sa">अभिचारे च मन्त्राणां नमस्कारादिजातयः।<br />
+अक्षिषण्मुनिवर्गेभ्यो द्वितीयाः सह बिन्दुना॥४५॥</span><br />
+<span class="pv-iast">Abhicāre ca mantrāṇāṁ namaskārādijātayaḥ|<br />
 Akṣiṣaṇmunivargebhyo dvitīyāḥ saha bindunā||30.45||</span></p>
 
-<p class="ta-st" id="v30.46"><a class="ta-num" href="#v30.46">30.46</a> <span class="pv-iast">Yonyarṇena ca mātṝṇāṁ sadbhāvaḥ kālakarṣiṇī|<br />
+<p class="ta-st" id="v30.46"><a class="ta-num" href="#v30.46">30.46</a> <span class="pv-sa" lang="sa">योन्यर्णेन च मातॄणां सद्भावः कालकर्षिणी।<br />
+आद्योज्झितो वाप्यन्तेन वर्जितो वाथ सम्मतः॥४६॥</span><br />
+<span class="pv-iast">Yonyarṇena ca mātṝṇāṁ sadbhāvaḥ kālakarṣiṇī|<br />
 Ādyojjhito vāpyantena varjito vātha sammataḥ||30.46||</span></p>
 
-<p class="ta-st" id="v30.47"><a class="ta-num" href="#v30.47">30.47</a> <span class="pv-iast">Jīvaḥ prāṇapuṭāntaḥsthaḥ kālānalasamadyutiḥ|<br />
+<p class="ta-st" id="v30.47"><a class="ta-num" href="#v30.47">30.47</a> <span class="pv-sa" lang="sa">जीवः प्राणपुटान्तःस्थः कालानलसमद्युतिः।<br />
+अतिदीप्तस्तु वामाङ्घ्रिर्भूषितो मूर्ध्नि बिन्दुना॥४७॥</span><br />
+<span class="pv-iast">Jīvaḥ prāṇapuṭāntaḥsthaḥ kālānalasamadyutiḥ|<br />
 Atidīptastu vāmāṅghrirbhūṣito mūrdhni bindunā||30.47||</span></p>
 
-<p class="ta-st" id="v30.48"><a class="ta-num" href="#v30.48">30.48</a> <span class="pv-iast">Dakṣajānugataścāyaṁ sarvamātṛgaṇārcitaḥ|<br />
+<p class="ta-st" id="v30.48"><a class="ta-num" href="#v30.48">30.48</a> <span class="pv-sa" lang="sa">दक्षजानुगतश्चायं सर्वमातृगणार्चितः।<br />
+अनेन प्राणिताः सर्वे ददते वाञ्छितं फलम्॥४८॥</span><br />
+<span class="pv-iast">Dakṣajānugataścāyaṁ sarvamātṛgaṇārcitaḥ|<br />
 Anena prāṇitāḥ sarve dadate vāñchitaṁ phalam||30.48||</span></p>
 
-<p class="ta-st" id="v30.49"><a class="ta-num" href="#v30.49">30.49</a> <span class="pv-iast">Sadbhāvaḥ paramo hyeṣa mātṝṇāṁ bhairavasya ca|<br />
+<p class="ta-st" id="v30.49"><a class="ta-num" href="#v30.49">30.49</a> <span class="pv-sa" lang="sa">सद्भावः परमो ह्येष मातॄणां भैरवस्य च।<br />
+तस्मादेनं जपेन्मन्त्री य इच्छेत्सिद्धिमुत्तमाम्॥४९॥</span><br />
+<span class="pv-iast">Sadbhāvaḥ paramo hyeṣa mātṝṇāṁ bhairavasya ca|<br />
 Tasmādenaṁ japenmantrī ya icchetsiddhimuttamām||30.49||</span></p>
 
-<p class="ta-st" id="v30.50"><a class="ta-num" href="#v30.50">30.50</a> <span class="pv-iast">Rudraśaktisamāveśo nityamatra pratiṣṭhitaḥ|<br />
+<p class="ta-st" id="v30.50"><a class="ta-num" href="#v30.50">30.50</a> <span class="pv-sa" lang="sa">रुद्रशक्तिसमावेशो नित्यमत्र प्रतिष्ठितः।<br />
+यस्मादेषा परा शक्तिर्भेदेनान्येन कीर्तिता॥५०॥</span><br />
+<span class="pv-iast">Rudraśaktisamāveśo nityamatra pratiṣṭhitaḥ|<br />
 Yasmādeṣā parā śaktirbhedenānyena kīrtitā||30.50||</span></p>
 
-<p class="ta-st" id="v30.51"><a class="ta-num" href="#v30.51">30.51</a> <span class="pv-iast">Yāvatyaḥ siddhayastantre tāḥ sarvāḥ kurute tviyam|<br />
+<p class="ta-st" id="v30.51"><a class="ta-num" href="#v30.51">30.51</a> <span class="pv-sa" lang="sa">यावत्यः सिद्धयस्तन्त्रे ताः सर्वाः कुरुते त्वियम्।<br />
+अङ्गवक्त्राणि चाप्यस्याः प्राग्वत्स्वरनियोगतः॥५१॥</span><br />
+<span class="pv-iast">Yāvatyaḥ siddhayastantre tāḥ sarvāḥ kurute tviyam|<br />
 Aṅgavaktrāṇi cāpyasyāḥ prāgvatsvaraniyogataḥ||30.51||</span></p>
 
-<p class="ta-st" id="v30.52"><a class="ta-num" href="#v30.52">30.52</a> <span class="pv-iast">Daṇḍo jīvastriśūlaṁ ca dakṣāṅgulyaparastanau|<br />
+<p class="ta-st" id="v30.52"><a class="ta-num" href="#v30.52">30.52</a> <span class="pv-sa" lang="sa">दण्डो जीवस्त्रिशूलं च दक्षाङ्गुल्यपरस्तनौ।<br />
+नाभिकण्ठौ मरुद्रुद्रौ विसर्गः सत्रिशूलकः॥५२॥</span><br />
+<span class="pv-iast">Daṇḍo jīvastriśūlaṁ ca dakṣāṅgulyaparastanau|<br />
 Nābhikaṇṭhau marudrudrau visargaḥ satriśūlakaḥ||30.52||</span></p>
 
-<p class="ta-st" id="v30.53"><a class="ta-num" href="#v30.53">30.53</a> <span class="pv-iast">Sarvayoginicakrāṇāmadhipo'yamudāhṛtaḥ|<br />
+<p class="ta-st" id="v30.53"><a class="ta-num" href="#v30.53">30.53</a> <span class="pv-sa" lang="sa">सर्वयोगिनिचक्राणामधिपोऽयमुदाहृतः।<br />
+अस्याप्युच्चारणादेव संवित्तिः स्यात्परोदिता॥५३॥</span><br />
+<span class="pv-iast">Sarvayoginicakrāṇāmadhipo'yamudāhṛtaḥ|<br />
 Asyāpyuccāraṇādeva saṁvittiḥ syātparoditā||30.53||</span></p>
 
-<p class="ta-st" id="v30.54"><a class="ta-num" href="#v30.54">30.54</a> <span class="pv-iast">Mahācaṇḍeti tu yogeśvaṛ ityaṣṭavarṇakam|<br />
+<p class="ta-st" id="v30.54"><a class="ta-num" href="#v30.54">30.54</a> <span class="pv-sa" lang="sa">महाचण्डेति तु योगेश्वऋ इत्यष्टवर्णकम्।<br />
+नवार्णेयं गुप्ततरा सद्भावः कालकर्षिणी॥५४॥</span><br />
+<span class="pv-iast">Mahācaṇḍeti tu yogeśvaṛ ityaṣṭavarṇakam|<br />
 Navārṇeyaṁ guptatarā sadbhāvaḥ kālakarṣiṇī||30.54||</span></p>
 
-<p class="ta-st" id="v30.55"><a class="ta-num" href="#v30.55">30.55</a> <span class="pv-iast">Śrīḍāmare mahāyāge parātparataroditā|<br />
+<p class="ta-st" id="v30.55"><a class="ta-num" href="#v30.55">30.55</a> <span class="pv-sa" lang="sa">श्रीडामरे महायागे परात्परतरोदिता।<br />
+सुधाच्छेदकषण्ठाद्यैर्बीजं छेदकमस्वरम्॥५५॥</span><br />
+<span class="pv-iast">Śrīḍāmare mahāyāge parātparataroditā|<br />
 Sudhācchedakaṣaṇṭhādyairbījaṁ chedakamasvaram||30.55||</span></p>
 
-<p class="ta-st" id="v30.56"><a class="ta-num" href="#v30.56">30.56</a> <span class="pv-iast">Adhyardhārṇā kālarātriḥ kṣurikā mālinīmate|<br />
+<p class="ta-st" id="v30.56"><a class="ta-num" href="#v30.56">30.56</a> <span class="pv-sa" lang="sa">अध्यर्धार्णा कालरात्रिः क्षुरिका मालिनीमते।<br />
+शतावर्तनया ह्यस्या जायते मूर्ध्नि वेदना॥५६॥</span><br />
+<span class="pv-iast">Adhyardhārṇā kālarātriḥ kṣurikā mālinīmate|<br />
 Śatāvartanayā hyasyā jāyate mūrdhni vedanā||30.56||</span></p>
 
-<p class="ta-st" id="v30.57"><a class="ta-num" href="#v30.57">30.57</a> <span class="pv-iast">Evaṁ pratyayamālocya mṛtyujiddhyānamāśrayet|<br />
+<p class="ta-st" id="v30.57"><a class="ta-num" href="#v30.57">30.57</a> <span class="pv-sa" lang="sa">एवं प्रत्ययमालोच्य मृत्युजिद्ध्यानमाश्रयेत्।<br />
+नैनां समुच्चरेद्देवि य इच्छेद्दीर्घजीवितम्॥५७॥</span><br />
+<span class="pv-iast">Evaṁ pratyayamālocya mṛtyujiddhyānamāśrayet|<br />
 Naināṁ samuccareddevi ya iccheddīrghajīvitam||30.57||</span></p>
 
-<p class="ta-st" id="v30.58"><a class="ta-num" href="#v30.58">30.58</a> <span class="pv-iast">Dvirdaṇḍāgnī śūlanabhaḥprāṇāśchettranalau tathā|<br />
+<p class="ta-st" id="v30.58"><a class="ta-num" href="#v30.58">30.58</a> <span class="pv-sa" lang="sa">द्विर्दण्डाग्नी शूलनभःप्राणाश्छेत्त्रनलौ तथा।<br />
+कूटाग्नी सविसर्गाश्च पञ्चाप्येतेऽथ पञ्चसु॥५८॥</span><br />
+<span class="pv-iast">Dvirdaṇḍāgnī śūlanabhaḥprāṇāśchettranalau tathā|<br />
 Kūṭāgnī savisargāśca pañcāpyete'tha pañcasu||30.58||</span></p>
 
-<p class="ta-st" id="v30.59"><a class="ta-num" href="#v30.59">30.59</a> <span class="pv-iast">Vyomasviti śivenoktaṁ tantrasadbhāvaśāsane|<br />
+<p class="ta-st" id="v30.59"><a class="ta-num" href="#v30.59">30.59</a> <span class="pv-sa" lang="sa">व्योमस्विति शिवेनोक्तं तन्त्रसद्भावशासने।<br />
+छेदिनी क्षुरिकेयं स्याद्यया योजयते परे॥५९॥</span><br />
+<span class="pv-iast">Vyomasviti śivenoktaṁ tantrasadbhāvaśāsane|<br />
 Chedinī kṣurikeyaṁ syādyayā yojayate pare||30.59||</span></p>
 
-<p class="ta-st" id="v30.60"><a class="ta-num" href="#v30.60">30.60</a> <span class="pv-iast">Bindvindvanalakūṭāgnimarutṣaṣṭhasvarairyutam|<br />
+<p class="ta-st" id="v30.60"><a class="ta-num" href="#v30.60">30.60</a> <span class="pv-sa" lang="sa">बिन्द्विन्द्वनलकूटाग्निमरुत्षष्ठस्वरैर्युतम्।<br />
+आपादतलमूर्धान्तं स्मरेदस्त्रमिदं ज्वलत्॥६०॥</span><br />
+<span class="pv-iast">Bindvindvanalakūṭāgnimarutṣaṣṭhasvarairyutam|<br />
 Āpādatalamūrdhāntaṁ smaredastramidaṁ jvalat||30.60||</span></p>
 
-<p class="ta-st" id="v30.61"><a class="ta-num" href="#v30.61">30.61</a> <span class="pv-iast">Kuñcanaṁ cāṅgulīnāṁ tu kartavyaṁ codanaṁ tataḥ|<br />
+<p class="ta-st" id="v30.61"><a class="ta-num" href="#v30.61">30.61</a> <span class="pv-sa" lang="sa">कुञ्चनं चाङ्गुलीनां तु कर्तव्यं चोदनं ततः।<br />
+जान्वादिपरचक्रान्तं चक्राच्चक्रं तु कुञ्चयेत्॥६१॥</span><br />
+<span class="pv-iast">Kuñcanaṁ cāṅgulīnāṁ tu kartavyaṁ codanaṁ tataḥ|<br />
 Jānvādiparacakrāntaṁ cakrāccakraṁ tu kuñcayet||30.61||</span></p>
 
-<p class="ta-st" id="v30.62"><a class="ta-num" href="#v30.62">30.62</a> <span class="pv-iast">Kathitaṁ sarahasyaṁ tu sadyonirvāṇadaṁ param|<br />
+<p class="ta-st" id="v30.62"><a class="ta-num" href="#v30.62">30.62</a> <span class="pv-sa" lang="sa">कथितं सरहस्यं तु सद्योनिर्वाणदं परम्।<br />
+अथोच्यते ब्रह्मविद्या सद्यःप्रत्ययदायिनी॥६२॥</span><br />
+<span class="pv-iast">Kathitaṁ sarahasyaṁ tu sadyonirvāṇadaṁ param|<br />
 Athocyate brahmavidyā sadyaḥpratyayadāyinī||30.62||</span></p>
 
-<p class="ta-st" id="v30.63"><a class="ta-num" href="#v30.63">30.63</a> <span class="pv-iast">Śivaḥ śrībhūtirājo yāmasmabhyaṁ pratyapādayat|<br />
+<p class="ta-st" id="v30.63"><a class="ta-num" href="#v30.63">30.63</a> <span class="pv-sa" lang="sa">शिवः श्रीभूतिराजो यामस्मभ्यं प्रत्यपादयत्।<br />
+सर्वेषामेव भूतानां मरणे समुपस्थिते॥६३॥</span><br />
+<span class="pv-iast">Śivaḥ śrībhūtirājo yāmasmabhyaṁ pratyapādayat|<br />
 Sarveṣāmeva bhūtānāṁ maraṇe samupasthite||30.63||</span></p>
 
-<p class="ta-st" id="v30.64"><a class="ta-num" href="#v30.64">30.64</a> <span class="pv-iast">Yayā paṭhitayotkramya jīvo yāti nirañjanam|<br />
+<p class="ta-st" id="v30.64"><a class="ta-num" href="#v30.64">30.64</a> <span class="pv-sa" lang="sa">यया पठितयोत्क्रम्य जीवो याति निरञ्जनम्।<br />
+या ज्ञानिनोऽपि सम्पूर्णकृत्यस्यापि श्रुता सती॥६४॥</span><br />
+<span class="pv-iast">Yayā paṭhitayotkramya jīvo yāti nirañjanam|<br />
 Yā jñānino'pi sampūrṇakṛtyasyāpi śrutā satī||30.64||</span></p>
 
-<p class="ta-st" id="v30.65"><a class="ta-num" href="#v30.65">30.65</a> <span class="pv-iast">Prāṇādicchedajāṁ mṛtyuvyathāṁ sadyo vyapohati|<br />
+<p class="ta-st" id="v30.65"><a class="ta-num" href="#v30.65">30.65</a> <span class="pv-sa" lang="sa">प्राणादिच्छेदजां मृत्युव्यथां सद्यो व्यपोहति।<br />
+यामाकर्ण्य महामोहविवशोऽपि क्रमाद्गतः॥६५॥</span><br />
+<span class="pv-iast">Prāṇādicchedajāṁ mṛtyuvyathāṁ sadyo vyapohati|<br />
 Yāmākarṇya mahāmohavivaśo'pi kramādgataḥ||30.65||</span></p>
 
-<p class="ta-st" id="v30.66"><a class="ta-num" href="#v30.66">30.66</a> <span class="pv-iast">Prabodhaṁ vaktṛsāmmukhyamabhyeti rabhasātsvayam|<br />
+<p class="ta-st" id="v30.66"><a class="ta-num" href="#v30.66">30.66</a> <span class="pv-sa" lang="sa">प्रबोधं वक्तृसाम्मुख्यमभ्येति रभसात्स्वयम्।<br />
+परमपदात्त्वमिहागाः सनातनस्त्वं जहीहि देहान्तम्॥६६॥</span><br />
+<span class="pv-iast">Prabodhaṁ vaktṛsāmmukhyamabhyeti rabhasātsvayam|<br />
 Paramapadāttvamihāgāḥ sanātanastvaṁ jahīhi dehāntam||30.66||</span></p>
 
-<p class="ta-st" id="v30.67"><a class="ta-num" href="#v30.67">30.67</a> <span class="pv-iast">Pādāṅguṣṭhādi vibho nibandhanaṁ bandhanaṁ hyugram|<br />
+<p class="ta-st" id="v30.67"><a class="ta-num" href="#v30.67">30.67</a> <span class="pv-sa" lang="sa">पादाङ्गुष्ठादि विभो निबन्धनं बन्धनं ह्युग्रम्।<br />
+आर्यावाक्यमिदं पूर्वं भुवनाख्यैः पदैर्भवेत्॥६७॥</span><br />
+<span class="pv-iast">Pādāṅguṣṭhādi vibho nibandhanaṁ bandhanaṁ hyugram|<br />
 Āryāvākyamidaṁ pūrvaṁ bhuvanākhyaiḥ padairbhavet||30.67||</span></p>
 
-<p class="ta-st" id="v30.68"><a class="ta-num" href="#v30.68">30.68</a> <span class="pv-iast">Gulphānte jānugataṁ jatrusthaṁ bandhanaṁ tathā meḍhre|<br />
+<p class="ta-st" id="v30.68"><a class="ta-num" href="#v30.68">30.68</a> <span class="pv-sa" lang="sa">गुल्फान्ते जानुगतं जत्रुस्थं बन्धनं तथा मेढ्रे।<br />
+जहिहि पुरमग्र्यमध्यं हृत्पद्मात्त्वं समुत्तिष्ठ॥६८॥</span><br />
+<span class="pv-iast">Gulphānte jānugataṁ jatrusthaṁ bandhanaṁ tathā meḍhre|<br />
 Jahihi puramagryamadhyaṁ hṛtpadmāttvaṁ samuttiṣṭha||30.68||</span></p>
 
-<p class="ta-st" id="v30.69"><a class="ta-num" href="#v30.69">30.69</a> <span class="pv-iast">Etāvadbhiḥ padairetadāryāvākyaṁ dvitīyakam|<br />
+<p class="ta-st" id="v30.69"><a class="ta-num" href="#v30.69">30.69</a> <span class="pv-sa" lang="sa">एतावद्भिः पदैरेतदार्यावाक्यं द्वितीयकम्।<br />
+हंस हयग्रीव विभो सदाशिवस्त्वं परोऽसि जीवाख्यः॥६९॥</span><br />
+<span class="pv-iast">Etāvadbhiḥ padairetadāryāvākyaṁ dvitīyakam|<br />
 Haṁsa hayagrīva vibho sadāśivastvaṁ paro'si jīvākhyaḥ||30.69||</span></p>
 
-<p class="ta-st" id="v30.70"><a class="ta-num" href="#v30.70">30.70</a> <span class="pv-iast">Ravisomavahnisaṅghaṭṭabindudeho hahaha samutkrāma|<br />
+<p class="ta-st" id="v30.70"><a class="ta-num" href="#v30.70">30.70</a> <span class="pv-sa" lang="sa">रविसोमवह्निसङ्घट्टबिन्दुदेहो हहह समुत्क्राम।<br />
+तृतीयमार्यावाक्यं प्राक्सङ्ख्यैरेकाधिकैः पदैः॥७०॥</span><br />
+<span class="pv-iast">Ravisomavahnisaṅghaṭṭabindudeho hahaha samutkrāma|<br />
 Tṛtīyamāryāvākyaṁ prāksaṅkhyairekādhikaiḥ padaiḥ||30.70||</span></p>
 
-<p class="ta-st" id="v30.71"><a class="ta-num" href="#v30.71">30.71</a> <span class="pv-iast">Haṁsamahāmantramayaḥ sanātanastvaṁ śubhāśubhāpekṣī|<br />
+<p class="ta-st" id="v30.71"><a class="ta-num" href="#v30.71">30.71</a> <span class="pv-sa" lang="sa">हंसमहामन्त्रमयः सनातनस्त्वं शुभाशुभापेक्षी।<br />
+मण्डलमध्यनिविष्टः शक्तिमहासेतुकारणमहार्थः॥७१॥</span><br />
+<span class="pv-iast">Haṁsamahāmantramayaḥ sanātanastvaṁ śubhāśubhāpekṣī|<br />
 Maṇḍalamadhyaniviṣṭaḥ śaktimahāsetukāraṇamahārthaḥ||30.71||</span></p>
 
-<p class="ta-st" id="v30.72"><a class="ta-num" href="#v30.72">30.72</a> <span class="pv-iast">Kamalobhayaviniviṣṭaḥ prabodhamāyāhi devatādeha|<br />
+<p class="ta-st" id="v30.72"><a class="ta-num" href="#v30.72">30.72</a> <span class="pv-sa" lang="sa">कमलोभयविनिविष्टः प्रबोधमायाहि देवतादेह।<br />
+आर्यावाक्यमिदं सार्धं रुद्रसङ्ख्यपदेरितम्॥७२॥</span><br />
+<span class="pv-iast">Kamalobhayaviniviṣṭaḥ prabodhamāyāhi devatādeha|<br />
 Āryāvākyamidaṁ sārdhaṁ rudrasaṅkhyapaderitam||30.72||</span></p>
 
-<p class="ta-st" id="v30.73"><a class="ta-num" href="#v30.73">30.73</a> <span class="pv-iast">Niḥśvāse tvapaśabdasya sthāne'styupa iti dhvaniḥ|<br />
+<p class="ta-st" id="v30.73"><a class="ta-num" href="#v30.73">30.73</a> <span class="pv-sa" lang="sa">निःश्वासे त्वपशब्दस्य स्थानेऽस्त्युप इति ध्वनिः।<br />
+अज्ञानात्त्वं बद्धः प्रबोधितोत्तिष्ठ देवादे॥७३॥</span><br />
+<span class="pv-iast">Niḥśvāse tvapaśabdasya sthāne'styupa iti dhvaniḥ|<br />
 Ajñānāttvaṁ baddhaḥ prabodhitottiṣṭha devāde||30.73||</span></p>
 
-<p class="ta-st" id="v30.74"><a class="ta-num" href="#v30.74">30.74</a> <span class="pv-iast">Etatpañcamamāryārdhavākyaṁ syātsaptabhiḥ padaiḥ|<br />
+<p class="ta-st" id="v30.74"><a class="ta-num" href="#v30.74">30.74</a> <span class="pv-sa" lang="sa">एतत्पञ्चममार्यार्धवाक्यं स्यात्सप्तभिः पदैः।<br />
+व्रज तालुमाह्वयान्तं ह्यौडम्बरघट्टितं महाद्वारम्॥७४॥</span><br />
+<span class="pv-iast">Etatpañcamamāryārdhavākyaṁ syātsaptabhiḥ padaiḥ|<br />
 Vraja tālumāhvayāntaṁ hyauḍambaraghaṭṭitaṁ mahādvāram||30.74||</span></p>
 
-<p class="ta-st" id="v30.75"><a class="ta-num" href="#v30.75">30.75</a> <span class="pv-iast">Prāpya prayāhi haṁho haṁho vā vāmadevapadam|<br />
+<p class="ta-st" id="v30.75"><a class="ta-num" href="#v30.75">30.75</a> <span class="pv-sa" lang="sa">प्राप्य प्रयाहि हंहो हंहो वा वामदेवपदम्।<br />
+आर्य्यावाक्यमिदं षष्ठं स्याच्चतुर्दशभिः पदैः॥७५॥</span><br />
+<span class="pv-iast">Prāpya prayāhi haṁho haṁho vā vāmadevapadam|<br />
 Āryyāvākyamidaṁ ṣaṣṭhaṁ syāccaturdaśabhiḥ padaiḥ||30.75||</span></p>
 
-<p class="ta-st" id="v30.76"><a class="ta-num" href="#v30.76">30.76</a> <span class="pv-iast">Granthīśvara paramātmanśānta mahātālurandhramāsādya|<br />
+<p class="ta-st" id="v30.76"><a class="ta-num" href="#v30.76">30.76</a> <span class="pv-sa" lang="sa">ग्रन्थीश्वर परमात्मन्शान्त महातालुरन्ध्रमासाद्य।<br />
+उत्क्रम हे देहेश्वर निरञ्जनं शिवपदं प्रयाह्याशु॥७६॥</span><br />
+<span class="pv-iast">Granthīśvara paramātmanśānta mahātālurandhramāsādya|<br />
 Utkrama he deheśvara nirañjanaṁ śivapadaṁ prayāhyāśu||30.76||</span></p>
 
-<p class="ta-st" id="v30.77"><a class="ta-num" href="#v30.77">30.77</a> <span class="pv-iast">Āryāvākyaṁ saptamaṁ syāttaccaturdaśabhiḥ padaiḥ|<br />
+<p class="ta-st" id="v30.77"><a class="ta-num" href="#v30.77">30.77</a> <span class="pv-sa" lang="sa">आर्यावाक्यं सप्तमं स्यात्तच्चतुर्दशभिः पदैः।<br />
+प्रभञ्जनस्त्वमित्येवं पाठो निःश्वासशासने॥७७॥</span><br />
+<span class="pv-iast">Āryāvākyaṁ saptamaṁ syāttaccaturdaśabhiḥ padaiḥ|<br />
 Prabhañjanastvamityevaṁ pāṭho niḥśvāsaśāsane||30.77||</span></p>
 
-<p class="ta-st" id="v30.78"><a class="ta-num" href="#v30.78">30.78</a> <span class="pv-iast">Ākramya madhyamārgaṁ prāṇāpānau samāhṛtya|<br />
+<p class="ta-st" id="v30.78"><a class="ta-num" href="#v30.78">30.78</a> <span class="pv-sa" lang="sa">आक्रम्य मध्यमार्गं प्राणापानौ समाहृत्य।<br />
+धर्माधर्मौ त्यक्त्वा नारायण याहि शान्तान्तम्॥७८॥</span><br />
+<span class="pv-iast">Ākramya madhyamārgaṁ prāṇāpānau samāhṛtya|<br />
 Dharmādharmau tyaktvā nārāyaṇa yāhi śāntāntam||30.78||</span></p>
 
-<p class="ta-st" id="v30.79"><a class="ta-num" href="#v30.79">30.79</a> <span class="pv-iast">Āryāvākyamidaṁ proktamaṣṭamaṁ navabhiḥ padaiḥ|<br />
+<p class="ta-st" id="v30.79"><a class="ta-num" href="#v30.79">30.79</a> <span class="pv-sa" lang="sa">आर्यावाक्यमिदं प्रोक्तमष्टमं नवभिः पदैः।<br />
+हे ब्रह्मन्हे विष्णो हे रुद्र शिवोऽसि वासुदेवस्त्वम्॥७९॥</span><br />
+<span class="pv-iast">Āryāvākyamidaṁ proktamaṣṭamaṁ navabhiḥ padaiḥ|<br />
 He brahmanhe viṣṇo he rudra śivo'si vāsudevastvam||30.79||</span></p>
 
-<p class="ta-st" id="v30.80"><a class="ta-num" href="#v30.80">30.80</a> <span class="pv-iast">Agnīṣomasanātanamṛtpiṇḍaṁ jahihi he mahākāśa|<br />
+<p class="ta-st" id="v30.80"><a class="ta-num" href="#v30.80">30.80</a> <span class="pv-sa" lang="sa">अग्नीषोमसनातनमृत्पिण्डं जहिहि हे महाकाश।<br />
+एतद्भुवनसङ्ख्यातैरार्य्यावाक्यं प्रकीर्तितम्॥८०॥</span><br />
+<span class="pv-iast">Agnīṣomasanātanamṛtpiṇḍaṁ jahihi he mahākāśa|<br />
 Etadbhuvanasaṅkhyātairāryyāvākyaṁ prakīrtitam||30.80||</span></p>
 
-<p class="ta-st" id="v30.81"><a class="ta-num" href="#v30.81">30.81</a> <span class="pv-iast">Sanātma tripiṇḍamiti mahākośamiti sthitam|<br />
+<p class="ta-st" id="v30.81"><a class="ta-num" href="#v30.81">30.81</a> <span class="pv-sa" lang="sa">सनात्म त्रिपिण्डमिति महाकोशमिति स्थितम्।<br />
+पदत्रयं तु निःश्वासमुकुटोत्तरकादिषु॥८१॥</span><br />
+<span class="pv-iast">Sanātma tripiṇḍamiti mahākośamiti sthitam|<br />
 Padatrayaṁ tu niḥśvāsamukuṭottarakādiṣu||30.81||</span></p>
 
-<p class="ta-st" id="v30.82"><a class="ta-num" href="#v30.82">30.82</a> <span class="pv-iast">Aṅguṣṭhamātramamalamāvaraṇaṁ jahihi he mahāsūkṣma|<br />
+<p class="ta-st" id="v30.82"><a class="ta-num" href="#v30.82">30.82</a> <span class="pv-sa" lang="sa">अङ्गुष्ठमात्रममलमावरणं जहिहि हे महासूक्ष्म।<br />
+आर्य्यावाक्यमिदं षड्भिः पदैर्दशममुच्यते॥८२॥</span><br />
+<span class="pv-iast">Aṅguṣṭhamātramamalamāvaraṇaṁ jahihi he mahāsūkṣma|<br />
 Āryyāvākyamidaṁ ṣaḍbhiḥ padairdaśamamucyate||30.82||</span></p>
 
-<p class="ta-st" id="v30.83"><a class="ta-num" href="#v30.83">30.83</a> <span class="pv-iast">Alaṁ dviriti sūkṣmaṁ cetyevaṁ śrīmukuṭottare|<br />
+<p class="ta-st" id="v30.83"><a class="ta-num" href="#v30.83">30.83</a> <span class="pv-sa" lang="sa">अलं द्विरिति सूक्ष्मं चेत्येवं श्रीमुकुटोत्तरे।<br />
+पुरुषस्त्वं प्रकृतिमयैर्बद्धोऽहङ्कारतन्तुना बन्धैः॥८३॥</span><br />
+<span class="pv-iast">Alaṁ dviriti sūkṣmaṁ cetyevaṁ śrīmukuṭottare|<br />
 Puruṣastvaṁ prakṛtimayairbaddho'haṅkāratantunā bandhaiḥ||30.83||</span></p>
 
-<p class="ta-st" id="v30.84"><a class="ta-num" href="#v30.84">30.84</a> <span class="pv-iast">Abhavābhava nityodita paramātmaṁstyaja sarāgamadhvānam|<br />
+<p class="ta-st" id="v30.84"><a class="ta-num" href="#v30.84">30.84</a> <span class="pv-sa" lang="sa">अभवाभव नित्योदित परमात्मंस्त्यज सरागमध्वानम्।<br />
+एतत्त्रयोदशपदं स्यादार्यावाक्यमुत्तमम्॥८४॥</span><br />
+<span class="pv-iast">Abhavābhava nityodita paramātmaṁstyaja sarāgamadhvānam|<br />
 Etattrayodaśapadaṁ syādāryāvākyamuttamam||30.84||</span></p>
 
-<p class="ta-st" id="v30.85"><a class="ta-num" href="#v30.85">30.85</a> <span class="pv-iast">Hrīṁhūmmantraśarīramavilambamāśu tvamehi dehāntam|<br />
+<p class="ta-st" id="v30.85"><a class="ta-num" href="#v30.85">30.85</a> <span class="pv-sa" lang="sa">ह्रींहूम्मन्त्रशरीरमविलम्बमाशु त्वमेहि देहान्तम्।<br />
+आर्यार्धवाक्यमेतत्स्याद्द्वादशं षट्पदं परम्॥८५॥</span><br />
+<span class="pv-iast">Hrīṁhūmmantraśarīramavilambamāśu tvamehi dehāntam|<br />
 Āryārdhavākyametatsyāddvādaśaṁ ṣaṭpadaṁ param||30.85||</span></p>
 
-<p class="ta-st" id="v30.86"><a class="ta-num" href="#v30.86">30.86</a> <span class="pv-iast">Tadidaṁ guṇabhūtamayaṁ tyaja sva ṣāṭkośikaṁ piṇḍam|<br />
+<p class="ta-st" id="v30.86"><a class="ta-num" href="#v30.86">30.86</a> <span class="pv-sa" lang="sa">तदिदं गुणभूतमयं त्यज स्व षाट्कोशिकं पिण्डम्।<br />
+स्यात्त्रयोदशमार्यार्धं पदैः सप्तभिरीदृशम्॥८६॥</span><br />
+<span class="pv-iast">Tadidaṁ guṇabhūtamayaṁ tyaja sva ṣāṭkośikaṁ piṇḍam|<br />
 Syāttrayodaśamāryārdhaṁ padaiḥ saptabhirīdṛśam||30.86||</span></p>
 
-<p class="ta-st" id="v30.87"><a class="ta-num" href="#v30.87">30.87</a> <span class="pv-iast">Mā dehaṁ bhūtamayaṁ pragṛhyatāṁ śāśvataṁ mahādeham|<br />
+<p class="ta-st" id="v30.87"><a class="ta-num" href="#v30.87">30.87</a> <span class="pv-sa" lang="sa">मा देहं भूतमयं प्रगृह्यतां शाश्वतं महादेहम्।<br />
+आर्यार्धवाक्यं तावद्भिः पदैरेतच्चतुर्दशम्॥८७॥</span><br />
+<span class="pv-iast">Mā dehaṁ bhūtamayaṁ pragṛhyatāṁ śāśvataṁ mahādeham|<br />
 Āryārdhavākyaṁ tāvadbhiḥ padairetaccaturdaśam||30.87||</span></p>
 
-<p class="ta-st" id="v30.88"><a class="ta-num" href="#v30.88">30.88</a> <span class="pv-iast">Maṇḍalamamalamanantaṁ tridhā sthitaṁ gaccha bhittvaitat|<br />
+<p class="ta-st" id="v30.88"><a class="ta-num" href="#v30.88">30.88</a> <span class="pv-sa" lang="sa">मण्डलममलमनन्तं त्रिधा स्थितं गच्छ भित्त्वैतत्।<br />
+आर्यार्धवाक्यमष्टाभिः पदैः पञ्चदशं त्विदम्॥८८॥</span><br />
+<span class="pv-iast">Maṇḍalamamalamanantaṁ tridhā sthitaṁ gaccha bhittvaitat|<br />
 Āryārdhavākyamaṣṭābhiḥ padaiḥ pañcadaśaṁ tvidam||30.88||</span></p>
 
-<p class="ta-st" id="v30.89"><a class="ta-num" href="#v30.89">30.89</a> <span class="pv-iast">Sakaleyaṁ brahmavidyā syātpañcadaśabhiḥ sphuṭaiḥ|<br />
+<p class="ta-st" id="v30.89"><a class="ta-num" href="#v30.89">30.89</a> <span class="pv-sa" lang="sa">सकलेयं ब्रह्मविद्या स्यात्पञ्चदशभिः स्फुटैः।<br />
+वाक्यैः पञ्चाक्षरैस्त्वस्या निष्कला परिकीर्त्यते॥८९॥</span><br />
+<span class="pv-iast">Sakaleyaṁ brahmavidyā syātpañcadaśabhiḥ sphuṭaiḥ|<br />
 Vākyaiḥ pañcākṣaraistvasyā niṣkalā parikīrtyate||30.89||</span></p>
 
-<p class="ta-st" id="v30.90"><a class="ta-num" href="#v30.90">30.90</a> <span class="pv-iast">Prativākyaṁ yayādyantayojitā paripaṭhyate|<br />
+<p class="ta-st" id="v30.90"><a class="ta-num" href="#v30.90">30.90</a> <span class="pv-sa" lang="sa">प्रतिवाक्यं ययाद्यन्तयोजिता परिपठ्यते।<br />
+तारो माया वेदकलो मातृतारो नवात्मकः॥९०॥</span><br />
+<span class="pv-iast">Prativākyaṁ yayādyantayojitā paripaṭhyate|<br />
 Tāro māyā vedakalo mātṛtāro navātmakaḥ||30.90||</span></p>
 
-<p class="ta-st" id="v30.91"><a class="ta-num" href="#v30.91">30.91</a> <span class="pv-iast">Iti pañcākṣarāṇi syuḥ proktavyāptyanusārataḥ|<br />
+<p class="ta-st" id="v30.91"><a class="ta-num" href="#v30.91">30.91</a> <span class="pv-sa" lang="sa">इति पञ्चाक्षराणि स्युः प्रोक्तव्याप्त्यनुसारतः।<br />
+बिन्दुप्राणामृतजलं मरुत्षष्ठस्वरान्वितम्॥९१॥</span><br />
+<span class="pv-iast">Iti pañcākṣarāṇi syuḥ proktavyāptyanusārataḥ|<br />
 Binduprāṇāmṛtajalaṁ marutṣaṣṭhasvarānvitam||30.91||</span></p>
 
-<p class="ta-st" id="v30.92"><a class="ta-num" href="#v30.92">30.92</a> <span class="pv-iast">Etena śaktyuccārasthabījenālabhyate paśuḥ|<br />
+<p class="ta-st" id="v30.92"><a class="ta-num" href="#v30.92">30.92</a> <span class="pv-sa" lang="sa">एतेन शक्त्युच्चारस्थबीजेनालभ्यते पशुः।<br />
+कृतदीक्षाविधिः पूर्वं ब्रह्मघ्नोऽपि विशुद्ध्यति॥९२॥</span><br />
+<span class="pv-iast">Etena śaktyuccārasthabījenālabhyate paśuḥ|<br />
 Kṛtadīkṣāvidhiḥ pūrvaṁ brahmaghno'pi viśuddhyati||30.92||</span></p>
 
-<p class="ta-st" id="v30.93"><a class="ta-num" href="#v30.93">30.93</a> <span class="pv-iast">Laghutvena tulāśuddhiḥ sadyaḥpratyayakāriṇī|<br />
+<p class="ta-st" id="v30.93"><a class="ta-num" href="#v30.93">30.93</a> <span class="pv-sa" lang="sa">लघुत्वेन तुलाशुद्धिः सद्यःप्रत्ययकारिणी।<br />
+तारः शमरयैः पिण्डो नतिश्च चतुरर्णकम्॥९३॥</span><br />
+<span class="pv-iast">Laghutvena tulāśuddhiḥ sadyaḥpratyayakāriṇī|<br />
 Tāraḥ śamarayaiḥ piṇḍo natiśca caturarṇakam||30.93||</span></p>
 
-<p class="ta-st" id="v30.94"><a class="ta-num" href="#v30.94">30.94</a> <span class="pv-iast">Śākinīstobhanaṁ marma hṛdayaṁ jīvitaṁ tvidam|<br />
+<p class="ta-st" id="v30.94"><a class="ta-num" href="#v30.94">30.94</a> <span class="pv-sa" lang="sa">शाकिनीस्तोभनं मर्म हृदयं जीवितं त्विदम्।<br />
+षष्ठप्राणत्रिकूटोर्ध्वबाहुशूलाख्यबिन्दुभिः॥९४॥</span><br />
+<span class="pv-iast">Śākinīstobhanaṁ marma hṛdayaṁ jīvitaṁ tvidam|<br />
 Ṣaṣṭhaprāṇatrikūṭordhvabāhuśūlākhyabindubhiḥ||30.94||</span></p>
 
-<p class="ta-st" id="v30.95"><a class="ta-num" href="#v30.95">30.95</a> <span class="pv-iast">Anackanāsādhovaktracandrakhaṇḍaiśca maṇḍitam|<br />
+<p class="ta-st" id="v30.95"><a class="ta-num" href="#v30.95">30.95</a> <span class="pv-sa" lang="sa">अनच्कनासाधोवक्त्रचन्द्रखण्डैश्च मण्डितम्।<br />
+हृदयं भैरवाख्यं तु सर्वसंहारकारकम्॥९५॥</span><br />
+<span class="pv-iast">Anackanāsādhovaktracandrakhaṇḍaiśca maṇḍitam|<br />
 Hṛdayaṁ bhairavākhyaṁ tu sarvasaṁhārakārakam||30.95||</span></p>
 
-<p class="ta-st" id="v30.96"><a class="ta-num" href="#v30.96">30.96</a> <span class="pv-iast">Agnimaṇḍalamadhyasthabhairavānalatāpitāḥ|<br />
+<p class="ta-tr" id="t30.4" lang="en" markdown="1"><a class="ta-num" href="#t30.4">30.4–95</a><span class="ta-body"><ruby>Hrīṁ<rp> (</rp><rt>hrīṁ</rt><rp>)</rp></ruby> _(is)_ <ruby>within the power of the support<rp> (</rp><rt>ādhāra-śaktau</rt><rp>)</rp></ruby>. <ruby>They said<rp> (</rp><rt>prāhuḥ</rt><rp>)</rp></ruby> <ruby>that<rp> (</rp><rt>iti</rt><rp>)</rp></ruby> <ruby>the set of four letters<rp> (</rp><rt>varṇa-catuṣṭayam</rt><rp>)</rp></ruby> —<ruby>Kṣlāṁ, Kṣvīṁ, Vaṁ, and Kṣaṁ<rp> (</rp><rt>kṣlāṁ kṣvīṁ vaṁ kṣaṁ</rt><rp>)</rp></ruby>— _(is)_ in the group of four _(tattva-s or categories)_ <span class="pv-w">(catuṣṭaye)</span> starting with the earth element <span class="pv-note">— category 36 —</span> <span class="pv-w">(pṛthvī-prabhṛtau)</span>, <ruby>respectively<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-krama" class="pv-gl">kramāt</a></rt><rp>)</rp></ruby>. <ruby>Haṁ<rp> (</rp><rt>haṁ</rt><rp>)</rp></ruby> _(is)_ <ruby>in the tube/channel<rp> (</rp><rt>nāle</rt><rp>)</rp></ruby>. <ruby>Yaṁ, Raṁ, Laṁ, and Vaṁ<rp> (</rp><rt>yaṁ tathā raṁ laṁ vaṁ</rt><rp>)</rp></ruby> _(are)_ in the set of four _(constituted by)_ <ruby>Dharma, etc.<rp> (</rp><rt>dharma-ādi-catuṣṭaye</rt><rp>)</rp></ruby>; <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>Ṛṁ, Ṝṁ, Ḷṁ, and Ḹṁ<rp> (</rp><rt>ṛṁ ṝṁ ḷṁ ḹṁ</rt><rp>)</rp></ruby> are <span class="pv-note">— expecting "bhaveyuḥ" —</span> <span class="pv-w">(bhavet)</span> <ruby>in the group of four<rp> (</rp><rt>catuṣke</rt><rp>)</rp></ruby>, <ruby>in reverse order<rp> (</rp><rt>viparīta-kramāt</rt><rp>)</rp></ruby>. <ruby>This<rp> (</rp><rt>etad</rt><rp>)</rp></ruby> <ruby>"triad"<rp> (</rp><rt>trayam</rt><rp>)</rp></ruby> <ruby>Oṁ, Auṁ, and Haḥ<rp> (</rp><rt>oṁ auṁ haḥ</rt><rp>)</rp></ruby> _(is)_ the set of three _(formed by)_ Vidyā, Māyā, and Kalā <span class="pv-note">— or, another possible reading is "Vidyā, no Māyā and no Kalā" —</span> <span class="pv-w">(vidyā-māyā-kalā-traye or else vidyā-amāyā-akalā-traye)</span>; <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> Anusvāra and Visarga <span class="pv-note">— i.e. ṁ and ḥ —</span> <span class="pv-w">(anusvāra-visargau)</span> _(are)_ within the two categories _(called)_ Vidyeśa and Īśvara <span class="pv-note">— i.e. categories 5 and 4 —</span> <span class="pv-w">(vidyeśa-īśvara-tattvayoḥ)</span>. <ruby>From Ka to Bha<rp> (</rp><rt>ka-ādi-bha-antāḥ</rt><rp>)</rp></ruby> <ruby>in the stamens<rp> (</rp><rt>kesareṣu</rt><rp>)</rp></ruby>. <ruby>The vital energy<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-prana" class="pv-gl">prāṇaḥ</a></rt><rp>)</rp></ruby> <ruby>connected with the eight vowels<rp> (</rp><rt>aṣṭa-svara-saṁyutaḥ</rt><rp>)</rp></ruby> <ruby>together with Bindu<rp> (</rp><rt>sa-bindukaḥ</rt><rp>)</rp></ruby> _(is)_ <ruby>in the eigth petals<rp> (</rp><rt>daleṣu aṣṭasu</rt><rp>)</rp></ruby>. <ruby>Then<rp> (</rp><rt>atha</rt><rp>)</rp></ruby>, <ruby>the name<rp> (</rp><rt>svam nāma</rt><rp>)</rp></ruby> <ruby>of the group of nine<rp> (</rp><rt>navakasya</rt><rp>)</rp></ruby> <ruby>powers<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-shakti" class="pv-gl">śaktīnām</a></rt><rp>)</rp></ruby> <ruby>is<rp> (</rp><rt>syāt</rt><rp>)</rp></ruby> inflamed <span class="pv-note">— possibly "inflamed by Praṇava" —</span> <span class="pv-w">(dīpitam)</span>. <ruby>Śa, Ṣa, and Sa<rp> (</rp><rt>śa-ṣa-sāḥ</rt><rp>)</rp></ruby>, <ruby>along with Bindu<rp> (</rp><rt>sa-bindukā</rt><rp>)</rp></ruby>, _(are)_ <ruby>in the triad of maṇḍala-s<rp> (</rp><rt>maṇḍala-traye</rt><rp>)</rp></ruby>. <ruby>Kṣmaṁ<rp> (</rp><rt>kṣmaṁ</rt><rp>)</rp></ruby> _(is)_ in the Deceased One <span class="pv-note">— viz. in Sadāśiva —</span> <span class="pv-w">(prete)</span>. <ruby>He should imagine<rp> (</rp><rt>kalpayet</rt><rp>)</rp></ruby> _(that)_ <ruby>Jraṁ<rp> (</rp><rt>jraṁ</rt><rp>)</rp></ruby> _(is)_ <ruby>on the prongs of the trident<rp> (</rp><rt>śūla-śṛṅgeṣu</rt><rp>)</rp></ruby>. <ruby>These<rp> (</rp><rt>ime</rt><rp>)</rp></ruby> <ruby>are said to be<rp> (</rp><rt>smṛtāḥ</rt><rp>)</rp></ruby> <ruby>the Mantra-s<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-mantra" class="pv-gl">mantrāḥ</a></rt><rp>)</rp></ruby> —<ruby>one by one<rp> (</rp><rt>pṛthak</rt><rp>)</rp></ruby> _(and)_ <ruby>in regular order<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-krama" class="pv-gl">kramāt</a></rt><rp>)</rp></ruby>— <ruby>with reference to the worship of the Seat<rp> (</rp><rt>āsana-pūjāyām</rt><rp>)</rp></ruby>. <ruby>But<rp> (</rp><rt>tu</rt><rp>)</rp></ruby> <ruby>in the brief worship<rp> (</rp><rt>saṅkṣepa-pūjane</rt><rp>)</rp></ruby>, <ruby>previously<rp> (</rp><rt>prāk</rt><rp>)</rp></ruby> <ruby>having taken<rp> (</rp><rt>ādāya</rt><rp>)</rp></ruby> <ruby>the first<rp> (</rp><rt>ādyam</rt><rp>)</rp></ruby> <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>the last<rp> (</rp><rt>antyam</rt><rp>)</rp></ruby> Bījamantra <span class="pv-note">— i.e. seed Mantra —</span> <span class="pv-w">(bījakam)</span>, <ruby>he should worship<rp> (</rp><rt>arcayet</rt><rp>)</rp></ruby> starting with the power of the <ruby>support and ending in the prongs of the trident<rp> (</rp><rt>ādhāra-śakti-ādi-śūla-śṛṅga-antam</rt><rp>)</rp></ruby>. The Mantra of Ratiśekhara <span class="pv-note">— Ratiśekhara is the Bhairava lying down under the goddess Parāparā —</span> <span class="pv-w">(ratiśekhara-mantraḥ)</span> _(is constituted by)_ fire, <ruby>air, earth, water, the sixth vowel, and Bindu<rp> (</rp><rt>agni-māruta-pṛthvī-ambusa-ṣaṣṭha-svara-bindukam</rt><rp>)</rp></ruby>. <ruby>His<rp> (</rp><rt>asya</rt><rp>)</rp></ruby> <ruby>face and body/limbs<rp> (</rp><rt>vaktra-aṅgam</rt><rp>)</rp></ruby> _(are formed)_ <ruby>with the short and long vowels<rp> (</rp><rt>hrasva-dīrghakaiḥ</rt><rp>)</rp></ruby>. Fire, vital energy, <ruby>fire, withdrawal, Time, Indra, water, air<rp> (</rp><rt>agni-prāṇa-agni-saṁhāra-kāla-indra-ambu-samīraṇāḥ</rt><rp>)</rp></ruby>, along with <ruby>the sixth vowel, Bindu, the half-moon, etc.<rp> (</rp><rt>sa-ṣaṣṭha-svara-bindu-ardha-candra-ādyāḥ</rt><rp>)</rp></ruby> <ruby>are<rp> (</rp><rt>syuḥ</rt><rp>)</rp></ruby> _(the Mantra)_ of Navātmā <span class="pv-note">— Navātmā is the Bhairava lying down under the goddess Aparā —</span><span class="pv-w">(navātmanaḥ)</span>.</span></p>
+
+<p class="ta-tr" id="t30.4-2" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.4-2">·</a><span class="ta-body"><ruby>In the venerable Traiśiramata<rp> (</rp><rt>śrīmat-traiśirase mate</rt><rp>)</rp></ruby>, <ruby>the Pervasion<rp> (</rp><rt>vyāptiḥ</rt><rp>)</rp></ruby> <ruby>relating to Bindu, Nāda, etc.<rp> (</rp><rt>bindu-nāda-ādikā</rt><rp>)</rp></ruby> is called with _(these)_ <ruby>names<rp> (</rp><rt>sañjñā-abhiśabditā</rt><rp>)</rp></ruby>: "_**(1)**_ Projection, **_(2)_** Entering/rising, **_(3)_** Awakening of Consciousness, _**(4)**_ Inflaming, **_(5)_** Establishing <span class="pv-w">(kṣepa-ākrānti-cit-udbodha-dīpana-sthāpanāni)</span>, <ruby>and<rp> (</rp><rt>atha</rt><rp>)</rp></ruby> _**(6)**_ <ruby>Its Consciousness<rp> (</rp><rt>tad-saṁvittiḥ</rt><rp>)</rp></ruby>, _(and)_ _**(7)**_ <ruby>Getting that<rp> (</rp><rt>tad-āpattiḥ iti</rt><rp>)</rp></ruby>". <ruby>Such<rp> (</rp><rt>etāvatī</rt><rp>)</rp></ruby> <ruby>Great Pervasion<rp> (</rp><rt>mahā-vyāptiḥ</rt><rp>)</rp></ruby> _(is)_ <ruby>here<rp> (</rp><rt>atra</rt><rp>)</rp></ruby> <ruby>celebrated<rp> (</rp><rt>kīrtitā</rt><rp>)</rp></ruby> <ruby>as the Form<rp> (</rp><rt>mūrtitvena</rt><rp>)</rp></ruby>.</span></p>
+
+<p class="ta-tr" id="t30.4-3" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.4-3">·</a><span class="ta-body"><ruby>Salutation<rp> (</rp><rt>namaskāraḥ saḥ</rt><rp>)</rp></ruby> <ruby>is said to be<rp> (</rp><rt>ucyate</rt><rp>)</rp></ruby> <ruby>the transformation<rp> (</rp><rt>pariṇāmaḥ</rt><rp>)</rp></ruby> <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>dissolution in that<rp> (</rp><rt>tad-layaḥ</rt><rp>)</rp></ruby>. This <span class="pv-note">— the Mantra of Navātmā —</span> <span class="pv-w">(eṣaḥ)</span> <ruby>which is devoid of three letters<rp> (</rp><rt>tri-arṇa-ujjhitaḥ</rt><rp>)</rp></ruby> <ruby>previously<rp> (</rp><rt>adhastāt</rt><rp>)</rp></ruby>, <ruby>is furnished with<rp> (</rp><rt>yutaḥ</rt><rp>)</rp></ruby> <ruby>six long vowels<rp> (</rp><rt>dīrghaiḥ ṣaḍbhiḥ svaraiḥ</rt><rp>)</rp></ruby>. <ruby>He should imagine<rp> (</rp><rt>kalpayet</rt><rp>)</rp></ruby> <ruby>His<rp> (</rp><rt>asya</rt><rp>)</rp></ruby> <ruby>six limbs<rp> (</rp><rt>ṣaṭ-aṅgāni</rt><rp>)</rp></ruby> —<ruby>the Heart, etc.<rp> (</rp><rt>hṛd-ādīni</rt><rp>)</rp></ruby> <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>His<rp> (</rp><rt>asya</rt><rp>)</rp></ruby> <ruby>faces<rp> (</rp><rt>vaktrāṇi</rt><rp>)</rp></ruby> with the inflamed <ruby>seeds Kṣa, Ya, Ra, Va and La adorned with Bindu<rp> (</rp><rt>kṣa-ya-ra-va-la-bījaiḥ tu dīptaiḥ bindu-vibhūṣitaiḥ</rt><rp>)</rp></ruby> <span class="pv-note">— this is the literal translation, if this makes any sense; next we can have different interpretations —</span>. The <ruby>letter Jha, the withdrawal and the vital energy<rp> (</rp><rt>jha-kāra-saṁhṛti-prāṇāḥ</rt><rp>)</rp></ruby>, <ruby>together with the sixth vowel and Bindu<rp> (</rp><rt>sa-ṣaṣṭha-svara-bindukāḥ</rt><rp>)</rp></ruby>. <ruby>This<rp> (</rp><rt>eṣaḥ</rt><rp>)</rp></ruby> _(is the Mantra of)_ <ruby>Bhairavasadbhāva<rp> (</rp><rt>bhairavasadbhāvaḥ</rt><rp>)</rp></ruby>, <ruby>adorned with the Half-Moon, etc.<rp> (</rp><rt>candra-ardha-ādi-vibhūṣitaḥ</rt><rp>)</rp></ruby>. <ruby>The Mantra-s of Mātṛkā and Mālinī<rp> (</rp><rt>mātṛkā-mālinī-mantrau</rt><rp>)</rp></ruby> <ruby>have been mentioned<rp> (</rp><rt>samudāhṛtau</rt><rp>)</rp></ruby> <ruby>previously<rp> (</rp><rt>prāk eva</rt><rp>)</rp></ruby>. <ruby>Now<rp> (</rp><rt>atha</rt><rp>)</rp></ruby>, <ruby>the Mantra<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-mantra" class="pv-gl">mantraḥ</a></rt><rp>)</rp></ruby> <ruby>with reference to Gaṇeśa, etc.<rp> (</rp><rt>gaṇeśa-ādiṣu</rt><rp>)</rp></ruby> is _(formed)_ <span class="pv-w">(syāt)</span> <ruby>in this order<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-krama" class="pv-gl">kramāt</a></rt><rp>)</rp></ruby>: <ruby>"The word Oṁ<rp> (</rp><rt>oṁ-kāraḥ</rt><rp>)</rp></ruby> <ruby>and<rp> (</rp><rt>atha</rt><rp>)</rp></ruby> <ruby>the name<rp> (</rp><rt>sañjñā</rt><rp>)</rp></ruby> <ruby>declined in Dative case<rp> (</rp><rt>caturthī-antā</rt><rp>)</rp></ruby>, _(plus)_ a bow <span class="pv-note">— viz. the word "namaḥ" —</span> <span class="pv-w">(natiḥ iti)</span>". <ruby>The seed<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-bija" class="pv-gl">bījam</a></rt><rp>)</rp></ruby> regarding those _(deities)_ <span class="pv-w">(yeṣu)</span> is not mentioned _(in Mālinīvijayottaratantra)_ (na ca uditam). _(It is constituted by)_ the initial syllable of the names _(of such deities)_ <span class="pv-w">(nāma-ādi-akṣaram)</span>, inflamed <ruby>by the letter Ā, Bindu, Half-Moon, etc.<rp> (</rp><rt>ā-kāra-bindu-candra-ādi-dīpitam</rt><rp>)</rp></ruby>. <ruby>Thus<rp> (</rp><rt>tad</rt><rp>)</rp></ruby>, _(there is)_ a couple or pair of all the seeds with <ruby>regard to the fourteenth and the sixth vowels<rp> (</rp><rt>sarveṣām eva bījānām... caturdaśa-ṣaṣṭha-yuk</rt><rp>)</rp></ruby>. <ruby>This<rp> (</rp><rt>eṣā</rt><rp>)</rp></ruby> _(is)_ the Vidyā <span class="pv-note">— i.e. Mantra of a Goddess, in this context —</span> <span class="pv-w">(vidyā)</span> <ruby>of the Goddess Parāparā<rp> (</rp><rt>parāparā-devyāḥ</rt><rp>)</rp></ruby> _(such as described)_ <ruby>in the venerable Trikaśāsana<rp> (</rp><rt>śrī-trika-śāsane</rt><rp>)</rp></ruby>: _(This Vidyā consists)_ of the triad of Aghorī, etc. _(declined)_ in Vocative case <span class="pv-w">(āmantrita-anyaghorī-ādi-tritayasya)</span>, <ruby>with the seeds pronounced in succession<rp> (</rp><rt>krama-uditaiḥ... bījaiḥ</rt><rp>)</rp></ruby>. _(The three seeds are, the seed of)_ <ruby>Māyā<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-maya" class="pv-gl">māyā</a></rt><rp>)</rp></ruby> accompanied by a Visarga <span class="pv-note">— viz. by ḥ —</span> <span class="pv-w">(visargiṇī)</span>, <ruby>Huṁ<rp> (</rp><rt>huṁ</rt><rp>)</rp></ruby>, _(and)_ <ruby>the letter Ha<rp> (</rp><rt>ha-kāraḥ</rt><rp>)</rp></ruby> <ruby>with a Visarga<rp> (</rp><rt>visargavān</rt><rp>)</rp></ruby>. <ruby>Again<rp> (</rp><rt>punar</rt><rp>)</rp></ruby>, <ruby>the triad of Vocatives<rp> (</rp><rt>āmantraṇa-trayam</rt><rp>)</rp></ruby> <ruby>of the triad of Goddesses<rp> (</rp><rt>devī-trayasya api</rt><rp>)</rp></ruby>, <ruby>respectively<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-krama" class="pv-gl">kramāt</a></rt><rp>)</rp></ruby>, _(but)_ <ruby>in the second word<rp> (</rp><rt>dvitīyasmin pade</rt><rp>)</rp></ruby>, <ruby>the letter A<rp> (</rp><rt>a-kāraḥ</rt><rp>)</rp></ruby> <ruby>is mentioned<rp> (</rp><rt>smṛtaḥ</rt><rp>)</rp></ruby> <ruby>here<rp> (</rp><rt>iha</rt><rp>)</rp></ruby> <ruby>instead of E<rp> (</rp><rt>e-kārasya</rt><rp>)</rp></ruby>. <ruby>After that<rp> (</rp><rt>tatas</rt><rp>)</rp></ruby>, the invocation of the group of two powers <span class="pv-note">— expecting "śaktidvayāmantraṇam" —</span> <span class="pv-w">(śakti-dvaya-āmantraḥ)</span>. <ruby>There<rp> (</rp><rt>tatra</rt><rp>)</rp></ruby>, <ruby>the last<rp> (</rp><rt>antyam</rt><rp>)</rp></ruby> <ruby>syllable<rp> (</rp><rt>akṣaram</rt><rp>)</rp></ruby> <ruby>is dropped<rp> (</rp><rt>luptam</rt><rp>)</rp></ruby>. _(Next,)_ <ruby>"He"<rp> (</rp><rt>he</rt><rp>)</rp></ruby>. _(After the expression "He",)_ <ruby>both letters of fire<rp> (</rp><rt>agni-varṇau ubhau</rt><rp>)</rp></ruby> associated with the fifth vowel <span class="pv-note">— expecting "pañcamasvarayuktau" —</span> <span class="pv-w">(pañca-svara-yuktau)</span>. The following two _(letters)_ <span class="pv-w">(parau)</span> _(appear)_ <ruby>separately<rp> (</rp><rt>pṛthak</rt><rp>)</rp></ruby> _(and)_ <ruby>associated with the letter A<rp> (</rp><rt>a-kāra-yuktau</rt><rp>)</rp></ruby>. _(Then,)_ the weapon <span class="pv-note">— i.e. Phaṭ —</span> <span class="pv-w">(astram)</span>, <ruby>Huṁ<rp> (</rp><rt>huṁ</rt><rp>)</rp></ruby>, <ruby>Ha with Visarga<rp> (</rp><rt>ha visargī</rt><rp>)</rp></ruby>, _(and)_ <ruby>again<rp> (</rp><rt>punar</rt><rp>)</rp></ruby> the arrow <span class="pv-note">— viz. Phaṭ —</span> <span class="pv-w">(śaraḥ)</span>. Together with the Savior <span class="pv-note">— i.e. together with Oṁ —</span> <span class="pv-w">(tāreṇa saha)</span>, _(the Vidyā of Parāparā is made out of)_ thirty-eight <span class="pv-note">— Vasu stands for eight, and Agni for three —</span> <ruby>letters plus two half-letters<rp> (</rp><rt>vasu-agni-varṇa-ardha-arṇa-dvaya-adhikā</rt><rp>)</rp></ruby>. The expression_(s)_ <span class="pv-w">(<a href="/ksh/ta/glossary/#t-pada" class="pv-gl">padam</a>)</span> with reference to the group of seven, _(without Pibanī)_, <ruby>starting with Aghorī<rp> (</rp><rt>aghorī-ādau saptake</rt><rp>)</rp></ruby>, _(consist of)_ five, six, five, four, two, three, _(and)_ two syllables <span class="pv-w">(pañca-ṣaṭ-pañca-veda-akṣi-vahni-netra-akṣaram)</span>. The remaining one, _(consisting of eleven syllables,)_ <span class="pv-w">(pariśiṣṭakam)</span> <ruby>belongs to Pibanī<rp> (</rp><rt>syāt pivanyāḥ</rt><rp>)</rp></ruby>. <ruby>The nyāsa of the group of deities<rp> (</rp><rt>devatā-cakra-vinyāsaḥ</rt><rp>)</rp></ruby> related to each of the letters _(in the Mantra of Parāparā)_ <span class="pv-w">(pratyeka-varṇa-gaḥ)</span> <ruby>is also mentioned<rp> (</rp><rt>api uktaḥ</rt><rp>)</rp></ruby> <ruby>in the Siddhayogīśvarīmata<rp> (</rp><rt>siddhayogīśvarīmate</rt><rp>)</rp></ruby>. It <span class="pv-note">— i.e. this nyāsa —</span> <span class="pv-w">(saḥ)</span>, <ruby>since it is huge<rp> (</rp><rt>bahutvāt</rt><rp>)</rp></ruby>, is not taught _(here)_ <span class="pv-note">— "na lipyate" literally means "is not smeared, stuck, adhered, etc.", I would have expected to see "na likhyate", "is not written"; maybe the text has a typo —</span> (na lipyate). <ruby>The Mantra<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-mantra" class="pv-gl">mantraḥ</a></rt><rp>)</rp></ruby> <ruby>whose nature is Aparā<rp> (</rp><rt>aparā-ātmakaḥ</rt><rp>)</rp></ruby> _(consists of "The syllable of)_ <ruby>Māyā<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-maya" class="pv-gl">māyā</a></rt><rp>)</rp></ruby> furnished with Visarga <span class="pv-note">— viz. ḥ —</span> <span class="pv-w">(visargiṇī)</span>, <ruby>Hūṁ<rp> (</rp><rt>hūṁ</rt><rp>)</rp></ruby> <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>Phaṭ<rp> (</rp><rt>phaṭ... iti</rt><rp>)</rp></ruby>". <ruby>But<rp> (</rp><rt>tu</rt><rp>)</rp></ruby> <ruby>the pervasion of the aforesaid Being<rp> (</rp><rt>ukta-sat-vyāptiḥ</rt><rp>)</rp></ruby> <ruby>of Parā<rp> (</rp><rt>parāyāḥ</rt><rp>)</rp></ruby> _(is)_ the living being <span class="pv-note">— i.e. the letter S —</span> <span class="pv-w">(jīvaḥ)</span>, along with the fourteenth _(vowel)_ <span class="pv-note">— viz. Au, expecting "saha caturdaśena" —</span> <span class="pv-w">(saha-caturdaśaḥ)</span>, _(plus Visarga)._ _(This pervasion)_ <ruby>has been proclaimed<rp> (</rp><rt>proktā</rt><rp>)</rp></ruby> <ruby>by the Great Lord<rp> (</rp><rt>mahā-īśinā</rt><rp>)</rp></ruby>, <ruby>with many varieties<rp> (</rp><rt>sa-aneka-bhedā</rt><rp>)</rp></ruby>, <ruby>in the Triśirastantra<rp> (</rp><rt>triśiraḥśāstre</rt><rp>)</rp></ruby>. <ruby>Although<rp> (</rp><rt>api</rt><rp>)</rp></ruby> <ruby>by nature undivided<rp> (</rp><rt>svarūpatas avibhinnā</rt><rp>)</rp></ruby>, <ruby>it is possessed of many arrangements<rp> (</rp><rt>racanā-aneka-saṅkulā</rt><rp>)</rp></ruby>.</span></p>
+
+<p class="ta-tr" id="t30.4-4" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.4-4">·</a><span class="ta-body">"The living being <span class="pv-note">— S —</span> <span class="pv-w">(jīvaḥ)</span> is here in the vital energy <span class="pv-note">— H —</span> <span class="pv-w">(prāṇa-sthaḥ eva atra)</span>, <ruby>or<rp> (</rp><rt>vā</rt><rp>)</rp></ruby> <ruby>the vital energy<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-prana" class="pv-gl">prāṇaḥ</a></rt><rp>)</rp></ruby> <ruby>resides in the living being<rp> (</rp><rt>jīva-saṁsthitaḥ</rt><rp>)</rp></ruby>."</span></p>
+
+<p class="ta-tr" id="t30.4-5" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.4-5">·</a><span class="ta-body">"_(This happens)_ <ruby>due to the inseparable connection<rp> (</rp><rt>avinābhāva-yogatas</rt><rp>)</rp></ruby> in the <ruby>form of the support and that which is supported<rp> (</rp><rt>ādhāra-ādheya-bhāvena</rt><rp>)</rp></ruby>. The swan <span class="pv-note">— i.e. H, expecting "haṁsaḥ" —</span> <span class="pv-w">(haṁsam ca)</span> <ruby>residing in the middle of the Nectars<rp> (</rp><rt>amṛta-madhya-stham</rt><rp>)</rp></ruby>, divided/broken by Kālarudra <span class="pv-note">— Ū —</span> <span class="pv-w">(kālarudra-vibheditam)</span>, associated with the head of the lord of the worlds <span class="pv-note">— viz. AU —</span> <span class="pv-w">(bhuvana-īśa-śiras-yuktam)</span>, furnished with the two Anaṅga-s <span class="pv-note">— viz. Visarga —</span> <span class="pv-w">(anaṅga-dvaya-yojitam)</span>, successively <ruby>applied to the six cakra-s or wheels<rp> (</rp><rt>ṣaṭ-cakra-krama-yojitam</rt><rp>)</rp></ruby>, <ruby>is to be known<rp> (</rp><rt>jñeyam</rt><rp>)</rp></ruby> to be _(a Mantra)_ <ruby>which is more inflamed<rp> (</rp><rt>dīptataram</rt><rp>)</rp></ruby> than the _(most)_ <ruby>inflamed one<rp> (</rp><rt>dīptāt</rt><rp>)</rp></ruby>. <ruby>The vital energy<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-prana" class="pv-gl">prāṇam</a></rt><rp>)</rp></ruby> <ruby>residing in the staff as its seat<rp> (</rp><rt>daṇḍa-āsana-stham tu</rt><rp>)</rp></ruby>, <ruby>is endowed with the secret Power and the Will<rp> (</rp><rt>guhya-śakti-icchayā</rt><rp>)</rp></ruby>. <ruby>This<rp> (</rp><rt>iyam</rt><rp>)</rp></ruby> <ruby>Parā<rp> (</rp><rt>parā</rt><rp>)</rp></ruby> is described to be a denoting _(Power)_ <span class="pv-w">(vācikā-uddiṣṭā)</span>, because _(Her)_ <ruby>essential nature is Great Knowledge<rp> (</rp><rt>mahā-jñāna-svarūpatas</rt><rp>)</rp></ruby>. This (idam tu) <ruby>following<rp> (</rp><rt>param</rt><rp>)</rp></ruby> <ruby>single syllable<rp> (</rp><rt>eka-akṣaram</rt><rp>)</rp></ruby> _(is)_ <ruby>the evident<rp> (</rp><rt>sphuṭam</rt><rp>)</rp></ruby> <ruby>Knowledge of Bhairava's Heart<rp> (</rp><rt>bhairava-hṛd-jñānam</rt><rp>)</rp></ruby>, _(which is)_ <ruby>Nectar<rp> (</rp><rt>amṛtam</rt><rp>)</rp></ruby> <ruby>only<rp> (</rp><rt>kevalam</rt><rp>)</rp></ruby> <ruby>dwelling in the ether<rp> (</rp><rt>kha-stham</rt><rp>)</rp></ruby>. <ruby>Or else<rp> (</rp><rt>yad vā</rt><rp>)</rp></ruby>, _(this following single syllable)_ <ruby>is furnished with Sāvitrikā<rp> (</rp><rt>sāvitrikā-yutam</rt><rp>)</rp></ruby>, _(and)_ <ruby>endowed with a group of two voids<rp> (</rp><rt>śūnya-dvaya-samopetam</rt><rp>)</rp></ruby>. _(It is)_ <ruby>the Supreme<rp> (</rp><rt>param</rt><rp>)</rp></ruby> <ruby>Heart<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-hrdaya" class="pv-gl">hṛdayam</a></rt><rp>)</rp></ruby> <ruby>of Parā<rp> (</rp><rt>parāyāḥ</rt><rp>)</rp></ruby>. _(This monosyllabic Mantra,)_ <ruby>which is well-known<rp> (</rp><rt>prasiddham</rt><rp>)</rp></ruby>, is to be used <span class="pv-note">— lit. is to be performed —</span> <span class="pv-w">(kartavyam)</span> <ruby>during the sacrifice of the Pair<rp> (</rp><rt>yugma-yāge</rt><rp>)</rp></ruby> on the part of those who know the _(Supreme)_ <ruby>Principle<rp> (</rp><rt>tattva-vedibhiḥ</rt><rp>)</rp></ruby>. <ruby>Also<rp> (</rp><rt>api</rt><rp>)</rp></ruby>, <ruby>those<rp> (</rp><rt>te</rt><rp>)</rp></ruby> <ruby>other<rp> (</rp><rt>anye</rt><rp>)</rp></ruby> <ruby>monosyllables<rp> (</rp><rt>eka-akṣarāḥ</rt><rp>)</rp></ruby> <ruby>that<rp> (</rp><rt>ye</rt><rp>)</rp></ruby> <ruby>are secret<rp> (</rp><rt>guptāḥ</rt><rp>)</rp></ruby>, <ruby>very secret<rp> (</rp><rt>gupta-tarāḥ tu</rt><rp>)</rp></ruby>, devoid of limbs and faces <span class="pv-note">— lit. heads or ornaments of family —</span> <span class="pv-w">(aṅga-abhijana-varjitāḥ)</span>, <ruby>are to be worshiped<rp> (</rp><rt>yaṣṭavyāḥ</rt><rp>)</rp></ruby> <ruby>by the chiefs/best of adepts<rp> (</rp><rt>sādhaka-indraiḥ tu</rt><rp>)</rp></ruby> according to the procedure of the single hero <span class="pv-note">— i.e. the god is without his consort —</span> <span class="pv-w">(eka-vīra-vidhānataḥ)</span>. _(Those monosyllabic Mantra-s,)_ <ruby>residing in Kula<rp> (</rp><rt>kula-sthāḥ</rt><rp>)</rp></ruby>, give siddhi-s <span class="pv-note">— lit. "accomplishments", but also "supernatural powers" —</span> <span class="pv-w">(siddhi-dāyakāḥ)</span> through the procedure of the Kulakrama <span class="pv-note">— lit. the Kula method —</span> <span class="pv-w">(kula-krama-vidhānena)</span>, _(and)_ <ruby>by means of the subtle knowledge<rp> (</rp><rt>sūkṣma-vijñāna-yogatas</rt><rp>)</rp></ruby>. <ruby>O Goddess<rp> (</rp><rt>devi</rt><rp>)</rp></ruby>, _(they)_ <ruby>are to be always followed<rp> (</rp><rt>anuṣṭheyāḥ sadā</rt><rp>)</rp></ruby> <ruby>by a woman<rp> (</rp><rt>striyā</rt><rp>)</rp></ruby> <ruby>or<rp> (</rp><rt>vā... vā</rt><rp>)</rp></ruby> <ruby>by a man<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-purusa" class="pv-gl">puruṣeṇa</a></rt><rp>)</rp></ruby>". <ruby>The letter Sa<rp> (</rp><rt>sa-kāraḥ</rt><rp>)</rp></ruby> <ruby>associated<rp> (</rp><rt>yuktaḥ</rt><rp>)</rp></ruby> with the set of six long _(vowels)_ <span class="pv-w">(dīrgha-ṣaṭkena)</span> _(are)_ <ruby>the limbs<rp> (</rp><rt>aṅgāni</rt><rp>)</rp></ruby> _(of the Goddess Parā,)_ however (tu... param) it <span class="pv-note">— i.e. the same letter "Sa" —</span> <span class="pv-w">(saḥ eva)</span>, furnished with the five short vowels and the ether <span class="pv-note">— so one would think that the letter called ether would be "H", but not, it is "Ṁ" here —</span> <span class="pv-w">(hrasva-pañca-svara-kha-saṁyutaḥ)</span>, <ruby>is<rp> (</rp><rt>syāt</rt><rp>)</rp></ruby> _(Her)_ <ruby>faces<rp> (</rp><rt>ānanāni</rt><rp>)</rp></ruby>. <ruby>The Mantra<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-mantra" class="pv-gl">mantraḥ</a></rt><rp>)</rp></ruby> <ruby>endowed with five Oṁ-s<rp> (</rp><rt>oṁ-kāraiḥ pañcabhiḥ</rt><rp>)</rp></ruby> <ruby>is<rp> (</rp><rt>bhavet</rt><rp>)</rp></ruby> <ruby>the heart among the limbs of the Vidyā<rp> (</rp><rt>vidyā-aṅga-hṛdayam</rt><rp>)</rp></ruby>. The Brahmaśiras <span class="pv-note">— lit. the head of Brahmā —</span> <span class="pv-w">(brahma-śiras)</span> <ruby>in Mālinīmata<rp> (</rp><rt>mālinīmate</rt><rp>)</rp></ruby> <ruby>contains eleven syllables<rp> (</rp><rt>ekādaśa-akṣaram</rt><rp>)</rp></ruby>: Praṇava <span class="pv-note">— i.e. Oṁ —</span> <span class="pv-w">(praṇavaḥ)</span>, _(plus)_ <ruby>"amṛte tejo mālini"<rp> (</rp><rt>amṛte tejo mālini</rt><rp>)</rp></ruby>, <ruby>along with "svāhā"<rp> (</rp><rt>svāhayā saha</rt><rp>)</rp></ruby> <span class="pv-note">— viz. the full Mantra is "Oṁ amṛte tejo mālini svāhā" —</span>. The Śikhā _(Mantra)_ <span class="pv-note">— lit. Crest —</span> <span class="pv-w">(śikhā)</span> _(consists of)_ <ruby>"vedavedani hūṁ phaṭ"<rp> (</rp><rt>vedavedani hūṁ phaṭ ca</rt><rp>)</rp></ruby>, accompanied by Praṇava <span class="pv-note">— i.e. Oṁ —</span>, <ruby>etc.<rp> (</rp><rt>praṇava-ādi-yutā</rt><rp>)</rp></ruby> <span class="pv-note">— viz. "Oṁ vedavedani hūṁ phaṭ" —</span>. <ruby>"Vajriṇe vajradharāya svāhā"<rp> (</rp><rt>vajriṇe vajradharāya svāhā iti</rt><rp>)</rp></ruby>, <ruby>preceded by the word Oṁ<rp> (</rp><rt>oṁ-kāra-pūrvakam</rt><rp>)</rp></ruby>, _(is)_ <ruby>the eleven-syllabic<rp> (</rp><rt>ekādaśa-akṣaram</rt><rp>)</rp></ruby> <ruby>armor<rp> (</rp><rt>varma</rt><rp>)</rp></ruby> <ruby>called<rp> (</rp><rt>smṛtam</rt><rp>)</rp></ruby> <ruby>"Puruṣṭuta"<rp> (</rp><rt>puruṣṭutam iti</rt><rp>)</rp></ruby> <span class="pv-note">— i.e. "Oṁ vajriṇe vajradharāya svāhā" —</span>. The Savior <span class="pv-note">— i.e. Oṁ —</span> <span class="pv-w">(tāraḥ)</span>, <ruby>the two tongues<rp> (</rp><rt>dvi-jihvaḥ</rt><rp>)</rp></ruby>, <ruby>the pair of ether and the vowel arrow<rp> (</rp><rt>kha-śara-svara-yuk</rt><rp>)</rp></ruby>, <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>the living being<rp> (</rp><rt>jīvaḥ eva</rt><rp>)</rp></ruby>, _(are)_ <ruby>this<rp> (</rp><rt>etad</rt><rp>)</rp></ruby> <ruby>eye<rp> (</rp><rt>netram</rt><rp>)</rp></ruby> <ruby>which consists of light<rp> (</rp><rt>prakāśa-ātma</rt><rp>)</rp></ruby>, _(and)_ <ruby>is described<rp> (</rp><rt>smṛtam</rt><rp>)</rp></ruby> as _(a Mantra)_ <ruby>common to all<rp> (</rp><rt>sarva-sādhāraṇam</rt><rp>)</rp></ruby> <span class="pv-note">— according to Jayaratha, this Mantra would be: "Oṁ juṁ saḥ" —</span>. The Savior <span class="pv-note">— Oṁ —</span> <span class="pv-w">(tāraḥ)</span>, <ruby>"ślīṁ paśu hūṁ"<rp> (</rp><rt>ślīṁ paśu hūṁ</rt><rp>)</rp></ruby>, <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>"phaṭ"<rp> (</rp><rt>phaṭ</rt><rp>)</rp></ruby>: <ruby>That<rp> (</rp><rt>tad</rt><rp>)</rp></ruby> is the weapon _(Mantra)_ <span class="pv-w">(astram)</span> consisting of six syllables <span class="pv-note">— "rasa" stands for "six" —</span> <span class="pv-w">(rasa-varṇakam)</span>. <ruby>Indra, etc.<rp> (</rp><rt>indra-ādayaḥ</rt><rp>)</rp></ruby> endowed with the <ruby>letters 'la', 'ra', 'ṭa', 'kṣa', 'va' and 'ya'<rp> (</rp><rt>laraṭakṣavayaiḥ</rt><rp>)</rp></ruby> <ruby>provided with<rp> (</rp><rt>samāyuktaiḥ</rt><rp>)</rp></ruby> <ruby>long vowels<rp> (</rp><rt>dīrghaiḥ</rt><rp>)</rp></ruby> _(and)_ with bindu <span class="pv-note">— i.e. 'ṁ' —</span> <span class="pv-w">(sa-bindukaiḥ)</span>. _(And when they are provided with)_ <ruby>short vowels<rp> (</rp><rt>hrasvaiḥ</rt><rp>)</rp></ruby>, _(the wise one considers them to be)_ their weapons <span class="pv-note">— this reading comes from Mālinīvijayottaratantra 3.66: "... hrasvaistadastrāṇi vicakṣaṇaḥ" —</span> <span class="pv-w">(tad-astrāṇi)</span>. Viṣṇu and Prajāpati <span class="pv-note">— i.e. their Mantra-s —</span> <span class="pv-w">(viṣṇu-prajāpatī)</span> <ruby>are said to be<rp> (</rp><rt>smṛtau</rt><rp>)</rp></ruby> _(constituted)_ by the fourth and the second vowels <span class="pv-note">— i.e. "ī" and "ā" —</span> <span class="pv-w">(turya-dvitīyābhyām)</span>, _(while their weapons known as)_ <ruby>lotus and discus<rp> (</rp><rt>padma-cakrake</rt><rp>)</rp></ruby> _(are denoted)_ by _(the first and third)_ short vowels <span class="pv-note">— i.e. by "a" and "i"; this is not my invention, but Bhairava's teachings again in Mālinīvijayottaratantra 3.67: "Svarāvādyatṛtīyau tu vācakau padmacakrayoḥ" —</span> <span class="pv-w">(hrasvābhyām)</span>. The _(six)_ <ruby>jāti-s or classes<rp> (</rp><rt>jātayaḥ</rt><rp>)</rp></ruby> _(are)_: _**(1)**_ <ruby>Namaḥ<rp> (</rp><rt>namaḥ</rt><rp>)</rp></ruby>, _**(2)**_ <ruby>svāhā<rp> (</rp><rt>svāhā</rt><rp>)</rp></ruby>, _**(3)**_ <ruby>vauṣaṭ<rp> (</rp><rt>vauṣaṭ</rt><rp>)</rp></ruby>, _**(4)**_ <ruby>huṁ<rp> (</rp><rt>huṁ</rt><rp>)</rp></ruby>, _**(5)**_ <ruby>vaṣaṭ<rp> (</rp><rt>vaṣaṭ</rt><rp>)</rp></ruby>, <ruby>and<rp> (</rp><rt>tathā... ca</rt><rp>)</rp></ruby> _**(6)**_ <ruby>phaṭ<rp> (</rp><rt>phaṭ</rt><rp>)</rp></ruby>. <ruby>Those who are of that nature<rp> (</rp><rt>tad-ātmikāḥ</rt><rp>)</rp></ruby> _(are)_ <ruby>in the limbs<rp> (</rp><rt>aṅgeṣu</rt><rp>)</rp></ruby>, <ruby>in succession<rp> (</rp><rt>kramaśas</rt><rp>)</rp></ruby>, <ruby>and<rp> (</rp><rt>atha</rt><rp>)</rp></ruby> <ruby>in the six karma-s or rituals<rp> (</rp><rt>ṣaṭsu karmasu</rt><rp>)</rp></ruby>. <ruby>The jāti-s or classes namaḥ, etc.<rp> (</rp><rt>namaskāra-ādi-jātayaḥ</rt><rp>)</rp></ruby> <ruby>of the Mantra-s<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-mantra" class="pv-gl">mantrāṇām</a></rt><rp>)</rp></ruby> _(are employed)_: _**(1)**_ In the muttering <span class="pv-note">— namaḥ —</span> <span class="pv-w">(jape)</span>, _**(2)**_ in the act of offering oblations _(into the fire)_ <span class="pv-note">— svāhā —</span> <span class="pv-w">(<a href="/ksh/ta/glossary/#t-homa" class="pv-gl">home</a>)</span>, _**(3)**_ in the nourishment <span class="pv-note">— vauṣaṭ —</span> <span class="pv-w">(apyāye)</span>, _**(4)**_ in the expulsion <span class="pv-note">— huṁ —</span> <span class="pv-w">(samuccāṭe)</span>, _**(5)**_ in the act of expiation <span class="pv-note">— vaṣaṭ —</span> <span class="pv-w">(śāntike)</span>, <ruby>and<rp> (</rp><rt>tathā... atha... ca</rt><rp>)</rp></ruby> **_(6)_** in an incantation <span class="pv-note">— phaṭ —</span> <span class="pv-w">(abhicāre)</span>. <ruby>Kālakarṣiṇī<rp> (</rp><rt>kālakarṣiṇī</rt><rp>)</rp></ruby>, <ruby>the real Being<rp> (</rp><rt>sadbhāvaḥ</rt><rp>)</rp></ruby> <ruby>of the Mothers<rp> (</rp><rt>mātṝṇām</rt><rp>)</rp></ruby>, _(is composed of)_ the second _(letters)_ <span class="pv-w">(dvitīyāḥ)</span> from the varga-s or groups two, six and seven <span class="pv-note">— i.e. according to Jayaratha, from Gutturals, Labials and Semivowels —</span> <span class="pv-w">(akṣi-ṣaṭ-muni-vargebhyaḥ)</span>, together <ruby>with Bindu and the letter of the womb/uterus<rp> (</rp><rt>saha bindunā... yoni-arṇena ca</rt><rp>)</rp></ruby>. <ruby>Or<rp> (</rp><rt>vā</rt><rp>)</rp></ruby> <ruby>also<rp> (</rp><rt>api</rt><rp>)</rp></ruby> <ruby>it is allowed<rp> (</rp><rt>sammataḥ</rt><rp>)</rp></ruby> _(that the Mantra)_ <ruby>is devoid of the initial letter<rp> (</rp><rt>ādya-ujjhitaḥ... varjitaḥ</rt><rp>)</rp></ruby> <ruby>or<rp> (</rp><rt>vā atha</rt><rp>)</rp></ruby> of the final _(one)_ <span class="pv-w">(antena)</span>. <ruby>The living being<rp> (</rp><rt>jīvaḥ</rt><rp>)</rp></ruby> residing <ruby>inside the capsule/cavity of the vital energy<rp> (</rp><rt>prāṇa-puṭa-antar-sthaḥ</rt><rp>)</rp></ruby>, <ruby>equal in radiance to the fire of time<rp> (</rp><rt>kāla-anala-samadyutiḥ</rt><rp>)</rp></ruby>, <ruby>very inflamed<rp> (</rp><rt>ati-dīptaḥ tu</rt><rp>)</rp></ruby>, <ruby>the left foot<rp> (</rp><rt>vāma-aṅghriḥ</rt><rp>)</rp></ruby>, <ruby>adorned<rp> (</rp><rt>bhūṣitaḥ</rt><rp>)</rp></ruby> in _(its)_ <ruby>head<rp> (</rp><rt>mūrdhni</rt><rp>)</rp></ruby> <ruby>with the Bindu<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-bindu" class="pv-gl">bindunā</a></rt><rp>)</rp></ruby>, <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>dwelling in the right knee<rp> (</rp><rt>dakṣa-jānu-gataḥ</rt><rp>)</rp></ruby> <span class="pv-note">— according to the interpretion by Jayaratha, the Mantra would be "Hshphreṁ" —</span>. This _(Mantra)_ <span class="pv-w">(ayam)</span> <ruby>is worshiped by all the hosts of Mothers<rp> (</rp><rt>sarva-mātṛ-gaṇa-arcitaḥ</rt><rp>)</rp></ruby>. All of them <span class="pv-note">— it is in masculine gender, so it cannot be the Mothers —</span> <span class="pv-w">(sarve)</span> <ruby>are kept alive/animated/vivified<rp> (</rp><rt>prāṇitāḥ</rt><rp>)</rp></ruby> by it <span class="pv-note">— i.e. by Hshphreṁ —</span> <span class="pv-w">(anena)</span>, _(and)_ <ruby>they give<rp> (</rp><rt>dadate</rt><rp>)</rp></ruby> <ruby>the desired<rp> (</rp><rt>vāñchitam</rt><rp>)</rp></ruby> <ruby>fruit<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-phala" class="pv-gl">phalam</a></rt><rp>)</rp></ruby>. <ruby>It<rp> (</rp><rt>eṣaḥ</rt><rp>)</rp></ruby> _(is)_ <ruby>undoubtedly<rp> (</rp><rt>hi</rt><rp>)</rp></ruby> <ruby>the supreme<rp> (</rp><rt>paramaḥ</rt><rp>)</rp></ruby> <ruby>real Being<rp> (</rp><rt>sadbhāvaḥ</rt><rp>)</rp></ruby> <ruby>of the Mothers<rp> (</rp><rt>mātṝṇām</rt><rp>)</rp></ruby> <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>of Bhairava<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-bhairava" class="pv-gl">bhairavasya</a></rt><rp>)</rp></ruby>. <ruby>Therefore<rp> (</rp><rt>tasmāt</rt><rp>)</rp></ruby>, <ruby>the Mantrī<rp> (</rp><rt>mantrī</rt><rp>)</rp></ruby> <ruby>who<rp> (</rp><rt>yaḥ</rt><rp>)</rp></ruby> <ruby>wishes<rp> (</rp><rt>icchet</rt><rp>)</rp></ruby> <ruby>the most elevated<rp> (</rp><rt>uttamām</rt><rp>)</rp></ruby> <ruby>accomplishment<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-siddhi" class="pv-gl">siddhim</a></rt><rp>)</rp></ruby> <ruby>should mutter<rp> (</rp><rt>japet</rt><rp>)</rp></ruby> <ruby>it<rp> (</rp><rt>enam</rt><rp>)</rp></ruby>. <ruby>The penetration into the Power of Rudra<rp> (</rp><rt>rudra-śakti-samāveśaḥ</rt><rp>)</rp></ruby> <ruby>is always established<rp> (</rp><rt>nityam... pratiṣṭhitaḥ</rt><rp>)</rp></ruby> <ruby>in it<rp> (</rp><rt>atra</rt><rp>)</rp></ruby>, <ruby>because<rp> (</rp><rt>yasmāt</rt><rp>)</rp></ruby> <ruby>this<rp> (</rp><rt>eṣā</rt><rp>)</rp></ruby> <ruby>Supreme<rp> (</rp><rt>parā</rt><rp>)</rp></ruby> <ruby>Power<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-shakti" class="pv-gl">śaktiḥ</a></rt><rp>)</rp></ruby> <ruby>is said to appear<rp> (</rp><rt>kīrtitā</rt><rp>)</rp></ruby> in another way <span class="pv-note">— the translation "as another division" is also possible, but it sounds strange; the text is not clear here —</span> (bhedena anyena). As <ruby>many as are the siddhi-s or supernatural powers<rp> (</rp><rt>yāvatyaḥ siddhayaḥ</rt><rp>)</rp></ruby> <ruby>in the Tantra<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-tantra" class="pv-gl">tantre</a></rt><rp>)</rp></ruby>, this _(Vidyā of the Goddess Kālakarṣiṇī)_ <span class="pv-w">(iyam)</span> <ruby>produces<rp> (</rp><rt>kurute</rt><rp>)</rp></ruby> <ruby>indeed<rp> (</rp><rt>tu</rt><rp>)</rp></ruby> <ruby>them all<rp> (</rp><rt>tāḥ sarvāḥ</rt><rp>)</rp></ruby>. <ruby>And<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>even<rp> (</rp><rt>api</rt><rp>)</rp></ruby> <ruby>Her<rp> (</rp><rt>asyāḥ</rt><rp>)</rp></ruby> <ruby>limbs and faces<rp> (</rp><rt>aṅga-vaktrāṇi</rt><rp>)</rp></ruby> _(are formed)_ <ruby>through the employment of vowels<rp> (</rp><rt>svara-niyogatas</rt><rp>)</rp></ruby> <ruby>as before<rp> (</rp><rt>prāk-vat</rt><rp>)</rp></ruby>. <ruby>The staff<rp> (</rp><rt>daṇḍaḥ</rt><rp>)</rp></ruby>, <ruby>the living being<rp> (</rp><rt>jīvaḥ</rt><rp>)</rp></ruby>, <ruby>the trident<rp> (</rp><rt>triśūlam</rt><rp>)</rp></ruby>, <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>the right finger, the left breast<rp> (</rp><rt>dakṣa-aṅguli-apara-stanau</rt><rp>)</rp></ruby>, <ruby>the navel, the throat<rp> (</rp><rt>nābhi-kaṇṭhau</rt><rp>)</rp></ruby>, <ruby>the wind, Rudra<rp> (</rp><rt>marut-rudrau</rt><rp>)</rp></ruby>, <ruby>Visarga<rp> (</rp><rt>visargaḥ</rt><rp>)</rp></ruby>, <ruby>together with the trident<rp> (</rp><rt>sa-triśūlaḥ</rt><rp>)</rp></ruby>. This _(Mantra)_ <span class="pv-w">(ayam)</span> <ruby>is said to be<rp> (</rp><rt>udāhṛtaḥ</rt><rp>)</rp></ruby> <ruby>the king<rp> (</rp><rt>adhipaḥ</rt><rp>)</rp></ruby> <ruby>of all the circles/groups of Yoginī-s<rp> (</rp><rt>sarva-yogini-cakrāṇām</rt><rp>)</rp></ruby> <ruby>Through its pronunciation<rp> (</rp><rt>asya api uccāraṇāt eva</rt><rp>)</rp></ruby>, <ruby>the Consciousness<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-samvid" class="pv-gl">saṁvittiḥ</a></rt><rp>)</rp></ruby> <ruby>arisen from Parā<rp> (</rp><rt>parā-uditā</rt><rp>)</rp></ruby> <ruby>takes place<rp> (</rp><rt>syāt</rt><rp>)</rp></ruby> <span class="pv-note">— according to the interpretation given by Jayaratha, and according to the Mālinīvijayottaratantra (in 11.12-15), this Mantra would look like this: "Srjbhlkṣvyūauḥ" —</span>. <ruby>"Mahācaṇḍa"<rp> (</rp><rt>mahācaṇḍa iti</rt><rp>)</rp></ruby>, _(along with)_ <ruby>"yogeśva" + "ṛ" as the eight syllable<rp> (</rp><rt>yogeśva ṛ iti aṣṭa-varṇakam</rt><rp>)</rp></ruby>. <ruby>In the venerable Ḍāmaramahāyāga<rp> (</rp><rt>śrī-ḍāmare mahāyāge</rt><rp>)</rp></ruby>, this _(Vidyā)_ <span class="pv-w">(iyam)</span> <ruby>containing nine syllables<rp> (</rp><rt>nava-arṇā</rt><rp>)</rp></ruby> _(is)_ <ruby>the very secret<rp> (</rp><rt>guptatarā</rt><rp>)</rp></ruby> <ruby>real Being<rp> (</rp><rt>sadbhāvaḥ</rt><rp>)</rp></ruby> <ruby>Kālakarṣiṇī<rp> (</rp><rt>kālakarṣiṇī</rt><rp>)</rp></ruby> <ruby>arisen from the One who is more Supreme<rp> (</rp><rt>paratara-uditā</rt><rp>)</rp></ruby> <ruby>than the Supreme<rp> (</rp><rt>parāt</rt><rp>)</rp></ruby> <span class="pv-note">— this Vidyā would look like this according to Jayaratha: "Khphreṁ mahācaṇḍayogeśvṛ" —</span>. The Nectar, the cutter, the first of the eunuch/neuter vowels <span class="pv-note">— expecting "ṣaṇḍha" instead of "ṣaṇṭha" —</span> <span class="pv-w">(sudhā-chedaka-ṣaṇṭha-ādyaiḥ bījam)</span>, <ruby>the cutter<rp> (</rp><rt>chedakam</rt><rp>)</rp></ruby> <ruby>without the vowel<rp> (</rp><rt>asvaram</rt><rp>)</rp></ruby>. _(This Vidyā)_ <ruby>consisting of one and a half syllables<rp> (</rp><rt>adhi-ardha-arṇā</rt><rp>)</rp></ruby> _(is)_ the kṣurikā <span class="pv-note">— knife Mantra —</span> <span class="pv-w">(kṣurikā)</span> Kālarātri <span class="pv-note">— lit. "the black night of death" —</span> <span class="pv-w">(kāla-rātriḥ)</span> _(occurring)_ <ruby>in the Mālinīmata<rp> (</rp><rt>mālinīmate</rt><rp>)</rp></ruby>. By repeating her one hundred _(times)_ <span class="pv-w">(śata-āvartanayā hi asyāḥ)</span>, <ruby>a pain<rp> (</rp><rt>vedanā</rt><rp>)</rp></ruby> <ruby>in the head<rp> (</rp><rt>mūrdhni</rt><rp>)</rp></ruby> <ruby>takes place<rp> (</rp><rt>jāyate</rt><rp>)</rp></ruby>. <ruby>Thus<rp> (</rp><rt>evam</rt><rp>)</rp></ruby>, <ruby>having observed<rp> (</rp><rt>ālocya</rt><rp>)</rp></ruby> _(this)_ <ruby>symptom<rp> (</rp><rt>pratyayam</rt><rp>)</rp></ruby>, he <span class="pv-note">— the one being so foolish to repeat this Mantra one hundred times —</span> <ruby>should resort<rp> (</rp><rt>āśrayet</rt><rp>)</rp></ruby> to the meditation on Mṛtyujit <span class="pv-note">— Bhairava as the Conqueror of death —</span> <span class="pv-w">(mṛtyujit-dhyānam)</span>. <ruby>O Goddess<rp> (</rp><rt>devi</rt><rp>)</rp></ruby>, <ruby>he who<rp> (</rp><rt>yaḥ</rt><rp>)</rp></ruby> <ruby>wishes<rp> (</rp><rt>icchet</rt><rp>)</rp></ruby> <ruby>a long life<rp> (</rp><rt>dīrgha-jīvitam</rt><rp>)</rp></ruby> should not pronounce her! <span class="pv-note">— i.e. he should not pronounce this Vidyā! —</span> <span class="pv-w">(na enām samuccaret)</span> <span class="pv-note">— this Mantra would be, according to Jayaratha: "Skṛk" —</span>. <ruby>Two staffs and two fires<rp> (</rp><rt>dvis-daṇḍa-agnī</rt><rp>)</rp></ruby>, <ruby>the trident, the ether, the vital energy<rp> (</rp><rt>śūla-nabhas-prāṇāḥ</rt><rp>)</rp></ruby>, <ruby>the cutter and the fire<rp> (</rp><rt>chettṛ-analau</rt><rp>)</rp></ruby>, <ruby>as well as<rp> (</rp><rt>tathā</rt><rp>)</rp></ruby> <ruby>the summit and the fire<rp> (</rp><rt>kūṭa-agnī</rt><rp>)</rp></ruby>. And (ca... atha) <ruby>these<rp> (</rp><rt>etet</rt><rp>)</rp></ruby> five _(Mantra-s)_ <span class="pv-w">(pañca api)</span> <ruby>along with Visarga<rp> (</rp><rt>sa-visargāḥ</rt><rp>)</rp></ruby> _(are to be placed)_ <ruby>in the five ethers<rp> (</rp><rt>pañcasu... vyomasu</rt><rp>)</rp></ruby>. It has been said so (iti... uktam) <ruby>by Śiva<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-shiva" class="pv-gl">śivena</a></rt><rp>)</rp></ruby> <ruby>in the doctrine of Tantrasadbhāva<rp> (</rp><rt>tantrasadbhāva-śāsane</rt><rp>)</rp></ruby>. <ruby>This<rp> (</rp><rt>iyam</rt><rp>)</rp></ruby> _(is)_ <ruby>the cutting<rp> (</rp><rt>chedinī</rt><rp>)</rp></ruby> kṣurikā <span class="pv-note">— knife Mantra —</span> <span class="pv-w">(kṣurikā)</span> <ruby>by which<rp> (</rp><rt>yayā</rt><rp>)</rp></ruby> he <span class="pv-note">— the one repeating this Mantra —</span> <ruby>becomes united<rp> (</rp><rt>yojayate</rt><rp>)</rp></ruby> with the Supreme _(Principle)_ <span class="pv-w">(pare)</span> <span class="pv-note">— according to Jayaratha, these five Mantra-s would be "Rrḥ", "Rrḥ", "Hkṣjaḥ", "Kraḥ" and "Kṣraḥ" —</span>. <ruby>He should remember<rp> (</rp><rt>smaret</rt><rp>)</rp></ruby> <ruby>this<rp> (</rp><rt>idam</rt><rp>)</rp></ruby> <ruby>weapon<rp> (</rp><rt>astram</rt><rp>)</rp></ruby> endowed with Bindu, moon, <ruby>fire, summit, fire, wind, and the sixth vowel<rp> (</rp><rt>bindu-indu-anala-kūṭa-agni-marut-ṣaṣṭhasvaraiḥ yutam</rt><rp>)</rp></ruby> —<ruby>blazing<rp> (</rp><rt>jvalat</rt><rp>)</rp></ruby> <ruby>from the soles of the feet up to the head<rp> (</rp><rt>ā-pāda-tala-mūrdha-antam</rt><rp>)</rp></ruby>—. <ruby>The bending<rp> (</rp><rt>kuñcanam ca</rt><rp>)</rp></ruby> <ruby>of the fingers<rp> (</rp><rt>aṅgulīnām tu</rt><rp>)</rp></ruby> <ruby>is to be made<rp> (</rp><rt>kartavyam</rt><rp>)</rp></ruby>. <ruby>After that<rp> (</rp><rt>tatas</rt><rp>)</rp></ruby>, _(there is)_ the act of driving _(it)_ <span class="pv-w">(codanam)</span> <ruby>from the knees up to the supreme wheel<rp> (</rp><rt>jānu-ādi-para-cakra-antam</rt><rp>)</rp></ruby>. _(Finally,)_ he should bend _(each finger)_ <span class="pv-w">(kuñcayet)</span> <ruby>from wheel<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-cakra" class="pv-gl">cakrāt</a></rt><rp>)</rp></ruby> to wheel (cakram tu). _(This)_ supreme _(Mantra)_ <span class="pv-w">(param)</span> along with its secret (sa-rahasyam tu) <ruby>is said to<rp> (</rp><rt>kathitam</rt><rp>)</rp></ruby> <ruby>give immediate Liberation<rp> (</rp><rt>sadyas-nirvāṇa-dam</rt><rp>)</rp></ruby> <span class="pv-note">— the Mantra should be this one: "Srkṣryūṁ" —</span>. <ruby>Now<rp> (</rp><rt>atha</rt><rp>)</rp></ruby>, the Brahmavidyā _(Mantra)_ <span class="pv-w">(brahmavidyā)</span> —<ruby>which grants immediate conviction<rp> (</rp><rt>sadyas-pratyaya-dāyinī</rt><rp>)</rp></ruby>— <ruby>is described<rp> (</rp><rt>ucyate</rt><rp>)</rp></ruby>. <ruby>Śiva<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-shiva" class="pv-gl">śivaḥ</a></rt><rp>)</rp></ruby>, _(in the form of)_ <ruby>the venerable Bhūtirāja<rp> (</rp><rt>śrī-bhūtirājaḥ</rt><rp>)</rp></ruby>, <ruby>imparted<rp> (</rp><rt>pratyapādayat</rt><rp>)</rp></ruby> her <span class="pv-note">— i.e. Brahmavidyā —</span> <span class="pv-w">(yām)</span> <ruby>to us<rp> (</rp><rt>asmabhyam</rt><rp>)</rp></ruby>. When <ruby>the death of all the living beings approaches<rp> (</rp><rt>sarveṣām eva bhūtānām maraṇe samupasthite</rt><rp>)</rp></ruby>, by reciting which <span class="pv-note">— viz. by reciting the Brahmavidyā —</span> <span class="pv-w">(yayā paṭhitayā)</span>, <ruby>the individual soul<rp> (</rp><rt>jīvaḥ</rt><rp>)</rp></ruby>, ascending _(beyond the body)_ <span class="pv-w">(utkramya)</span>, <ruby>goes<rp> (</rp><rt>yāti</rt><rp>)</rp></ruby> to Nirañjana <span class="pv-note">— lit. to the Immaculate One, i.e. to the Immaculate State of Liberation; anyway, "Nirañjana" might also refer to the "Nirañjanatattva" residing in Kriyāśakti or Power of Action which is Parākuṇḍalinī —</span> <span class="pv-w">(nirañjanam)</span>.</span></p>
+
+<p class="ta-tr" id="t30.4-6" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.4-6">·</a><span class="ta-body">When _(this Brahmavidyā)_ <ruby>is listened<rp> (</rp><rt>yā... śrutā satī</rt><rp>)</rp></ruby> <ruby>from a Jñānī<rp> (</rp><rt>jñāninaḥ api</rt><rp>)</rp></ruby> _(or)_ <ruby>also<rp> (</rp><rt>api</rt><rp>)</rp></ruby> from <ruby>someone who has completed all of his duties<rp> (</rp><rt>sampūrṇa-kṛtyasya</rt><rp>)</rp></ruby> <ruby>immediately<rp> (</rp><rt>sadyas</rt><rp>)</rp></ruby> <ruby>drives away<rp> (</rp><rt>vyapohati</rt><rp>)</rp></ruby> <ruby>the pain of death<rp> (</rp><rt>mṛtyu-vyathām</rt><rp>)</rp></ruby> born <span class="pv-note">— i.e. the pain of death —</span> <ruby>from the severance of the vital energy, etc.<rp> (</rp><rt>prāṇa-ādi-cheda-jām</rt><rp>)</rp></ruby> <span class="pv-note">— such as Abhinavagupta described in the chapter 19, this Mantra should be recited in the ears of a dying person —</span>. <ruby>Having heard<rp> (</rp><rt>ākarṇya</rt><rp>)</rp></ruby> <ruby>which<rp> (</rp><rt>yām</rt><rp>)</rp></ruby>, <ruby>even<rp> (</rp><rt>api</rt><rp>)</rp></ruby> if he <span class="pv-note">— the dying person —</span> is powerless and subject to the great delusion <span class="pv-note">— viz. to Māyā —</span> <span class="pv-w">(mahā-moha-vivaśaḥ)</span>, <ruby>he gradually awakens<rp> (</rp><rt>kramāt gataḥ... prabodham</rt><rp>)</rp></ruby>, _(and)_ <ruby>by himself<rp> (</rp><rt>svayam</rt><rp>)</rp></ruby>, <ruby>impetuously<rp> (</rp><rt>rabhasāt</rt><rp>)</rp></ruby>, pays attention to the one who is uttering _(such a Mantra)_ <span class="pv-w">(vaktṛ-sāmmukhyam abhyeti)</span>. _(Now the short prayer to be intoned so the dying person can merge into Bhairava forever:)_ _**(1)**_ "You <span class="pv-note">— i.e. Bhairava —</span> <span class="pv-w">(tvam)</span>, <ruby>come<rp> (</rp><rt>āgāḥ</rt><rp>)</rp></ruby> <ruby>here<rp> (</rp><rt>iha</rt><rp>)</rp></ruby> <ruby>from the Supreme State<rp> (</rp><rt>parama-padāt</rt><rp>)</rp></ruby>! <ruby>You<rp> (</rp><rt>tvam</rt><rp>)</rp></ruby> _(are)_ <ruby>eternal<rp> (</rp><rt>sanātanaḥ</rt><rp>)</rp></ruby>! <ruby>Abandon<rp> (</rp><rt>jahīhi</rt><rp>)</rp></ruby> <ruby>the end of the body<rp> (</rp><rt>deha-antam</rt><rp>)</rp></ruby>! <ruby>Oh All-pervasive One<rp> (</rp><rt>vibho</rt><rp>)</rp></ruby>, <ruby>the fetter<rp> (</rp><rt>nibandhanam</rt><rp>)</rp></ruby> <ruby>starting from the great toes<rp> (</rp><rt>pāda-aṅguṣṭha-ādi</rt><rp>)</rp></ruby> _(is)_ <ruby>undoubtedly<rp> (</rp><rt>hi</rt><rp>)</rp></ruby> <ruby>formidable<rp> (</rp><rt>ugram</rt><rp>)</rp></ruby> <ruby>bondage<rp> (</rp><rt>bandhanam</rt><rp>)</rp></ruby>!". <ruby>This<rp> (</rp><rt>idam</rt><rp>)</rp></ruby> <ruby>first<rp> (</rp><rt>pūrvam</rt><rp>)</rp></ruby> <ruby>statement in Āryā meter<rp> (</rp><rt>āryā-vākyam</rt><rp>)</rp></ruby> <ruby>is<rp> (</rp><rt>bhavet</rt><rp>)</rp></ruby> _(formed)_ <ruby>by words<rp> (</rp><rt>padaiḥ</rt><rp>)</rp></ruby> <ruby>called worlds<rp> (</rp><rt>bhuvana-ākhyaiḥ</rt><rp>)</rp></ruby> <span class="pv-note">— this confusing sentence means that in the first statement there are as many words as the number of worlds, i.e. fourteen —</span>. _**(2)** _"Abandon <span class="pv-note">— both 'jahīhi' and 'jahihi' are valid forms for the Imperative mood 2nd person singular of the root "hā" (to abandon) —</span> <span class="pv-w">(jahihi)</span> <ruby>the fetter<rp> (</rp><rt>bandhanam</rt><rp>)</rp></ruby> <ruby>at the end of the ankles<rp> (</rp><rt>gulpha-ante</rt><rp>)</rp></ruby>, <ruby>the one residing in the knees<rp> (</rp><rt>jānu-gatam</rt><rp>)</rp></ruby>, <ruby>the one dwelling in the collar-bone<rp> (</rp><rt>jatru-stham</rt><rp>)</rp></ruby> <ruby>as well as<rp> (</rp><rt>tathā</rt><rp>)</rp></ruby> _(that fetter which is)_ <ruby>in the penis<rp> (</rp><rt>meḍhre</rt><rp>)</rp></ruby>! <ruby>Oh you, rise<rp> (</rp><rt>tvam samuttiṣṭha</rt><rp>)</rp></ruby> <ruby>from the heart lotus<rp> (</rp><rt>hṛt-padmāt</rt><rp>)</rp></ruby> <ruby>up to the abode<rp> (</rp><rt>puram</rt><rp>)</rp></ruby> <ruby>that is the topmost center<rp> (</rp><rt>agrya-madhyam</rt><rp>)</rp></ruby>!". <ruby>This<rp> (</rp><rt>etad</rt><rp>)</rp></ruby> _(is)_ <ruby>the second<rp> (</rp><rt>dvitīyakam</rt><rp>)</rp></ruby> <ruby>statement in Āryā meter<rp> (</rp><rt>āryā-vākyam</rt><rp>)</rp></ruby> _(formed)_ <ruby>by as many words<rp> (</rp><rt>etāvadbhiḥ padaiḥ</rt><rp>)</rp></ruby> _(as the previous statement)_. _**(3)**_ <ruby>"O Haṁsa<rp> (</rp><rt>haṁsa</rt><rp>)</rp></ruby>, <ruby>O Hayagrīva<rp> (</rp><rt>haya-grīva</rt><rp>)</rp></ruby>, <ruby>O All-pervasive One<rp> (</rp><rt>vibho</rt><rp>)</rp></ruby>! <ruby>You<rp> (</rp><rt>tvam</rt><rp>)</rp></ruby> _(are)_ <ruby>Sadāśiva<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-sadashiva" class="pv-gl">sadāśivaḥ</a></rt><rp>)</rp></ruby>! <ruby>You are<rp> (</rp><rt>asi</rt><rp>)</rp></ruby> <ruby>the Supreme One<rp> (</rp><rt>paraḥ</rt><rp>)</rp></ruby> <ruby>called jīva or individual soul<rp> (</rp><rt>jīva-ākhyaḥ</rt><rp>)</rp></ruby>! _(Your)_ Body is the Bindu, <ruby>which is the meeting of sun, moon and fire<rp> (</rp><rt>ravi-soma-vahni-saṅghaṭṭa-bindu-dehaḥ</rt><rp>)</rp></ruby>. <ruby>Ha, ha, ha!<rp> (</rp><rt>ha-ha-ha</rt><rp>)</rp></ruby> <ruby>Ascend!<rp> (</rp><rt>samutkrāma</rt><rp>)</rp></ruby>". _(This is)_ <ruby>the third<rp> (</rp><rt>tṛtīyam</rt><rp>)</rp></ruby> <ruby>statement in Āryā meter<rp> (</rp><rt>āryā-vākyam</rt><rp>)</rp></ruby> _(formed)_ <ruby>by one more word<rp> (</rp><rt>eka-adhikaiḥ padaiḥ</rt><rp>)</rp></ruby> than the number of words in the previous _(statement)_ <span class="pv-w">(prāk-saṅkhyaiḥ)</span> <span class="pv-note">— the second statement contained fourteen words, so this current statement contains fifteen words —</span>. _**(4)**_ <ruby>"You<rp> (</rp><rt>tvam</rt><rp>)</rp></ruby> <ruby>consist of the great Mantra Haṁsa<rp> (</rp><rt>haṁsa-mahā-mantra-mayaḥ</rt><rp>)</rp></ruby>! _(You are)_ <ruby>eternal<rp> (</rp><rt>sanātanaḥ</rt><rp>)</rp></ruby> _(and)_ independent from good and bad _(actions)_ <span class="pv-note">— <ruby>I translated 'independent'<rp> (</rp><rt>anapekṣī</rt><rp>)</rp></ruby> <ruby>but the text exhibits 'apekṣī'<rp> (</rp><rt>dependent</rt><rp>)</rp></ruby>, which makes no sense in this context; but there is another reading with 'upa' instead of 'apa', i.e. 'upekṣī' (indifferent to), which sounds more logical here —</span> <span class="pv-w">(śubha-aśubha-apekṣī)</span>! <ruby>Situated in the center of the maṇḍala<rp> (</rp><rt>maṇḍala-madhya-niviṣṭaḥ</rt><rp>)</rp></ruby>, _(You are)_ the Great Meaning which is <ruby>the cause of the great bridge to Śakti or Power<rp> (</rp><rt>śakti-mahā-setu-kāraṇa-mahā-arthaḥ</rt><rp>)</rp></ruby>! <ruby>Residing in both lotuses<rp> (</rp><rt>kamala-ubhaya-viniviṣṭaḥ</rt><rp>)</rp></ruby>, <ruby>awaken<rp> (</rp><rt>prabodham āyāhi</rt><rp>)</rp></ruby>, <ruby>O You whose Body is the deity<rp> (</rp><rt>devatā-deha</rt><rp>)</rp></ruby>!". <ruby>This<rp> (</rp><rt>idam</rt><rp>)</rp></ruby> <ruby>statement in Āryā meter<rp> (</rp><rt>āryā-vākyam</rt><rp>)</rp></ruby> _(containing one)_ and a half _(verses)_ <span class="pv-w">(sa-ardham)</span> has been uttered with _(so many)_ words as the number of Rudra-s <span class="pv-note">— viz. eleven —</span> <span class="pv-w">(rudra-saṅkhya-pada-īritam)</span>. <ruby>In the Niḥśvāsatantra<rp> (</rp><rt>niḥśvāse tu</rt><rp>)</rp></ruby>, <ruby>there is<rp> (</rp><rt>asti</rt><rp>)</rp></ruby> <ruby>the sound<rp> (</rp><rt>dhvaniḥ</rt><rp>)</rp></ruby> <ruby>'upa'<rp> (</rp><rt>upaḥ iti</rt><rp>)</rp></ruby> <ruby>instead<rp> (</rp><rt>sthāne</rt><rp>)</rp></ruby> <ruby>of the word 'apa'<rp> (</rp><rt>apa-śabdasya</rt><rp>)</rp></ruby> <span class="pv-note">— see above my comment about 'upekṣī' —</span>. _**(5)**_ <ruby>"You<rp> (</rp><rt>tvam</rt><rp>)</rp></ruby> _(are)_ <ruby>bound<rp> (</rp><rt>baddhaḥ</rt><rp>)</rp></ruby> <ruby>through ignorance<rp> (</rp><rt>ajñānāt</rt><rp>)</rp></ruby>. <ruby>Rise awakened<rp> (</rp><rt>prabodhita-uttiṣṭha</rt><rp>)</rp></ruby>, <ruby>O You who are the first among the gods<rp> (</rp><rt>deva-āde</rt><rp>)</rp></ruby>!". <ruby>This<rp> (</rp><rt>etad</rt><rp>)</rp></ruby> <ruby>is<rp> (</rp><rt>syāt</rt><rp>)</rp></ruby> <ruby>the fifth<rp> (</rp><rt>pañcamam</rt><rp>)</rp></ruby> half statement in Āryā meter <span class="pv-note">— I literally read 'half statement', next someone could infer 'a statement in a half stanza', but my way of working is always to be so literal as possible —</span> <span class="pv-w">(āryā-ardha-vākyam)</span> _(formed)_ <ruby>by seven words<rp> (</rp><rt>saptabhiḥ padaiḥ</rt><rp>)</rp></ruby>. _**(6)**_ <ruby>"Go<rp> (</rp><rt>vraja</rt><rp>)</rp></ruby> <ruby>to the palate<rp> (</rp><rt>tālum</rt><rp>)</rp></ruby>, _(and)_ <ruby>having reached<rp> (</rp><rt>prāpya</rt><rp>)</rp></ruby> <ruby>the great door<rp> (</rp><rt>mahā-dvāram</rt><rp>)</rp></ruby> <ruby>produced from uḍumbara wood<rp> (</rp><rt>auḍambara-ghaṭṭitam</rt><rp>)</rp></ruby>, calling <span class="pv-note">— lit. "being called", because this is the present participle of the verb 'āhve' declined in Accusative singular; yes, the sentence is confusing —</span> <span class="pv-w">(āhvayāntam)</span> 'Ho!' or 'Hollo/Hallo!' <span class="pv-w">(haṁho haṁho vā)</span>, <ruby>advance<rp> (</rp><rt>prayāhi</rt><rp>)</rp></ruby> <ruby>to the state of Vāmadeva<rp> (</rp><rt>vāmadeva-padam</rt><rp>)</rp></ruby>!". <ruby>This<rp> (</rp><rt>idam</rt><rp>)</rp></ruby> <ruby>is<rp> (</rp><rt>syāt</rt><rp>)</rp></ruby> <ruby>the sixth<rp> (</rp><rt>ṣaṣṭham</rt><rp>)</rp></ruby> <ruby>statement in Āryā meter<rp> (</rp><rt>āryyā-vākyam</rt><rp>)</rp></ruby>, _(formed)_ <ruby>by fourteen words<rp> (</rp><rt>caturdaśabhiḥ padaiḥ</rt><rp>)</rp></ruby>. _**(7)**_ <ruby>"O Lord of the knots<rp> (</rp><rt>granthi-īśvara</rt><rp>)</rp></ruby>! <ruby>O Supreme Self<rp> (</rp><rt>parama-ātman</rt><rp>)</rp></ruby>! <ruby>O Peaceful One<rp> (</rp><rt>śānta</rt><rp>)</rp></ruby>! <ruby>Having attained<rp> (</rp><rt>āsādya</rt><rp>)</rp></ruby> <ruby>the great hole of the palate<rp> (</rp><rt>mahā-tālu-randhram</rt><rp>)</rp></ruby>, <ruby>ascend<rp> (</rp><rt>utkrama</rt><rp>)</rp></ruby>, <ruby>O Lord of the body<rp> (</rp><rt>deha-īśvara</rt><rp>)</rp></ruby>! <ruby>Quickly<rp> (</rp><rt>āśu</rt><rp>)</rp></ruby> <ruby>advance<rp> (</rp><rt>prayāhi</rt><rp>)</rp></ruby> <ruby>to the Spotless State of Śiva<rp> (</rp><rt>nirañjanam śiva-padam</rt><rp>)</rp></ruby>!". <ruby>That<rp> (</rp><rt>tad</rt><rp>)</rp></ruby> <ruby>is<rp> (</rp><rt>syāt</rt><rp>)</rp></ruby> <ruby>the seventh<rp> (</rp><rt>saptamam</rt><rp>)</rp></ruby> <ruby>statement in Āryā meter<rp> (</rp><rt>āryyā-vākyam</rt><rp>)</rp></ruby>, _(formed)_ <ruby>by fourteen words<rp> (</rp><rt>caturdaśabhiḥ padaiḥ</rt><rp>)</rp></ruby>. <ruby>The reading<rp> (</rp><rt>pāṭhaḥ</rt><rp>)</rp></ruby> <ruby>in Niḥśvāsatantra<rp> (</rp><rt>niḥśvāsa-śāsane</rt><rp>)</rp></ruby> _(is)_ <ruby>thus<rp> (</rp><rt>evam</rt><rp>)</rp></ruby>: <ruby>"You<rp> (</rp><rt>tvam</rt><rp>)</rp></ruby> _(are)_ <ruby>wind<rp> (</rp><rt>prabhañjanaḥ... iti</rt><rp>)</rp></ruby>", _(and not "nirañjanam")_. _**(8)**_ <ruby>"Having entered<rp> (</rp><rt>ākramya</rt><rp>)</rp></ruby> <ruby>the middle path<rp> (</rp><rt>madhya-mārgam</rt><rp>)</rp></ruby>, <ruby>withdrawn<rp> (</rp><rt>samāhṛtya</rt><rp>)</rp></ruby> <ruby>prāṇa and apāna<rp> (</rp><rt>prāṇa-apānau</rt><rp>)</rp></ruby>, _(and)_ <ruby>abandoned<rp> (</rp><rt>tyaktvā</rt><rp>)</rp></ruby> <ruby>dharma and adharma<rp> (</rp><rt>dharma-adharmau</rt><rp>)</rp></ruby>, <ruby>O Nārāyaṇa<rp> (</rp><rt>nārāyaṇa</rt><rp>)</rp></ruby>, <ruby>go<rp> (</rp><rt>yāhi</rt><rp>)</rp></ruby> <ruby>to the end of the Peaceful One<rp> (</rp><rt>śānta-antam</rt><rp>)</rp></ruby>!". <ruby>This<rp> (</rp><rt>idam</rt><rp>)</rp></ruby> <ruby>is said to be<rp> (</rp><rt>proktam</rt><rp>)</rp></ruby> <ruby>the eighth<rp> (</rp><rt>aṣṭamam</rt><rp>)</rp></ruby> <ruby>statement in Āryā meter<rp> (</rp><rt>āryyā-vākyam</rt><rp>)</rp></ruby>, _(formed)_ <ruby>by nine words<rp> (</rp><rt>navabhiḥ padaiḥ</rt><rp>)</rp></ruby>. _**(9)**_ <ruby>"O<rp> (</rp><rt>he</rt><rp>)</rp></ruby> <ruby>Brahmā<rp> (</rp><rt>brahman</rt><rp>)</rp></ruby>! <ruby>O<rp> (</rp><rt>he</rt><rp>)</rp></ruby> <ruby>Viṣṇu<rp> (</rp><rt>viṣṇo</rt><rp>)</rp></ruby>! <ruby>O<rp> (</rp><rt>he</rt><rp>)</rp></ruby> <ruby>Rudra<rp> (</rp><rt>rudra</rt><rp>)</rp></ruby>! <ruby>You<rp> (</rp><rt>tvam</rt><rp>)</rp></ruby> <ruby>are<rp> (</rp><rt>asi</rt><rp>)</rp></ruby> <ruby>Śiva<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-shiva" class="pv-gl">śivaḥ</a></rt><rp>)</rp></ruby> _(as well as)_ <ruby>Vāsudeva<rp> (</rp><rt>vāsudevaḥ</rt><rp>)</rp></ruby>! <ruby>O<rp> (</rp><rt>he</rt><rp>)</rp></ruby> <ruby>Great Ether<rp> (</rp><rt>mahā-ākāśa</rt><rp>)</rp></ruby>, <ruby>abandon<rp> (</rp><rt>jahihi</rt><rp>)</rp></ruby> the perpetual/ancient/primeval body of earth/clay _(created from)_ fire and Soma <span class="pv-w">(agnī-ṣoma-sanātana-mṛd-piṇḍam)</span>!". <ruby>This<rp> (</rp><rt>etad</rt><rp>)</rp></ruby> <ruby>statement in Āryā meter<rp> (</rp><rt>āryyā-vākyam</rt><rp>)</rp></ruby> <ruby>is said to be<rp> (</rp><rt>prakīrtitam</rt><rp>)</rp></ruby> _(formed)_ by _(a number of words equal to)_ the number of worlds <span class="pv-note">— viz. fourteen —</span> <span class="pv-w">(bhuvana-saṅkhyātaiḥ)</span>. <ruby>But<rp> (</rp><rt>tu</rt><rp>)</rp></ruby> in the Niḥśvāsatantra, <ruby>in the Mukuṭottarakatantra, etc.<rp> (</rp><rt>niḥśvāsa-mukuṭottaraka-ādiṣu</rt><rp>)</rp></ruby>, _(this)_ <ruby>triad of words<rp> (</rp><rt>pada-trayam</rt><rp>)</rp></ruby> <ruby>occurs<rp> (</rp><rt>sthitam</rt><rp>)</rp></ruby>: "**<span class="pv-w">(a)</span>** Sanātma <span class="pv-note">— lit. perpetually the self —</span> <span class="pv-w">(sanātma)</span>, _**<span class="pv-w">(b)</span>**_ tripiṇḍa <span class="pv-note">— lit. three bodies —</span> <span class="pv-w">(tripiṇḍam iti)</span> _(and)_ **<span class="pv-w">(c)</span>** mahākośa <span class="pv-note">— lit. great sheath —</span> <span class="pv-w">(mahākośam iti)</span>, _(instead of sanātana, mṛtpiṇḍa and mahākāśa, respectively)_". _**(10)**_ <ruby>"O<rp> (</rp><rt>he</rt><rp>)</rp></ruby> <ruby>You who are very subtle<rp> (</rp><rt>mahā-sūkṣma</rt><rp>)</rp></ruby>, <ruby>abandon<rp> (</rp><rt>jahihi</rt><rp>)</rp></ruby> <ruby>the spotless<rp> (</rp><rt>amalam</rt><rp>)</rp></ruby> <ruby>covering<rp> (</rp><rt>āvaraṇam</rt><rp>)</rp></ruby> <ruby>whose measure is a thumb<rp> (</rp><rt>aṅguṣṭha-mātram</rt><rp>)</rp></ruby>!". <ruby>This<rp> (</rp><rt>idam</rt><rp>)</rp></ruby> <ruby>statement in Āryā meter<rp> (</rp><rt>āryyā-vākyam</rt><rp>)</rp></ruby>, _(formed)_ <ruby>by six words<rp> (</rp><rt>ṣaḍbhiḥ padaiḥ</rt><rp>)</rp></ruby>, <ruby>is said to be<rp> (</rp><rt>ucyate</rt><rp>)</rp></ruby> <ruby>the tenth one<rp> (</rp><rt>daśamam</rt><rp>)</rp></ruby>. <ruby>In the venerable Mukuṭottara<rp> (</rp><rt>śrī-mukuṭottare</rt><rp>)</rp></ruby> _(the reading is)_ <ruby>thus<rp> (</rp><rt>evam</rt><rp>)</rp></ruby>: <ruby>"Twice<rp> (</rp><rt>dviḥ</rt><rp>)</rp></ruby> alam <span class="pv-note">— i.e. enough, enough! —</span> <span class="pv-w">(alam dviḥ iti)</span>, <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>the subtle<rp> (</rp><rt>sūkṣmam... iti</rt><rp>)</rp></ruby>" <span class="pv-note">— then the statement would read: "Enough, enough! Abandon the subtle covering whose measure is a thumb!" —</span>. _**(11)**_ <ruby>"You<rp> (</rp><rt>tvam</rt><rp>)</rp></ruby> _(are)_ <ruby>the individual soul<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-purusa" class="pv-gl">puruṣaḥ</a></rt><rp>)</rp></ruby> <ruby>bound<rp> (</rp><rt>baddhaḥ</rt><rp>)</rp></ruby> <ruby>by the fetters made of Prakṛti<rp> (</rp><rt>prakṛti-mayaiḥ.... bandhaiḥ</rt><rp>)</rp></ruby> _(and)_ <ruby>by the cord of ego<rp> (</rp><rt>ahaṅkāra-tantunā</rt><rp>)</rp></ruby>! Oh You who are devoid of Saṁsāra <span class="pv-note">— viz. Transmigration full of suffering —</span> <ruby>and its absence<rp> (</rp><rt>a-bhava-a-bhava</rt><rp>)</rp></ruby>! <ruby>O You who are always active<rp> (</rp><rt>nitya-udita</rt><rp>)</rp></ruby>! <ruby>O Supreme Self<rp> (</rp><rt>parama-ātman</rt><rp>)</rp></ruby>! <ruby>Abandon<rp> (</rp><rt>tyaja</rt><rp>)</rp></ruby> <ruby>the path<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-adhvan" class="pv-gl">adhvānam</a></rt><rp>)</rp></ruby> <ruby>endowed with attachment<rp> (</rp><rt>sa-rāgam</rt><rp>)</rp></ruby>!". <ruby>This<rp> (</rp><rt>etad</rt><rp>)</rp></ruby> <ruby>excellent<rp> (</rp><rt>uttamam</rt><rp>)</rp></ruby> <ruby>statement in Āryā meter<rp> (</rp><rt>āryā-vākyam</rt><rp>)</rp></ruby> <ruby>consists of thirteen words<rp> (</rp><rt>trayodaśa-padam syāt</rt><rp>)</rp></ruby>. _**(12)**_ <ruby>"O You<rp> (</rp><rt>tvam</rt><rp>)</rp></ruby>, <ruby>go<rp> (</rp><rt>ehi</rt><rp>)</rp></ruby> <ruby>quickly<rp> (</rp><rt>āśu</rt><rp>)</rp></ruby>, <ruby>without delay<rp> (</rp><rt>avilambam</rt><rp>)</rp></ruby>, to the end of the body <span class="pv-note">— i.e. death —</span> <span class="pv-w">(deha-antam)</span> whose body <span class="pv-note">— viz. the body of death —</span> <ruby>is the Mantra-s Hrīṁ and Hūṁ<rp> (</rp><rt>hrīṁ-hūṁ-mantra-śarīram</rt><rp>)</rp></ruby>!". <ruby>This<rp> (</rp><rt>etad</rt><rp>)</rp></ruby> <ruby>following<rp> (</rp><rt>param</rt><rp>)</rp></ruby> <ruby>twelfth<rp> (</rp><rt>dvādaśam</rt><rp>)</rp></ruby> <ruby>half statement in Āryā meter<rp> (</rp><rt>āryā-ardha-vākyam</rt><rp>)</rp></ruby> <ruby>consists of six words<rp> (</rp><rt>syāt... ṣaṭ-padam</rt><rp>)</rp></ruby>. _**(13)**_ <ruby>"O Myself<rp> (</rp><rt>sva</rt><rp>)</rp></ruby>, <ruby>abandon<rp> (</rp><rt>tyaja</rt><rp>)</rp></ruby> this very (tad idam) <ruby>body<rp> (</rp><rt>piṇḍam</rt><rp>)</rp></ruby> <ruby>furnished with six coverings<rp> (</rp><rt>ṣāṭkośikam</rt><rp>)</rp></ruby> _(and)_ <ruby>consisting of guṇa-s and gross elements<rp> (</rp><rt>guṇa-bhūta-mayam</rt><rp>)</rp></ruby>!". <ruby>Such<rp> (</rp><rt>īdṛśam</rt><rp>)</rp></ruby> <ruby>is<rp> (</rp><rt>syāt</rt><rp>)</rp></ruby> <ruby>the thirteenth<rp> (</rp><rt>trayodaśam</rt><rp>)</rp></ruby> half _(statement)_ <ruby>in Āryā meter<rp> (</rp><rt>āryā-ardham</rt><rp>)</rp></ruby> _(formed)_ <ruby>by seven words<rp> (</rp><rt>padaiḥ saptabhiḥ</rt><rp>)</rp></ruby>. _**(14)**_ "Do not _(take hold of)_ <span class="pv-note">— the full phrase would be "Mā grabhīḥ!", with the respective augmentless Aorist of the root "grah" —</span> <span class="pv-w">(mā)</span> <ruby>a body<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-deha" class="pv-gl">deham</a></rt><rp>)</rp></ruby> <ruby>made of gross elements<rp> (</rp><rt>bhūta-mayam</rt><rp>)</rp></ruby>! _(Let)_ <ruby>the great eternal Body<rp> (</rp><rt>śāśvatam mahā-deham</rt><rp>)</rp></ruby> be taken hold of _(by You)_ <span class="pv-w">(pragṛhyatām)</span>!". <ruby>This<rp> (</rp><rt>etad</rt><rp>)</rp></ruby> <ruby>fourteenth<rp> (</rp><rt>caturdaśam</rt><rp>)</rp></ruby> <ruby>half statement in Āryā meter<rp> (</rp><rt>āryā-ardha-vākyam</rt><rp>)</rp></ruby> _(is formed)_ <ruby>by as many words<rp> (</rp><rt>tāvadbhiḥ padaiḥ</rt><rp>)</rp></ruby> _(as the previous statement, i.e. seven words)_. _**(15)**_ <ruby>"After destroying<rp> (</rp><rt>bhittvā</rt><rp>)</rp></ruby> this _(maṇḍala)_ <span class="pv-w">(etad)</span>, <ruby>go<rp> (</rp><rt>gaccha</rt><rp>)</rp></ruby> <ruby>to the spotless<rp> (</rp><rt>amalam</rt><rp>)</rp></ruby> <ruby>infinite<rp> (</rp><rt>anantam</rt><rp>)</rp></ruby> <ruby>Maṇḍala<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-mandala" class="pv-gl">maṇḍala</a></rt><rp>)</rp></ruby> <ruby>which remains<rp> (</rp><rt>sthitam</rt><rp>)</rp></ruby> <ruby>in three ways<rp> (</rp><rt>tridhā</rt><rp>)</rp></ruby>!". <ruby>This<rp> (</rp><rt>idam</rt><rp>)</rp></ruby> <ruby>fifteenth<rp> (</rp><rt>pañcadaśam tu</rt><rp>)</rp></ruby> <ruby>half statement in Āryā meter<rp> (</rp><rt>āryā-ardha-vākyam</rt><rp>)</rp></ruby> _(is formed)_ <ruby>by eight words<rp> (</rp><rt>aṣṭābhiḥ padaiḥ</rt><rp>)</rp></ruby>. <ruby>This<rp> (</rp><rt>iyam</rt><rp>)</rp></ruby> <ruby>is<rp> (</rp><rt>syāt</rt><rp>)</rp></ruby> <ruby>the Brahmavidyā<rp> (</rp><rt>brahmavidyā</rt><rp>)</rp></ruby> <ruby>endowed with fifteen clear statements<rp> (</rp><rt>pañcadaśabhiḥ sphuṭaiḥ... vākyaiḥ</rt><rp>)</rp></ruby>. _(Now,)_ <ruby>her<rp> (</rp><rt>asyāḥ</rt><rp>)</rp></ruby> partless _(version)_ <span class="pv-w">(niṣkalā)</span> _(formed)_ <ruby>by five syllables<rp> (</rp><rt>pañca-akṣaraiḥ tu</rt><rp>)</rp></ruby> <ruby>is described<rp> (</rp><rt>parikīrtyate</rt><rp>)</rp></ruby>. <ruby>Every statement<rp> (</rp><rt>prati-vākyam</rt><rp>)</rp></ruby> <ruby>is mentioned<rp> (</rp><rt>paripaṭhyate</rt><rp>)</rp></ruby> as connected <ruby>with which at the beginning and at the end<rp> (</rp><rt>yayā ādi-anta-yojitā</rt><rp>)</rp></ruby> <span class="pv-note">— if this makes any sense; I did my best, but sincerely, I do not understand the meaning of this last phrase; there is something wrong in the text, as concord is not correct, or my understanding is not right, perhaps —</span>.</span></p>
+
+<p class="ta-tr" id="t30.4-7" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.4-7">·</a><span class="ta-body">"The Savior <span class="pv-note">— i.e. Oṁ —</span> <span class="pv-w">(tāraḥ)</span>, Māyā <span class="pv-note">— viz. Hrīṁ —</span> <span class="pv-w">(<a href="/ksh/ta/glossary/#t-maya" class="pv-gl">māyā</a>)</span>, <ruby>the quadruple power<rp> (</rp><rt>veda-kalaḥ</rt><rp>)</rp></ruby>, <ruby>the Savior of the Mothers<rp> (</rp><rt>mātṛ-tāraḥ</rt><rp>)</rp></ruby>, _(and the Mantra)_ <ruby>of Navātmā<rp> (</rp><rt>nava-ātmakaḥ</rt><rp>)</rp></ruby><ruby>", these are the five syllables<rp> (</rp><rt>iti pañca-akṣarāṇi syuḥ</rt><rp>)</rp></ruby> <ruby>according to the abovementioned penetration<rp> (</rp><rt>prokta-vyāpti-anusāratas</rt><rp>)</rp></ruby>. Bindu, vital energy, Nectar, _(and)_ <ruby>water<rp> (</rp><rt>bindu-prāṇa-amṛta-jalam</rt><rp>)</rp></ruby>, <ruby>furnished with wind and the sixth vowel<rp> (</rp><rt>marut-ṣaṣṭha-svara-anvitam</rt><rp>)</rp></ruby>. With this <ruby>seed residing in the upward movement of Śakti<rp> (</rp><rt>etena śakti-uccāra-stha-bījena</rt><rp>)</rp></ruby>, the _(sacrificial)_ <ruby>animal<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-pashu" class="pv-gl">paśuḥ</a></rt><rp>)</rp></ruby> <ruby>is immolated<rp> (</rp><rt>ālabhyate</rt><rp>)</rp></ruby>. <ruby>Even<rp> (</rp><rt>api</rt><rp>)</rp></ruby> <ruby>someone who previously killed a brāhmaṇa<rp> (</rp><rt>pūrvam brahma-ghnaḥ</rt><rp>)</rp></ruby> <ruby>is purified<rp> (</rp><rt>viśuddhyati</rt><rp>)</rp></ruby> when the procedure <ruby>of initiation has been performed for him<rp> (</rp><rt>kṛta-dīkṣā-vidhiḥ</rt><rp>)</rp></ruby>. <ruby>The purification through a scales<rp> (</rp><rt>tulā-śuddhiḥ</rt><rp>)</rp></ruby> <ruby>brings about immediate conviction<rp> (</rp><rt>sadyas-pratyaya-kāriṇī</rt><rp>)</rp></ruby> due to lightness <span class="pv-note">— i.e. the person who was purified is lighter now —</span> <span class="pv-w">(laghutvena)</span>. The Savior <span class="pv-note">— Oṁ —</span> <span class="pv-w">(tāraḥ)</span>, <ruby>the collection<rp> (</rp><rt>piṇḍaḥ</rt><rp>)</rp></ruby> containing _(the letters)_ śa, ma, ra, _(and)_ <ruby>ya<rp> (</rp><rt>śa-ma-ra-yaiḥ</rt><rp>)</rp></ruby>, <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> a bow <span class="pv-note">— i.e. a salutation, the word "namas" —</span> <span class="pv-w">(natiḥ)</span>. <ruby>This<rp> (</rp><rt>idam</rt><rp>)</rp></ruby> four-syllabled _(Mantra)_ <span class="pv-w">(catur-arṇakam)</span> <ruby>stops the Śākinī-s<rp> (</rp><rt>śākinī-stobhanam</rt><rp>)</rp></ruby>, _(is)_ a vulnerable point _(in the body)_ <span class="pv-w">(marma)</span>, <ruby>heart<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-hrdaya" class="pv-gl">hṛdayam</a></rt><rp>)</rp></ruby>, _(and)_ <ruby>life<rp> (</rp><rt>jīvitam</rt><rp>)</rp></ruby> <ruby>indeed<rp> (</rp><rt>tu</rt><rp>)</rp></ruby>. <ruby>The Heart<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-hrdaya" class="pv-gl">hṛdayam</a></rt><rp>)</rp></ruby> <ruby>called Bhairava<rp> (</rp><rt>bhairava-ākhyam tu</rt><rp>)</rp></ruby> <ruby>which produces the destruction of all<rp> (</rp><rt>sarva-saṁhāra-kārakam</rt><rp>)</rp></ruby> <ruby>is adorned<rp> (</rp><rt>maṇḍitam</rt><rp>)</rp></ruby> with the sixth _(vowel)_, the vital energy, the threefold summit, <ruby>the raised arm, the Bindu known as the trident<rp> (</rp><rt>ṣaṣṭha-prāṇa-tri-kūṭa-ūrdhva-bāhu-śūla-ākhya-bindubhiḥ</rt><rp>)</rp></ruby>, <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> with anacka <span class="pv-note">— lit. devoid of vowels —</span>, the nose, _(and)_ <ruby>the portion of the moon facing downward<rp> (</rp><rt>anacka-nāsā-adhovaktra-candra-khaṇḍaiḥ</rt><rp>)</rp></ruby>||4-95||</span></p>
+
+<p class="ta-st" id="v30.96"><a class="ta-num" href="#v30.96">30.96</a> <span class="pv-sa" lang="sa">अग्निमण्डलमध्यस्थभैरवानलतापिताः।<br />
+वशमायान्ति शाकिन्यः स्थानमेतेन चेद्दहेत्॥९६॥</span><br />
+<span class="pv-iast">Agnimaṇḍalamadhyasthabhairavānalatāpitāḥ|<br />
 Vaśamāyānti śākinyaḥ sthānametena ceddahet||30.96||</span></p>
 
-<p class="ta-st" id="v30.97"><a class="ta-num" href="#v30.97">30.97</a> <span class="pv-iast">Visarjayettāḥ prathamamanyathā cchidrayanti tāḥ|<br />
+<p class="ta-st" id="v30.97"><a class="ta-num" href="#v30.97">30.97</a> <span class="pv-sa" lang="sa">विसर्जयेत्ताः प्रथममन्यथा च्छिद्रयन्ति ताः।<br />
+ह्रीं क्लीं व्लें क्लें एभिर्वर्णैर्द्वादशस्वरभूषितैः॥९७॥</span><br />
+<span class="pv-iast">Visarjayettāḥ prathamamanyathā cchidrayanti tāḥ|<br />
 Hrīṁ klīṁ vleṁ kleṁ ebhirvarṇairdvādaśasvarabhūṣitaiḥ||30.97||</span></p>
 
-<p class="ta-st" id="v30.98"><a class="ta-num" href="#v30.98">30.98</a> <span class="pv-iast">Priyamelāpanaṁ nāma hṛdayaṁ sampuṭaṁ japet|<br />
+<p class="ta-st" id="v30.98"><a class="ta-num" href="#v30.98">30.98</a> <span class="pv-sa" lang="sa">प्रियमेलापनं नाम हृदयं सम्पुटं जपेत्।<br />
+प्रत्येकमथवा द्वाभ्यां सर्वैर्वा विधिरुत्तमः॥९८॥</span><br />
+<span class="pv-iast">Priyamelāpanaṁ nāma hṛdayaṁ sampuṭaṁ japet|<br />
 Pratyekamathavā dvābhyāṁ sarvairvā vidhiruttamaḥ||30.98||</span></p>
 
-<p class="ta-st" id="v30.99"><a class="ta-num" href="#v30.99">30.99</a> <span class="pv-iast">Tulāmelakayāgaḥ śrītantrasadbhāvaśāsane|<br />
+<p class="ta-tr" id="t30.96" lang="en" markdown="1"><a class="ta-num" href="#t30.96">30.96–98</a><span class="ta-body"><ruby>If<rp> (</rp><rt>ced</rt><rp>)</rp></ruby> <ruby>he burns<rp> (</rp><rt>dahet</rt><rp>)</rp></ruby> <ruby>the place<rp> (</rp><rt>sthānam</rt><rp>)</rp></ruby> with this _(Mantra)_ <span class="pv-w">(etena)</span>, <ruby>the Śākinī-s<rp> (</rp><rt>śākinyaḥ</rt><rp>)</rp></ruby> —heated by the Fire of Bhairava <ruby>residing in the center of the maṇḍala of fire<rp> (</rp><rt>agni-maṇḍala-madhya-stha-bhairava-anala-tāpitāḥ</rt><rp>)</rp></ruby>— <ruby>come under control<rp> (</rp><rt>vaśam āyānti</rt><rp>)</rp></ruby>. <ruby>Firstly<rp> (</rp><rt>prathamam</rt><rp>)</rp></ruby>, <ruby>he should dismiss them<rp> (</rp><rt>visarjayet tāḥ</rt><rp>)</rp></ruby>, <ruby>otherwise<rp> (</rp><rt>anyathā</rt><rp>)</rp></ruby> they <span class="pv-note">— viz. the Śākinī-s —</span> <span class="pv-w">(tāḥ)</span> <ruby>perforate<rp> (</rp><rt>chidrayanti</rt><rp>)</rp></ruby>. <ruby>He should mutter<rp> (</rp><rt>japet</rt><rp>)</rp></ruby> the Heart _(Mantra)_ <span class="pv-w">(<a href="/ksh/ta/glossary/#t-hrdaya" class="pv-gl">hṛdayam</a>)</span> called <span class="pv-note">— "nāma" might also mean "indeed" here —</span> <span class="pv-w">(nāma)</span> <ruby>the beloved conjunction<rp> (</rp><rt>priya-melāpanam</rt><rp>)</rp></ruby>, <ruby>encapsulated<rp> (</rp><rt>sampuṭam</rt><rp>)</rp></ruby> <ruby>by these words<rp> (</rp><rt>ebhiḥ varṇaiḥ</rt><rp>)</rp></ruby> "Hrīṁ Klīṁ Vleṁ _(and)_ <ruby>Kleṁ<rp> (</rp><rt>hrīṁ klīṁ vleṁ kleṁ</rt><rp>)</rp></ruby>, _(and)_ <ruby>adorned by twelve vowels<rp> (</rp><rt>dvādaśa-svara-bhūṣitaiḥ</rt><rp>)</rp></ruby>. <ruby>One at a time<rp> (</rp><rt>pratyekam</rt><rp>)</rp></ruby>, <ruby>or<rp> (</rp><rt>athavā</rt><rp>)</rp></ruby> <ruby>with two<rp> (</rp><rt>dvābhyām</rt><rp>)</rp></ruby>, <ruby>or<rp> (</rp><rt>vā</rt><rp>)</rp></ruby> <ruby>with all<rp> (</rp><rt>sarvaiḥ</rt><rp>)</rp></ruby>. _(This)_ <ruby>procedure<rp> (</rp><rt>vidhiḥ</rt><rp>)</rp></ruby> _(is)_ <ruby>the best<rp> (</rp><rt>uttamaḥ</rt><rp>)</rp></ruby>||96-98||</span></p>
+
+<p class="ta-st" id="v30.99"><a class="ta-num" href="#v30.99">30.99</a> <span class="pv-sa" lang="sa">तुलामेलकयागः श्रीतन्त्रसद्भावशासने।<br />
+य उक्तः शम्भुनाथेन स मया दर्शितः क्रमात्॥९९॥</span><br />
+<span class="pv-iast">Tulāmelakayāgaḥ śrītantrasadbhāvaśāsane|<br />
 Ya uktaḥ śambhunāthena sa mayā darśitaḥ kramāt||30.99||</span></p>
 
-<p class="ta-st" id="v30.100"><a class="ta-num" href="#v30.100">30.100</a> <span class="pv-iast">Atha vittavihīnānāṁ prapannānāṁ ca tattvataḥ|<br />
+<p class="ta-st" id="v30.100"><a class="ta-num" href="#v30.100">30.100</a> <span class="pv-sa" lang="sa">अथ वित्तविहीनानां प्रपन्नानां च तत्त्वतः।<br />
+देशकालादिदोषेण न तथाध्यवसायिनाम्॥१००॥</span><br />
+<span class="pv-iast">Atha vittavihīnānāṁ prapannānāṁ ca tattvataḥ|<br />
 Deśakālādidoṣeṇa na tathādhyavasāyinām||30.100||</span></p>
 
-<p class="ta-st" id="v30.101"><a class="ta-num" href="#v30.101">30.101</a> <span class="pv-iast">Prakartavyā yathā dīkṣā śrīsantatyāgamoditā|<br />
+<p class="ta-st" id="v30.101"><a class="ta-num" href="#v30.101">30.101</a> <span class="pv-sa" lang="sa">प्रकर्तव्या यथा दीक्षा श्रीसन्तत्यागमोदिता।<br />
+कथ्यते हाटकेशानपातालाधिपचोदिता॥१०१॥</span><br />
+<span class="pv-iast">Prakartavyā yathā dīkṣā śrīsantatyāgamoditā|<br />
 Kathyate hāṭakeśānapātālādhipacoditā||30.101||</span></p>
 
-<p class="ta-st" id="v30.102"><a class="ta-num" href="#v30.102">30.102</a> <span class="pv-iast">Śrīnātha ārya bhagavannetattritayaṁ hi kanda ādhāre|<br />
+<p class="ta-st" id="v30.102"><a class="ta-num" href="#v30.102">30.102</a> <span class="pv-sa" lang="sa">श्रीनाथ आर्य भगवन्नेतत्त्रितयं हि कन्द आधारे।<br />
+वरुणो मच्छन्दो भगवत्त इति त्रयमिदं हृदये॥१०२॥</span><br />
+<span class="pv-iast">Śrīnātha ārya bhagavannetattritayaṁ hi kanda ādhāre|<br />
 Varuṇo macchando bhagavatta iti trayamidaṁ hṛdaye||30.102||</span></p>
 
-<p class="ta-st" id="v30.103"><a class="ta-num" href="#v30.103">30.103</a> <span class="pv-iast">Dharmādivargasañjñāścatvāraḥ kaṇṭhadeśagāḥ pūjyāḥ|<br />
+<p class="ta-st" id="v30.103"><a class="ta-num" href="#v30.103">30.103</a> <span class="pv-sa" lang="sa">धर्मादिवर्गसञ्ज्ञाश्चत्वारः कण्ठदेशगाः पूज्याः।<br />
+ह्रींश्रीम्पूर्वाः सर्वे सम्बोधजुषश्च पादशब्दान्ताः॥१०३॥</span><br />
+<span class="pv-iast">Dharmādivargasañjñāścatvāraḥ kaṇṭhadeśagāḥ pūjyāḥ|<br />
 Hrīṁśrīmpūrvāḥ sarve sambodhajuṣaśca pādaśabdāntāḥ||30.103||</span></p>
 
-<p class="ta-st" id="v30.104"><a class="ta-num" href="#v30.104">30.104</a> <span class="pv-iast">Mūrdhatale vidyātrayamuktaṁ bhāvyatha mano'bhiyogena|<br />
+<p class="ta-st" id="v30.104"><a class="ta-num" href="#v30.104">30.104</a> <span class="pv-sa" lang="sa">मूर्धतले विद्यात्रयमुक्तं भाव्यथ मनोऽभियोगेन।<br />
+कुसुमैरानन्दैर्वा भावनया वापि केवलया॥१०४॥</span><br />
+<span class="pv-iast">Mūrdhatale vidyātrayamuktaṁ bhāvyatha mano'bhiyogena|<br />
 Kusumairānandairvā bhāvanayā vāpi kevalayā||30.104||</span></p>
 
-<p class="ta-st" id="v30.105"><a class="ta-num" href="#v30.105">30.105</a> <span class="pv-iast">Guruṇā tattvavidā kila śiṣyo yadi mokṣamātrakṛtahṛdayaḥ|<br />
+<p class="ta-st" id="v30.105"><a class="ta-num" href="#v30.105">30.105</a> <span class="pv-sa" lang="sa">गुरुणा तत्त्वविदा किल शिष्यो यदि मोक्षमात्रकृतहृदयः।<br />
+मोक्षैकदानचतुरा दीक्षा सेयं परोपनिषदुक्ता॥१०५॥</span><br />
+<span class="pv-iast">Guruṇā tattvavidā kila śiṣyo yadi mokṣamātrakṛtahṛdayaḥ|<br />
 Mokṣaikadānacaturā dīkṣā seyaṁ paropaniṣaduktā||30.105||</span></p>
 
-<p class="ta-st" id="v30.106"><a class="ta-num" href="#v30.106">30.106</a> <span class="pv-iast">Etaddīkṣādīkṣita etadvidyātrayaṁ smaranhṛdaye|<br />
+<p class="ta-st" id="v30.106"><a class="ta-num" href="#v30.106">30.106</a> <span class="pv-sa" lang="sa">एतद्दीक्षादीक्षित एतद्विद्यात्रयं स्मरन्हृदये।<br />
+बाह्यार्चादि विनैव हि व्रजति परं धाम देहान्ते॥१०६॥</span><br />
+<span class="pv-iast">Etaddīkṣādīkṣita etadvidyātrayaṁ smaranhṛdaye|<br />
 Bāhyārcādi vinaiva hi vrajati paraṁ dhāma dehānte||30.106||</span></p>
 
-<p class="ta-st" id="v30.107"><a class="ta-num" href="#v30.107">30.107</a> <span class="pv-iast">Praṇavo māyā bindurvarṇatrayamāditaḥ kuryāt|<br />
+<p class="ta-st" id="v30.107"><a class="ta-num" href="#v30.107">30.107</a> <span class="pv-sa" lang="sa">प्रणवो माया बिन्दुर्वर्णत्रयमादितः कुर्यात्।<br />
+पदपञ्चकस्य सम्बोधनयुक्तस्याग्निदयितान्ते॥१०७॥</span><br />
+<span class="pv-iast">Praṇavo māyā bindurvarṇatrayamāditaḥ kuryāt|<br />
 Padapañcakasya sambodhanayuktasyāgnidayitānte||30.107||</span></p>
 
-<p class="ta-st" id="v30.108"><a class="ta-num" href="#v30.108">30.108</a> <span class="pv-iast">Siddhasādhani tatpūrvaṁ śabdabrahmasvarūpiṇi|<br />
+<p class="ta-tr" id="t30.99" lang="en" markdown="1"><a class="ta-num" href="#t30.99">30.99–107</a><span class="ta-body">The <ruby>sacrifice for the conjunction through a scales<rp> (</rp><rt>tulā-melaka-yāgaḥ... saḥ</rt><rp>)</rp></ruby> _(given)_ <ruby>in the teaching of the venerable Tantrasadbhāva<rp> (</rp><rt>śrī-tantrasadbhāva-śāsane</rt><rp>)</rp></ruby>, _(and)_ <ruby>which<rp> (</rp><rt>yaḥ</rt><rp>)</rp></ruby> <ruby>was described<rp> (</rp><rt>uktaḥ</rt><rp>)</rp></ruby> <ruby>by Śambhunātha<rp> (</rp><rt>śambhunāthena</rt><rp>)</rp></ruby>, <ruby>has been shown<rp> (</rp><rt>darśitaḥ</rt><rp>)</rp></ruby> <ruby>by me<rp> (</rp><rt>mayā</rt><rp>)</rp></ruby> <ruby>in succession<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-krama" class="pv-gl">kramāt</a></rt><rp>)</rp></ruby>. <ruby>Now<rp> (</rp><rt>atha</rt><rp>)</rp></ruby> <ruby>it is mentioned<rp> (</rp><rt>kathyate</rt><rp>)</rp></ruby> <ruby>how<rp> (</rp><rt>yathā</rt><rp>)</rp></ruby> <ruby>the initiation<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-diksa" class="pv-gl">dīkṣā</a></rt><rp>)</rp></ruby> <ruby>mentioned in the venerable Santatyāgama<rp> (</rp><rt>śrī-santatyāgama-uditā</rt><rp>)</rp></ruby> —_(and such)_ as enjoined by the king of Pātāla, _(called)_ Hāṭakeśāna <span class="pv-w">(hāṭakeśāna-pātāla-adhipa-coditā)</span>— <ruby>is to be performed<rp> (</rp><rt>prakartavyā</rt><rp>)</rp></ruby> <ruby>for those who are devoid of wealth<rp> (</rp><rt>vitta-vihīnānām</rt><rp>)</rp></ruby> <ruby>but<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> are really seeking protection <span class="pv-note">— i.e. they are really submissive —</span> <span class="pv-w">(prapannānām... tattvatas)</span>, _(as well as)_ for those who, due to the fault of space, time, etc., do not apprehend like that <span class="pv-note">— viz. they cannot apprehend the Truth —</span> <span class="pv-w">(deśa-kāla-ādi-doṣeṇa na tathā-adhyavasāyinām)</span>.</span></p>
+
+<p class="ta-tr" id="t30.99-2" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.99-2">·</a><span class="ta-body">**_(a)_** <ruby>Śrīnātha<rp> (</rp><rt>śrī-nāthaḥ</rt><rp>)</rp></ruby>, <ruby>Ārya<rp> (</rp><rt>ārya</rt><rp>)</rp></ruby>, _(and)_ <ruby>Bhagavān<rp> (</rp><rt>bhagavan</rt><rp>)</rp></ruby>: <ruby>This<rp> (</rp><rt>etad</rt><rp>)</rp></ruby> triad (tritayam hi) _(is)_ <ruby>in the support<rp> (</rp><rt>ādhāre</rt><rp>)</rp></ruby> <ruby>within Kanda<rp> (</rp><rt>kande</rt><rp>)</rp></ruby>. _**<span class="pv-w">(b)</span>**_ <ruby>Varuṇa<rp> (</rp><rt>varuṇaḥ</rt><rp>)</rp></ruby>, <ruby>Macchanda<rp> (</rp><rt>macchandaḥ</rt><rp>)</rp></ruby>, _(and)_ <ruby>Bhagavatta<rp> (</rp><rt>bhagavattaḥ iti</rt><rp>)</rp></ruby>: <ruby>This<rp> (</rp><rt>idam</rt><rp>)</rp></ruby> <ruby>set of three<rp> (</rp><rt>trayam</rt><rp>)</rp></ruby> _(is)_ <ruby>in the heart<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-hrdaya" class="pv-gl">hṛdaye</a></rt><rp>)</rp></ruby>. _**<span class="pv-w">(c)</span>**_ <ruby>The four<rp> (</rp><rt>catvāraḥ</rt><rp>)</rp></ruby> <ruby>called the group of Dharma, etc.<rp> (</rp><rt>dharma-ādi-varga-sañjñāḥ</rt><rp>)</rp></ruby> <ruby>are to be worshiped<rp> (</rp><rt>pūjyāḥ</rt><rp>)</rp></ruby> <ruby>as residing in the throat<rp> (</rp><rt>kaṇṭha-deśa-gāḥ</rt><rp>)</rp></ruby>. <ruby>All of them<rp> (</rp><rt>sarve</rt><rp>)</rp></ruby> <ruby>carry Hrīṁ and Śrīṁ at first<rp> (</rp><rt>hrīṁ-śrīm-pūrvāḥ</rt><rp>)</rp></ruby>, <ruby>are declined in Vocative case<rp> (</rp><rt>sambodha-juṣaḥ</rt><rp>)</rp></ruby>, <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>carry the word "pāda" at the end<rp> (</rp><rt>pāda-śabda-antāḥ</rt><rp>)</rp></ruby>. _**<span class="pv-w">(d)</span>**_ <ruby>The triad of Vidyā-s<rp> (</rp><rt>vidyā-trayam</rt><rp>)</rp></ruby> <ruby>which has been mentioned<rp> (</rp><rt>uktam</rt><rp>)</rp></ruby> _(and)_ <ruby>will be mentioned in the future<rp> (</rp><rt>bhāvi</rt><rp>)</rp></ruby> _(is)_ <ruby>in the surface of the head<rp> (</rp><rt>mūrdha-tale</rt><rp>)</rp></ruby>. <ruby>Now<rp> (</rp><rt>atha</rt><rp>)</rp></ruby>, <ruby>by energetic mental effort<rp> (</rp><rt>manas-abhiyogena</rt><rp>)</rp></ruby> <ruby>with flowers<rp> (</rp><rt>kusumaiḥ</rt><rp>)</rp></ruby> <ruby>or<rp> (</rp><rt>vā</rt><rp>)</rp></ruby> by means of blissful _(drinks)_ <span class="pv-w">(ānandaiḥ)</span>, <ruby>or even<rp> (</rp><rt>vā api</rt><rp>)</rp></ruby> <ruby>with the creative contemplation alone<rp> (</rp><rt>bhāvanayā... kevalayā</rt><rp>)</rp></ruby>, _(they might also be worshiped)_. <ruby>If<rp> (</rp><rt>yadi</rt><rp>)</rp></ruby> <ruby>the disciple<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-shisya" class="pv-gl">śiṣyaḥ</a></rt><rp>)</rp></ruby> <ruby>has placed his heart only on Liberation<rp> (</rp><rt>mokṣa-mātra-kṛta-hṛdayaḥ</rt><rp>)</rp></ruby>, <ruby>this very<rp> (</rp><rt>sā iyam</rt><rp>)</rp></ruby> <ruby>initiation<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-diksa" class="pv-gl">dīkṣā</a></rt><rp>)</rp></ruby> <ruby>which is skilled in giving solely Liberation<rp> (</rp><rt>mokṣa-eka-dāna-caturā</rt><rp>)</rp></ruby>, _(and is carried out)_ <ruby>by a Guru<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-guru" class="pv-gl">guruṇā</a></rt><rp>)</rp></ruby> who certainly knows the _(Supreme)_ <ruby>Principle<rp> (</rp><rt>tattva-vidā kila</rt><rp>)</rp></ruby>, <ruby>is said to be the supremely secret doctrine<rp> (</rp><rt>para-upaniṣad-uktā</rt><rp>)</rp></ruby>. <ruby>He who was initiated with this initiation<rp> (</rp><rt>etad-dīkṣā-dīkṣitaḥ</rt><rp>)</rp></ruby>, <ruby>while remembering<rp> (</rp><rt>smaran</rt><rp>)</rp></ruby> <ruby>this<rp> (</rp><rt>etad</rt><rp>)</rp></ruby> <ruby>triad of Vidyā-s<rp> (</rp><rt>vidyā-trayam</rt><rp>)</rp></ruby> in _(his)_ <ruby>heart<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-hrdaya" class="pv-gl">hṛdaye</a></rt><rp>)</rp></ruby>, <ruby>goes<rp> (</rp><rt>vrajati</rt><rp>)</rp></ruby> <ruby>to the Highest<rp> (</rp><rt>param</rt><rp>)</rp></ruby> <ruby>Abode<rp> (</rp><rt>dhāma</rt><rp>)</rp></ruby> <ruby>at the end of the body<rp> (</rp><rt>deha-ante</rt><rp>)</rp></ruby>, <ruby>without<rp> (</rp><rt>vinā eva hi</rt><rp>)</rp></ruby> <ruby>external worship, etc.<rp> (</rp><rt>bāhya-arcā-ādi</rt><rp>)</rp></ruby>.</span></p>
+
+<p class="ta-tr" id="t30.99-3" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.99-3">·</a><span class="ta-body"><ruby>He should place<rp> (</rp><rt>kuryāt</rt><rp>)</rp></ruby> <ruby>the triad of letters<rp> (</rp><rt>varṇa-trayam</rt><rp>)</rp></ruby> "Praṇava <span class="pv-note">— i.e. Oṁ —</span> <span class="pv-w">(praṇavaḥ)</span>, <ruby>Māyā<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-maya" class="pv-gl">māyā</a></rt><rp>)</rp></ruby> _(and)_ <ruby>Bindu<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-bindu" class="pv-gl">binduḥ</a></rt><rp>)</rp></ruby><ruby>" at the head<rp> (</rp><rt>āditas</rt><rp>)</rp></ruby> <ruby>of the group of five words<rp> (</rp><rt>pada-pañcakasya</rt><rp>)</rp></ruby> <ruby>declined in Vocative case<rp> (</rp><rt>sambodhana-yuktasya</rt><rp>)</rp></ruby>, _(while)_ <ruby>at the end<rp> (</rp><rt>ante</rt><rp>)</rp></ruby> the beloved of fire _(resides)_ <span class="pv-w">(agni-dayitā)</span>||99-107||</span></p>
+
+<p class="ta-st" id="v30.108"><a class="ta-num" href="#v30.108">30.108</a> <span class="pv-sa" lang="sa">सिद्धसाधनि तत्पूर्वं शब्दब्रह्मस्वरूपिणि।<br />
+समस्तबन्धशब्देन सहितं च निकृन्तनि॥१०८॥</span><br />
+<span class="pv-iast">Siddhasādhani tatpūrvaṁ śabdabrahmasvarūpiṇi|<br />
 Samastabandhaśabdena sahitaṁ ca nikṛntani||30.108||</span></p>
 
-<p class="ta-st" id="v30.109"><a class="ta-num" href="#v30.109">30.109</a> <span class="pv-iast">Bodhani śivasadbhāvajananyāmantritaṁ ca tat|<br />
+<p class="ta-st" id="v30.109"><a class="ta-num" href="#v30.109">30.109</a> <span class="pv-sa" lang="sa">बोधनि शिवसद्भावजनन्यामन्त्रितं च तत्।<br />
+पञ्चाष्टरन्ध्रत्र्यष्टार्णक्रमेण पदपञ्चकम्॥१०९॥</span><br />
+<span class="pv-iast">Bodhani śivasadbhāvajananyāmantritaṁ ca tat|<br />
 Pañcāṣṭarandhratryaṣṭārṇakrameṇa padapañcakam||30.109||</span></p>
 
-<p class="ta-st" id="v30.110"><a class="ta-num" href="#v30.110">30.110</a> <span class="pv-iast">Khapañcārṇā parabrahmavidyeyaṁ mokṣadā śivā|<br />
+<p class="ta-st" id="v30.110"><a class="ta-num" href="#v30.110">30.110</a> <span class="pv-sa" lang="sa">खपञ्चार्णा परब्रह्मविद्येयं मोक्षदा शिवा।<br />
+अनुत्तरेच्छे घान्तश्च सत्रयोदशसुस्वरः॥११०॥</span><br />
+<span class="pv-iast">Khapañcārṇā parabrahmavidyeyaṁ mokṣadā śivā|<br />
 Anuttarecche ghāntaśca satrayodaśasusvaraḥ||30.110||</span></p>
 
-<p class="ta-st" id="v30.111"><a class="ta-num" href="#v30.111">30.111</a> <span class="pv-iast">Asya varṇatrayasyānte tvantaḥsthānāṁ catuṣṭayam|<br />
+<p class="ta-st" id="v30.111"><a class="ta-num" href="#v30.111">30.111</a> <span class="pv-sa" lang="sa">अस्य वर्णत्रयस्यान्ते त्वन्तःस्थानां चतुष्टयम्।<br />
+वर्गाद्यश्वौ त्र्यस्रबिन्दुयुक्पान्तोऽर्णत्रयादतः॥१११॥</span><br />
+<span class="pv-iast">Asya varṇatrayasyānte tvantaḥsthānāṁ catuṣṭayam|<br />
 Vargādyaśvau tryasrabinduyukpānto'rṇatrayādataḥ||30.111||</span></p>
 
-<p class="ta-st" id="v30.112"><a class="ta-num" href="#v30.112">30.112</a> <span class="pv-iast">Mahāhāṭakaśabdādyamīśvarītyarṇasaptakam|<br />
+<p class="ta-st" id="v30.112"><a class="ta-num" href="#v30.112">30.112</a> <span class="pv-sa" lang="sa">महाहाटकशब्दाद्यमीश्वरीत्यर्णसप्तकम्।<br />
+आमन्त्रितं क्षमस्वेति त्र्यर्णं पापान्तकारिणि॥११२॥</span><br />
+<span class="pv-iast">Mahāhāṭakaśabdādyamīśvarītyarṇasaptakam|<br />
 Āmantritaṁ kṣamasveti tryarṇaṁ pāpāntakāriṇi||30.112||</span></p>
 
-<p class="ta-st" id="v30.113"><a class="ta-num" href="#v30.113">30.113</a> <span class="pv-iast">Ṣaḍarṇaṁ pāpaśabdādivimohanipadaṁ tataḥ|<br />
+<p class="ta-st" id="v30.113"><a class="ta-num" href="#v30.113">30.113</a> <span class="pv-sa" lang="sa">षडर्णं पापशब्दादिविमोहनिपदं ततः।<br />
+पापं हन धुन द्विर्द्विर्दशार्णं पदमीदृशम्॥११३॥</span><br />
+<span class="pv-iast">Ṣaḍarṇaṁ pāpaśabdādivimohanipadaṁ tataḥ|<br />
 Pāpaṁ hana dhuna dvirdvirdaśārṇaṁ padamīdṛśam||30.113||</span></p>
 
-<p class="ta-st" id="v30.114"><a class="ta-num" href="#v30.114">30.114</a> <span class="pv-iast">Pañcamyantaṁ ṣaḍarṇaṁ syādrudraśaktivaśāditi|<br />
+<p class="ta-st" id="v30.114"><a class="ta-num" href="#v30.114">30.114</a> <span class="pv-sa" lang="sa">पञ्चम्यन्तं षडर्णं स्याद्रुद्रशक्तिवशादिति।<br />
+तत एकाक्षरं यत्तद्विसर्गब्रह्म कीर्तितम्॥११४॥</span><br />
+<span class="pv-iast">Pañcamyantaṁ ṣaḍarṇaṁ syādrudraśaktivaśāditi|<br />
 Tata ekākṣaraṁ yattadvisargabrahma kīrtitam||30.114||</span></p>
 
-<p class="ta-st" id="v30.115"><a class="ta-num" href="#v30.115">30.115</a> <span class="pv-iast">Tadanackatakāreṇa sahaikībhāvataḥ paṭhet|<br />
+<p class="ta-st" id="v30.115"><a class="ta-num" href="#v30.115">30.115</a> <span class="pv-sa" lang="sa">तदनच्कतकारेण सहैकीभावतः पठेत्।<br />
+रन्ध्राब्धिवर्णा विद्येयं दीक्षाविद्येति कीर्तिता॥११५॥</span><br />
+<span class="pv-iast">Tadanackatakāreṇa sahaikībhāvataḥ paṭhet|<br />
 Randhrābdhivarṇā vidyeyaṁ dīkṣāvidyeti kīrtitā||30.115||</span></p>
 
-<p class="ta-st" id="v30.116"><a class="ta-num" href="#v30.116">30.116</a> <span class="pv-iast">Māyārṇañca pare brahme caturvidye padatrayam|<br />
+<p class="ta-st" id="v30.116"><a class="ta-num" href="#v30.116">30.116</a> <span class="pv-sa" lang="sa">मायार्णञ्च परे ब्रह्मे चतुर्विद्ये पदत्रयम्।<br />
+अष्टार्णमथ पञ्चार्णं योगधारिणिसञ्ज्ञितम्॥११६॥</span><br />
+<span class="pv-iast">Māyārṇañca pare brahme caturvidye padatrayam|<br />
 Aṣṭārṇamatha pañcārṇaṁ yogadhāriṇisañjñitam||30.116||</span></p>
 
-<p class="ta-st" id="v30.117"><a class="ta-num" href="#v30.117">30.117</a> <span class="pv-iast">Ātmāntarātmaparamātmarūpaṁ ca padatrayam|<br />
+<p class="ta-st" id="v30.117"><a class="ta-num" href="#v30.117">30.117</a> <span class="pv-sa" lang="sa">आत्मान्तरात्मपरमात्मरूपं च पदत्रयम्।<br />
+एकारान्तं बोधनस्थं दशार्णं परिकीर्तितम्॥११७॥</span><br />
+<span class="pv-iast">Ātmāntarātmaparamātmarūpaṁ ca padatrayam|<br />
 Ekārāntaṁ bodhanasthaṁ daśārṇaṁ parikīrtitam||30.117||</span></p>
 
-<p class="ta-st" id="v30.118"><a class="ta-num" href="#v30.118">30.118</a> <span class="pv-iast">Rudraśaktīti vedārṇaṁ syādrudradayite'tha me|<br />
+<p class="ta-st" id="v30.118"><a class="ta-num" href="#v30.118">30.118</a> <span class="pv-sa" lang="sa">रुद्रशक्तीति वेदार्णं स्याद्रुद्रदयितेऽथ मे।<br />
+पापं दहदहेत्येषा द्वादशार्णा चतुष्पदी॥११८॥</span><br />
+<span class="pv-iast">Rudraśaktīti vedārṇaṁ syādrudradayite'tha me|<br />
 Pāpaṁ dahadahetyeṣā dvādaśārṇā catuṣpadī||30.118||</span></p>
 
-<p class="ta-st" id="v30.119"><a class="ta-num" href="#v30.119">30.119</a> <span class="pv-iast">Saumye sadāśive yugmaṁ ṣaṭkaṁ bindviṣusāvahā|<br />
+<p class="ta-st" id="v30.119"><a class="ta-num" href="#v30.119">30.119</a> <span class="pv-sa" lang="sa">सौम्ये सदाशिवे युग्मं षट्कं बिन्द्विषुसावहा।<br />
+सार्धवर्णचतुष्कं तदित्येषा समयापहा॥११९॥</span><br />
+<span class="pv-iast">Saumye sadāśive yugmaṁ ṣaṭkaṁ bindviṣusāvahā|<br />
 Sārdhavarṇacatuṣkaṁ tadityeṣā samayāpahā||30.119||</span></p>
 
-<p class="ta-st" id="v30.120"><a class="ta-num" href="#v30.120">30.120</a> <span class="pv-iast">Vidyā sārdhārṇakhaśarasaṅkhyā sā pārameśvarī|<br />
+<p class="ta-st" id="v30.120"><a class="ta-num" href="#v30.120">30.120</a> <span class="pv-sa" lang="sa">विद्या सार्धार्णखशरसङ्ख्या सा पारमेश्वरी।<br />
+एतद्विद्यात्रयं श्रीमद्भूतिराजो न्यरूपयत्॥१२०॥</span><br />
+<span class="pv-iast">Vidyā sārdhārṇakhaśarasaṅkhyā sā pārameśvarī|<br />
 Etadvidyātrayaṁ śrīmadbhūtirājo nyarūpayat||30.120||</span></p>
 
-<p class="ta-st" id="v30.121"><a class="ta-num" href="#v30.121">30.121</a> <span class="pv-iast">Yaḥ sākṣādabhajacchrīmāñśrīkaṇṭho mānuṣīṁ tanum|<br />
+<p class="ta-st" id="v30.121"><a class="ta-num" href="#v30.121">30.121</a> <span class="pv-sa" lang="sa">यः साक्षादभजच्छ्रीमाञ्श्रीकण्ठो मानुषीं तनुम्।<br />
+अत्र वीर्यं पुरैवोक्तं सर्वत्रानुसरेद्गुरुः॥१२१॥</span><br />
+<span class="pv-iast">Yaḥ sākṣādabhajacchrīmāñśrīkaṇṭho mānuṣīṁ tanum|<br />
 Atra vīryaṁ puraivoktaṁ sarvatrānusaredguruḥ||30.121||</span></p>
 
-<p class="ta-st" id="v30.122"><a class="ta-num" href="#v30.122">30.122</a> <span class="pv-iast">Arthabījapraveśāntaruccārādyanusārataḥ|<br />
+<p class="ta-st" id="v30.122"><a class="ta-num" href="#v30.122">30.122</a> <span class="pv-sa" lang="sa">अर्थबीजप्रवेशान्तरुच्चाराद्यनुसारतः।<br />
+न हि तत्किञ्चनाप्यस्ति यत्पुरा न निरूपितम्॥१२२॥</span><br />
+<span class="pv-iast">Arthabījapraveśāntaruccārādyanusārataḥ|<br />
 Na hi tatkiñcanāpyasti yatpurā na nirūpitam||30.122||</span></p>
 
-<p class="ta-st" id="v30.123"><a class="ta-num" href="#v30.123">30.123</a> <span class="pv-iast">Niṣphalā punaruktistu nāsmabhyaṁ jātu rocate|<br />
+<p class="ta-st" id="v30.123"><a class="ta-num" href="#v30.123">30.123</a> <span class="pv-sa" lang="sa">निष्फला पुनरुक्तिस्तु नास्मभ्यं जातु रोचते।<br />
+इत्येवं मन्त्रविद्यादिस्वरूपमुपवर्णितम्॥१२३॥</span><br />
+<span class="pv-iast">Niṣphalā punaruktistu nāsmabhyaṁ jātu rocate|<br />
 Ityevaṁ mantravidyādisvarūpamupavarṇitam||30.123||</span></p>
+
+<p class="ta-tr" id="t30.108" lang="en" markdown="1"><a class="ta-num" href="#t30.108">30.108–123</a><span class="ta-body">_**(1)** <span class="pv-w">(The first Vidyā:)</span>_ At the beginning of that <span class="pv-note">— i.e. of the first Vidyā —</span> <span class="pv-w">(tad-pūrvam)</span> <ruby>"Siddhasādhani"<rp> (</rp><rt>siddha-sādhani</rt><rp>)</rp></ruby>. _(Next,)_ <ruby>"śabdabrahmasvarūpiṇi"<rp> (</rp><rt>śabda-brahma-svarūpiṇi</rt><rp>)</rp></ruby> <ruby>together with the word "samastabandha"<rp> (</rp><rt>samasta-bandha-śabdena sahitam</rt><rp>)</rp></ruby>, <ruby>plus<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>"nikṛntani"<rp> (</rp><rt>nikṛntani</rt><rp>)</rp></ruby>. _(After that,)_ <ruby>"bodhani"<rp> (</rp><rt>bodhani</rt><rp>)</rp></ruby> in Vocative case _(along with)_ <ruby>"śivasadbhāvajanani"<rp> (</rp><rt>śiva-sadbhāva-janani ca</rt><rp>)</rp></ruby>. <ruby>That<rp> (</rp><rt>tad</rt><rp>)</rp></ruby> <ruby>quintet of words<rp> (</rp><rt>pada-pañcakam</rt><rp>)</rp></ruby> _(is constituted by)_ five, eight, nine, three _(and)_ <ruby>eight syllables, respectively<rp> (</rp><rt>pañca-aṣṭa-randhra-tri-aṣṭa-arṇa-krameṇa</rt><rp>)</rp></ruby> _(is)_ <ruby>this<rp> (</rp><rt>iyam</rt><rp>)</rp></ruby> <ruby>auspicious<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-shiva" class="pv-gl">śivā</a></rt><rp>)</rp></ruby> _(and)_ <ruby>giver of Liberation<rp> (</rp><rt>mokṣa-dā</rt><rp>)</rp></ruby> <ruby>fifty-syllabled<rp> (</rp><rt>kha-pañca-arṇā</rt><rp>)</rp></ruby> <ruby>Vidyā of the Highest Brahma<rp> (</rp><rt>para-brahma-vidyā</rt><rp>)</rp></ruby>. _**(2)** <span class="pv-w">(Now the second Vidyā:)</span>_ <ruby>Anuttara and Will<rp> (</rp><rt>anuttara-icche</rt><rp>)</rp></ruby>, <ruby>and<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>the end of the "gha"<rp> (</rp><rt>gha-antaḥ</rt><rp>)</rp></ruby>, along <ruby>with the excellent/beautiful thirteenth vowel<rp> (</rp><rt>sa-trayodaśa-su-svaraḥ</rt><rp>)</rp></ruby>. At the end (ante tu) <ruby>of this triad of letters<rp> (</rp><rt>asya varṇa-trayasya</rt><rp>)</rp></ruby> _(there is)_ <ruby>the quartet<rp> (</rp><rt>catuṣṭayam</rt><rp>)</rp></ruby> <ruby>of Semivowels<rp> (</rp><rt>antaḥsthānām</rt><rp>)</rp></ruby>, the first _(letter)_ of the group "a" <span class="pv-note">— i.e. the vowel "a" itself —</span> <ruby>and the horse<rp> (</rp><rt>varga-ādi-aśvau</rt><rp>)</rp></ruby>, the end of the <ruby>"pa" furnished with the triangle and the Bindu<rp> (</rp><rt>tryasra-bindu-yuk-pa-antaḥ</rt><rp>)</rp></ruby>. <ruby>After this triad of letters<rp> (</rp><rt>arṇa-trayāt atas</rt><rp>)</rp></ruby>, _(comes)_ the set of seven syllables declined in Vocative case starting with <ruby>the word "mahāhāṭaka" and ending in "īśvari"<rp> (</rp><rt>mahāhāṭaka-śabda-ādyam īśvari-iti-arṇasaptakam... āmantritam</rt><rp>)</rp></ruby>. _(Next,)_ <ruby>"kṣamasva"<rp> (</rp><rt>kṣamasva iti</rt><rp>)</rp></ruby> <ruby>formed from three syllables<rp> (</rp><rt>tri-arṇam</rt><rp>)</rp></ruby>, _(together with)_ <ruby>"pāpāntakāriṇi"<rp> (</rp><rt>pāpāntakāriṇi</rt><rp>)</rp></ruby> <ruby>formed from six syllables<rp> (</rp><rt>ṣaṭ-arṇam</rt><rp>)</rp></ruby>. _(Now,)_ the word "vimohani" <ruby>with the word "pāpa" at the beginning<rp> (</rp><rt>pāpa-śabda-ādi-vimohani-padam</rt><rp>)</rp></ruby>. <ruby>Afterward<rp> (</rp><rt>tatas</rt><rp>)</rp></ruby>, <ruby>"pāpaṁ"<rp> (</rp><rt>pāpam</rt><rp>)</rp></ruby>, _(and)_ "hana dhuna" (hana dhuna) twice each (dvis dvis). <ruby>Such<rp> (</rp><rt>īdṛśam</rt><rp>)</rp></ruby> _(set of)_ words <span class="pv-note">— i.e. "pāpaṁ hana hana dhuna dhuna" —</span> <span class="pv-w">(<a href="/ksh/ta/glossary/#t-pada" class="pv-gl">padam</a>)</span> <ruby>consists of ten syllables<rp> (</rp><rt>daśa-arṇam</rt><rp>)</rp></ruby>. _(Next,)_ <ruby>there is<rp> (</rp><rt>syāt</rt><rp>)</rp></ruby> <ruby>"rudraśaktivaśāt"<rp> (</rp><rt>rudra-śakti-vaśāt iti</rt><rp>)</rp></ruby>, <ruby>which contains six letters<rp> (</rp><rt>ṣaṭ-arṇam</rt><rp>)</rp></ruby> _(and)_ <ruby>is declined in Ablative case<rp> (</rp><rt>pañcamī-antam</rt><rp>)</rp></ruby>. <ruby>After that<rp> (</rp><rt>tatas</rt><rp>)</rp></ruby>, <ruby>a single syllable<rp> (</rp><rt>eka-akṣaram... tad</rt><rp>)</rp></ruby> <ruby>which is said to be<rp> (</rp><rt>kīrtitam</rt><rp>)</rp></ruby> <ruby>the Brahma of emission<rp> (</rp><rt>visarga-brahma</rt><rp>)</rp></ruby>, <ruby>together with a letter "ta" without its vowels<rp> (</rp><rt>tad-anacka-ta-kāreṇa saha</rt><rp>)</rp></ruby>, <ruby>which he should read<rp> (</rp><rt>paṭhet</rt><rp>)</rp></ruby> <ruby>as being one<rp> (</rp><rt>ekībhāvatas</rt><rp>)</rp></ruby>. <ruby>This<rp> (</rp><rt>iyam</rt><rp>)</rp></ruby> <ruby>forty-nine-syllabled<rp> (</rp><rt>randhra-abdhi-varṇā</rt><rp>)</rp></ruby> <ruby>Vidyā<rp> (</rp><rt>vidyā</rt><rp>)</rp></ruby> <ruby>is said to be<rp> (</rp><rt>kīrtitā</rt><rp>)</rp></ruby> <ruby>"the Vidyā of initiation"<rp> (</rp><rt>dīkṣā-vidyā iti</rt><rp>)</rp></ruby>. _**(3)**_ _(Finally the third Vidyā:)_ <ruby>The syllable of Māyā<rp> (</rp><rt>māyā-arṇam</rt><rp>)</rp></ruby> <ruby>plus<rp> (</rp><rt>ca</rt><rp>)</rp></ruby> <ruby>a triad of words<rp> (</rp><rt>pada-trayam</rt><rp>)</rp></ruby> <ruby>containing eight syllables<rp> (</rp><rt>aṣṭa-arṇam</rt><rp>)</rp></ruby> —i.e. "pare brahme caturvidye" (pare brahme caturvidye)—, <ruby>and<rp> (</rp><rt>atha</rt><rp>)</rp></ruby> _(a word)_ <ruby>containing five syllables<rp> (</rp><rt>pañca-arṇam</rt><rp>)</rp></ruby> <ruby>called "yogadhāriṇi"<rp> (</rp><rt>yogadhāriṇi-sañjñitam</rt><rp>)</rp></ruby>. _(After that,)_ <ruby>a triad of words<rp> (</rp><rt>pada-trayam</rt><rp>)</rp></ruby> <ruby>ending in "e"<rp> (</rp><rt>e-kāra-antam</rt><rp>)</rp></ruby>, <ruby>declined in Vocative case<rp> (</rp><rt>bodhana-stham</rt><rp>)</rp></ruby> _(and)_ <ruby>said to contain ten syllables<rp> (</rp><rt>daśa-arṇam parikīrtitam</rt><rp>)</rp></ruby> — viz. <ruby>"ātma antarātma paramātma"<rp> (</rp><rt>ātma-antarātma-paramātma-rūpam ca</rt><rp>)</rp></ruby>—. <ruby>"Rudraśakti"<rp> (</rp><rt>rudraśakti iti</rt><rp>)</rp></ruby> <ruby>contains four syllables<rp> (</rp><rt>veda-arṇam syāt</rt><rp>)</rp></ruby>. <ruby>Then<rp> (</rp><rt>atha</rt><rp>)</rp></ruby>, _(there is)_ <ruby>this<rp> (</rp><rt>eṣā</rt><rp>)</rp></ruby> set of four words <span class="pv-note">— I see "five", but maybe Abhinavagupta is not counting "me" as a word, who knows —</span> <span class="pv-w">(catuṣpadī)</span> <ruby>containing twelve syllables<rp> (</rp><rt>dvādaśa-arṇā</rt><rp>)</rp></ruby> —i.e. <ruby>"rudradayite" and "me pāpaṁ daha daha"<rp> (</rp><rt>rudradayite atha me... pāpam daha daha iti</rt><rp>)</rp></ruby>. _(Next,)_ <ruby>the pair<rp> (</rp><rt>yugmam</rt><rp>)</rp></ruby> <ruby>"saumye sadāśive"<rp> (</rp><rt>saumye sadāśive</rt><rp>)</rp></ruby> <ruby>containing six syllables<rp> (</rp><rt>ṣaṭkam</rt><rp>)</rp></ruby>. _(And at the end come three words)_ <ruby>containing four syllables and a half<rp> (</rp><rt>sa-ardha-varṇa.catuṣkam tad</rt><rp>)</rp></ruby> —viz. Bindu, arrow and svāhā" <span class="pv-note">— the text reads "sāvahā", which really is "svāhā" as Jayaratha teaches in his famous commentary —</span> <span class="pv-w">(bindu-iṣu-sāvahā)</span>—. <ruby>Thus<rp> (</rp><rt>iti</rt><rp>)</rp></ruby>, <ruby>this very<rp> (</rp><rt>eṣā... sā</rt><rp>)</rp></ruby> <ruby>Vidyā<rp> (</rp><rt>vidyā</rt><rp>)</rp></ruby> removing _(the faults for not following)_ <ruby>samaya-s or rules<rp> (</rp><rt>samaya-apahā</rt><rp>)</rp></ruby> _(and)_ containing <ruby>a number of fifty and a half syllables<rp> (</rp><rt>sa-ardha-arṇa-kha-śara-saṅkhyā</rt><rp>)</rp></ruby> <ruby>belongs to the Supreme Mistress/Goddess<rp> (</rp><rt>pārama-īśvarī</rt><rp>)</rp></ruby>.</span></p>
+
+<p class="ta-tr" id="t30.108-2" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.108-2">·</a><span class="ta-body"><ruby>Glorious Bhūtirāja<rp> (</rp><rt>śrīmat-bhūtirājaḥ</rt><rp>)</rp></ruby>, <ruby>who<rp> (</rp><rt>yaḥ</rt><rp>)</rp></ruby> _(was)_ <ruby>the venerable Śrīkaṇṭha<rp> (</rp><rt>śīmāt-śrīkaṇṭhaḥ</rt><rp>)</rp></ruby> <ruby>in person<rp> (</rp><rt>sākṣāt</rt><rp>)</rp></ruby> having taken possession of <span class="pv-note">— lit. he took possession of —</span> <span class="pv-w">(abhajat)</span> <ruby>a human body<rp> (</rp><rt>mānuṣīm tanum</rt><rp>)</rp></ruby>, <ruby>described<rp> (</rp><rt>nyarūpayat</rt><rp>)</rp></ruby> <ruby>this<rp> (</rp><rt>etad</rt><rp>)</rp></ruby> <ruby>triad of Vidyā-s<rp> (</rp><rt>vidyā-trayam</rt><rp>)</rp></ruby>.</span></p>
+
+<p class="ta-tr" id="t30.108-3" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.108-3">·</a><span class="ta-body">Virility _(of the Mantra-s)_ <span class="pv-w">(vīryam)</span> <ruby>has been mentioned<rp> (</rp><rt>uktam</rt><rp>)</rp></ruby> <ruby>here<rp> (</rp><rt>atra</rt><rp>)</rp></ruby> <ruby>previously<rp> (</rp><rt>purā eva</rt><rp>)</rp></ruby>. <ruby>The Guru<rp> (</rp><rt><a href="/ksh/ta/glossary/#t-guru" class="pv-gl">guruḥ</a></rt><rp>)</rp></ruby> <ruby>should practice/proceed<rp> (</rp><rt>anusaret</rt><rp>)</rp></ruby> <ruby>everywhere<rp> (</rp><rt>sarvatra</rt><rp>)</rp></ruby> according to the goal, seed, penetration, inner utterance, etc. _(of the Mantra-s)_ <span class="pv-w">(artha-bīja-praveśa-antar-uccāra-ādi-anusāratas)</span>. <ruby>Therefore<rp> (</rp><rt>tad</rt><rp>)</rp></ruby>, <ruby>there is nothing<rp> (</rp><rt>na hi... kiñcana api asti</rt><rp>)</rp></ruby> <ruby>which<rp> (</rp><rt>yad</rt><rp>)</rp></ruby> <ruby>has not been described<rp> (</rp><rt>na nirūpitam</rt><rp>)</rp></ruby> <ruby>before<rp> (</rp><rt>purā</rt><rp>)</rp></ruby>. I <span class="pv-note">— lit. we —</span> <ruby>do not like at all a fruitless repetition<rp> (</rp><rt>niṣphalā punar uktiḥ tu na asmabhyam jātu rocate</rt><rp>)</rp></ruby>!</span></p>
+
+<p class="ta-tr" id="t30.108-4" lang="en" markdown="1"><a class="ta-num ta-cont" href="#t30.108-4">·</a><span class="ta-body">Thus (iti evam), <ruby>the essential nature of Mantra-s, Vidyā-s, etc.<rp> (</rp><rt>mantra-vidyā-ādi-svarūpam</rt><rp>)</rp></ruby> <ruby>has been minutely described<rp> (</rp><rt>upavarṇitam</rt><rp>)</rp></ruby>||108-123||</span></p>
 
 <p class="pv-pager nosearch" markdown="1">[← Глава 29 — Rahasyacaryā](/ksh/ta/ch29/) · [Глава 31 — Maṇḍalam →](/ksh/ta/ch31/)</p>

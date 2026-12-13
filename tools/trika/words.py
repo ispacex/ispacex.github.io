@@ -529,7 +529,7 @@ def occurrences(got=None):
             if not g['nums']:
                 continue
             where = (ch, g['nums'][0])
-            for text in g['ru']:
+            for text in g['text']:
                 count(out, text, where, tables)
     return out
 

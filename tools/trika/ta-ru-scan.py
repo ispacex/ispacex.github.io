@@ -20,6 +20,11 @@
     python3 tools/trika/ta-ru-scan.py            # обойти и напечатать отчёт
     python3 tools/trika/ta-ru-scan.py --json     # то же, машинным видом
 
+Заодно качаются английские страницы тех же узлов (`ta-en-<узел>.html`): по-
+английски Габриэль перевёл все 37 глав, и build-ta.py кладёт этот перевод на
+/en/ksh/ta/ и на русские страницы глав 17–37. Узел у источника один на оба
+языка, поэтому список страниц берётся из русского оглавления.
+
 Скачанное кладётся в tools/trika/src/ и повторно не качается — сайт чужой,
 дёргать его лишний раз незачем. Для новой проверки: --refresh.
 """
@@ -119,6 +124,10 @@ def main():
         russian = m['untranslated'] == 0 and m['cyrillic'] >= RU_AT
         rows.append({'node': node, 'label': label(path, node), 'russian': russian,
                      'url': BASE + path, **m})
+
+    for node, _ in pages:
+        if node != VIVEKA:
+            fetch('/en/node/%d' % node, 'ta-en-%d.html' % node, args.refresh)
 
     done = [r for r in rows if r['russian']]
     if args.json:

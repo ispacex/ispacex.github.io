@@ -2298,4 +2298,6 @@ Guravaḥ pravicāraṇe yatastadviphalā dveṣakalaṅkahāniyācñā||1.332||
 
 <p class="ta-open pv-iast">Tantrāloke'bhinavaracite'mutra vijñānasattābhedodgāraprakaṭanapaṭāvāhnike'sminsamāptiḥ||</p>
 
+<p class="ta-tr ta-open-tr" markdown="1"><span class="ta-num"></span><span class="ta-body"><ruby>Здесь<rp> (</rp><rt>amutra</rt><rp>)</rp></ruby> <ruby>в Tantrāloka<rp> (</rp><rt>tantrāloke</rt><rp>)</rp></ruby> эта глава —написанная Абхинавагуптой—, которая <span class="pv-note">— т.е. глава —</span> явно способна отбросить <span class="pv-note">— устранить —</span> различия в отношении сущности _(различного вида)_ знаний/средств <span class="pv-w">(abhinava-racite... vijñāna-sattā-bheda-udgāra-prakaṭana-paṭau āhnike asmin)</span>, <ruby>завершена<rp> (</rp><rt>samāptiḥ</rt><rp>)</rp></ruby>||</span></p>
+
 <p class="pv-pager nosearch" markdown="1">[← Тантралока](/ksh/ta/) · [Глава 2 — Gatopāyaḥ →](/ksh/ta/ch2/)</p>

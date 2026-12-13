@@ -60,6 +60,16 @@ PAGES = {
     15: (879, 880, 881, 882), 16: (883, 884),
 }
 
+# По-английски у Габриэля переведена вся «Тантралока», все 37 глав. Узел у
+# источника один на оба языка (`/ru/node/869` и `/en/node/869` — одна и та же
+# глава), поэтому главы 1–16 стоят на тех же страницах, что и русские.
+PAGES_EN = {**PAGES, **{
+    17: (885,), 18: (886,), 19: (887,), 20: (888,), 21: (889,), 22: (890,),
+    23: (891,), 24: (892,), 25: (893,), 26: (894,), 27: (895,),
+    28: (896, 897, 898), 29: (899, 900), 30: (901,), 31: (902,), 32: (903,),
+    33: (904,), 34: (905,), 35: (906,), 36: (907,), 37: (908,),
+}}
+
 DEVA_SPAN = re.compile(r'<span[^>]*\bunicodesfont[^>]*>(.*?)</span>', re.S | re.I)
 # Номер строфы в деванагари — индийскими цифрами: «॥१६॥», «॥१६-१७॥».
 DEVA_DIGITS = '०१२३४५६७८९'
@@ -101,7 +111,35 @@ def lines(t):
     return [l for l in t.split('\n') if l.strip()]
 
 
-def parse_page(path):
+# Пометки источника о ходе его собственной работы — не перевод, хоть и стоят
+# там, где ему место: «**Untranslated yet**» висит над 16.275, переведённой
+# сразу под ним; «--it continues in the next document--» — шов между страницами
+# главы, которых здесь нет; объявления прописными («THIS CHAPTER IS FULLY
+# TRANSLATED…») — новости сайта, а не текст.
+STATUS = re.compile(r'^\**\s*(?:Untranslated yet|--\s*it continues in the next document\s*--)'
+                    r'\s*\**$', re.I)
+
+
+def is_status(t):
+    letters = re.sub(r'[^A-Za-zĀ-ſḀ-ỿ]', '', t)
+    return bool(STATUS.match(t.strip())) or (len(letters) > 20 and letters.isupper())
+
+
+def is_translation(t, lang):
+    """Абзац после строфы — перевод, а не служебная строка.
+
+    По-русски перевод узнаётся по кириллице. По-английски так нельзя: латиница
+    и у перевода, и у ссылки «top», и у подписей. Зато деванагари в переводе
+    нет, а служебные строки короткие.
+    """
+    if len(t) < 20 or is_status(t):
+        return False
+    if lang == 'ru':
+        return bool(CYR.search(t))
+    return not DEVA.search(t)
+
+
+def parse_page(path, lang='ru'):
     """Одна страница: группы строф и куски без номера (открывающая строка)."""
     html = body(open(path, encoding='utf-8', errors='replace').read())
     groups, pre, cur = [], [], None
@@ -111,7 +149,7 @@ def parse_page(path):
         if spans:
             # Новая группа. Пролётов деванагари в абзаце бывает несколько — по
             # одному на строфу; номера строф берутся из них.
-            cur = {'nums': [], 'deva': {}, 'iast': [], 'ru': []}
+            cur = {'nums': [], 'deva': {}, 'iast': [], 'text': []}
             rest = inner[:]
             for d in reversed(list(DEVA_SPAN.finditer(inner))):
                 rest = rest[:d.start()] + rest[d.end():]
@@ -139,11 +177,17 @@ def parse_page(path):
             (groups if cur['nums'] else pre).append(cur)
             continue
         t = strip_tags_keep(inner)
+        # Транслитерация обычно стоит в одном абзаце с деванагари, но изредка
+        # источник выносит её следующим абзацем (английская 29.36–39). Абзац,
+        # пришедший к группе без транслитерации и до перевода, — она и есть.
+        if cur is not None and cur['nums'] and not cur['iast'] and not cur['text']:
+            cur['iast'] = lines(t)
+            continue
         # Перевод — абзац с кириллицей после строфы. Вступление к главе стоит
         # до первой строфы и сюда не попадает; «в начало» и подписи к разделам
         # отсеиваются длиной.
-        if cur is not None and CYR.search(t) and len(t) >= 20:
-            cur['ru'].append(t)
+        if cur is not None and is_translation(t, lang):
+            cur['text'].append(t)
     return groups, pre
 
 
@@ -173,21 +217,21 @@ def renumber(ch, groups):
 OFF = []
 
 
-def collect(chapters=None):
+def collect(chapters=None, lang='ru'):
     """Переведённые главы: {глава: [группа, …]} по порядку строф."""
     got = {}
-    for ch, nodes in sorted(PAGES.items()):
+    for ch, nodes in sorted((PAGES if lang == 'ru' else PAGES_EN).items()):
         if chapters and ch not in chapters:
             continue
         groups, pre = [], []
         for node in nodes:
-            path = os.path.join(SRC, 'ta-ru-%d.html' % node)
+            path = os.path.join(SRC, 'ta-%s-%d.html' % (lang, node))
             if not os.path.exists(path):
                 raise SystemExit('нет %s — сперва tools/trika/ta-ru-scan.py' % path)
-            g, p = parse_page(path)
+            g, p = parse_page(path, lang)
             groups.extend(g)
             pre.extend(p)
-        OFF.extend(renumber(ch, groups))
+        OFF.extend((lang,) + o for o in renumber(ch, groups))
         got[ch] = {'groups': groups, 'pre': pre}
     return got
 
@@ -201,8 +245,8 @@ def report(got):
         seen = sorted(set(nums))
         dup = len(nums) - len(seen)
         gaps = [n for n in range(1, max(seen) + 1) if n not in set(seen)] if seen else []
-        nofit = [g['nums'] for g in groups if not g['ru']]
-        covered += sum(len(g['nums']) for g in groups if g['ru'])
+        nofit = [g['nums'] for g in groups if not g['text']]
+        covered += sum(len(g['nums']) for g in groups if g['text'])
         total += len(seen)
         empty += sum(len(g['nums']) for g in nofit)
         for g in groups:
@@ -218,8 +262,8 @@ def report(got):
     print('итого строф %d, с переводом %d, без перевода %d' % (total, covered, empty))
     print('размер группы: %s' % ', '.join('%d строф(ы) — %d' % (k, v)
                                           for k, v in sorted(sizes.items())))
-    for ch, said, want in OFF:
-        print('глава %d: подписано %s, по месту %s' % (ch, said, want))
+    for lang, ch, said, want in OFF:
+        print('%s, глава %d: подписано %s, по месту %s' % (lang, ch, said, want))
     return empty
 
 
@@ -227,8 +271,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--json', action='store_true', help='машинный вид')
     ap.add_argument('--chapter', type=int, action='append', help='только эта глава')
+    ap.add_argument('--lang', choices=('ru', 'en'), default='ru',
+                    help='какой перевод разбирать: русский (главы 1–16) или английский (все)')
     a = ap.parse_args()
-    got = collect(a.chapter)
+    got = collect(a.chapter, a.lang)
     if a.json:
         json.dump(got, sys.stdout, ensure_ascii=False)
         return 0
