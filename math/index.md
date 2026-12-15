@@ -21,8 +21,8 @@ ourselves, and the software we rely on.
 
 ## Software
 
-* [Research tools](/math/tools/) — wlr, a Wolfram Language interpreter in Rust
-  (in development), and the tools we plan to publish next
+* [Research tools](/math/tools/) — [wlr](/math/tools/wlr/), a Wolfram Language interpreter in Rust
+  built with AI agents and Kimi (in development), and the tools we plan to publish next
 * [Mistral models on research mathematics](/math/mistral/) — three case studies: reading a table
   of homotopy groups from a scan, two builtins for wlr, three Lean lemmas; every result checked
   against an independent reference, failures included
