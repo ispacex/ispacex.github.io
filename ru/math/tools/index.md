@@ -12,12 +12,15 @@ description: "Открытые программы, которые мы пише�
 
 ## Wolfram Language
 
-* **[wlr](https://gitlab.com/ispacex/wlr)** (*в разработке*) — интерпретатор
+* **[wlr](/ru/math/tools/wlr/)** (*в разработке*; [репозиторий](https://gitlab.com/ispacex/wlr),
+  [блокнот в браузере](https://wl-notebook.vercel.app)) — интерпретатор
   Wolfram Language на Rust. Работает как программа командной строки, как модуль Python
   и как WebAssembly в блокноте в браузере. Цель — те же ответы, что у Mathematica 15,
   на настоящих пакетах: пакет Н. Стрикленда о гомотопических группах сфер, KnotTheory,
   Combinatorica. В нём есть переносы Catlab.jl, AlgebraicPetri.jl и CellularSheaves.jl.
-  Лицензия — MIT или Apache-2.0.
+  Лицензия — MIT или Apache-2.0. Разрабатывается с ИИ-агентами; на странице
+  [wlr и Kimi](/ru/math/tools/wlr/) — четыре задачи ядра, реализованные Kimi Code,
+  и симуляция, написанная Kimi K3.1 Pro.
 * **[ocwl](https://gitlab.com/ispacex/ocwl)** (*экспериментальное*) — второе,
   независимое ядро Wolfram Language на OCaml 5, по общей спецификации, с нативной
   сборкой и сборкой в WebAssembly. Оба ядра проверяются одним набором тестов. Пока это

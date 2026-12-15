@@ -13,12 +13,15 @@ Software we write for our own computations and publish openly.
 
 ## Wolfram Language
 
-* **[wlr](https://gitlab.com/ispacex/wlr)** (*in development*): a Wolfram Language
+* **[wlr](/math/tools/wlr/)** (*in development*; [repository](https://gitlab.com/ispacex/wlr),
+  [browser notebook](https://wl-notebook.vercel.app)): a Wolfram Language
   interpreter in Rust. It runs as a command-line program, as a Python module, and as
   WebAssembly in a browser notebook. The aim is to give the same answers as
   Mathematica 15 on real packages, among them N. Strickland's package on the homotopy
   groups of spheres, KnotTheory and Combinatorica. It also carries ports of Catlab.jl,
   AlgebraicPetri.jl and CellularSheaves.jl. Licence: MIT or Apache-2.0.
+  Built with AI coding agents; see [wlr and Kimi](/math/tools/wlr/) for four kernel
+  tasks implemented by Kimi Code and a browser simulation written by Kimi K3.1 Pro.
 * **[ocwl](https://gitlab.com/ispacex/ocwl)** (*experimental*): a second, independent
   Wolfram Language core, written in OCaml 5 to a common specification, with native and
   WebAssembly builds. Both cores are checked against one conformance suite. For now a
