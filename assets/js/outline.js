@@ -51,6 +51,11 @@
 			   широком экране он уезжал бы от текста всё дальше. */
 			'position:fixed;top:8.5rem;left:calc(50% + 350px);width:210px;',
 			'max-height:68vh;overflow-y:auto;z-index:20;',
+			/* Непрозрачный фон цвета страницы: широкий контент, прокрученный
+			   под список, не должен просвечивать сквозь него и смешиваться
+			   со ссылками. */
+			'background:#282a36;border:1px solid #44475a;border-radius:6px;',
+			'padding:.55rem .35rem;box-sizing:border-box;',
 			'font-size:.82rem;line-height:1.35;display:none}',
 			'#page-outline .cap{font-size:.68rem;letter-spacing:.08em;',
 			'text-transform:uppercase;opacity:.45;margin:0 0 .5em .7em}',
