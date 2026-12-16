@@ -34,6 +34,24 @@
 	.wrapper h3 { font-size: 1.05rem; }
 }
 
+// Широкие таблицы с кодом (например, /math/tools/wlr/) не вылезают за колонку
+// текста и не уползают под висячий список разделов справа (#page-outline):
+// при нехватке ширины прокручиваются внутри себя (как .pv-chart), а длинные
+// кодовые токены переносятся, чтобы на десктопе таблица помещалась целиком.
+.wrapper section > table {
+	display: block;
+	max-width: 100%;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+}
+.wrapper section > table th,
+.wrapper section > table td {
+	overflow-wrap: break-word;
+}
+.wrapper section > table code {
+	overflow-wrap: anywhere;
+}
+
 // Parātrīśikāvivaraṇa (/ksh/pv/) и «Тантрасара» (/ksh/tantrasara/) — санскрит,
 // транслитерация и перевод идут подряд, поэтому их надо различать глазом, а не
 // по догадке. Зелёный — слова Абхинавагупты, красноватый — писание, которое он
