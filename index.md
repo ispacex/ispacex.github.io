@@ -29,6 +29,6 @@ The main tasks of the institute:
 * [Mathematics](/math/)
   * [Coloured metalibraries](/math/libraries/) — R. Mikhailov's lecture and our recomputation
   * [Category theory](/math/category-theory/) — where to start: books, courses, Russian translations
-  * [The D₅ problem](/d5/) — Kourovka notebook, Problem 20.84
+  * [The D₅ problem](/d5/) — Kourovka notebook, Problem 20.84 (solved by Max Marchenko); other Kourovka problems
   * [ANUPQ: a correctness audit](/gap/) — the GAP package the D₅ computations rely on
   * [Research tools](/math/tools/) — wlr, a Wolfram Language interpreter in Rust, and what comes next

@@ -2,7 +2,7 @@
 title: "Mathematics"
 lang: en
 ru: /ru/math/
-description: "The D₅ problem (Kourovka notebook, Problem 20.84), a recomputation of the coloured metalibrary, and a correctness audit of the GAP package ANUPQ."
+description: "The D₅ problem (Kourovka notebook, Problem 20.84, now solved by Max Marchenko) and other Kourovka problems, a recomputation of the coloured metalibrary, and a correctness audit of the GAP package ANUPQ."
 ---
 
 # Mathematics
@@ -17,7 +17,14 @@ ourselves, and the software we rely on.
 * [Category theory](/math/category-theory/) — where to start and where to go next:
   sites, papers, books from easy to hard, courses and video lectures
 * [The D₅ problem](/d5/) — is D₅(G) ⊆ γ₄(G) for every group
-  (Kourovka notebook, Problem 20.84)? What is proved and what is computed, coverage maps, the paper draft
+  (Kourovka notebook, Problem 20.84)? **Solved: yes.** The solution was found by Max Marchenko,
+  with a full Lean 4 formalization ([github.com/madoka-wizard/fifth-dimension-subgroup](https://github.com/madoka-wizard/fifth-dimension-subgroup));
+  another proof is due to A. Tursunbaev ([arXiv:2612.21283](https://arxiv.org/abs/2612.21283)).
+  Our partial results (order up to 2¹² settled), coverage maps and the archived paper draft stay on the site
+* [Open questions in group theory](/d5/open.html) — what we work on now, after Problem 20.84:
+  dimension subgroups of metabelian groups and related questions, with a new paper draft
+* [The Kourovka notebook: who solved what, and how](/d5/kourovka.html) — every problem of the notebook
+  with its status, recent solutions first, including solutions found with AI
 
 ## Software
 
