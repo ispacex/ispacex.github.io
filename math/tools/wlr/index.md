@@ -93,3 +93,59 @@ blocks of a ~3,600-line Lean 4 formalization
 ([group-dimension#48](https://github.com/ispacex/group-dimension/pull/48)).
 Kimi Code also serves as an independent adversarial reviewer (checklist 703):
 on M′ it caught a subtle indexing slip in the paper draft before merge.
+
+## Prospects
+
+What we plan next. These are plans, not features: each item says what already works
+and what does not exist yet.
+
+### GPU kernels
+
+A cloud kernel on a machine with a GPU could hand large numerical work to it.
+**No wlr computation runs on a GPU yet.** The groundwork is in place: a common
+interface for accelerators, the points in the linear algebra code where a device can
+take over, a CUDA build that falls back to the processor when there is no device, and
+a cost estimate that compares the two before a cell runs.
+
+The next stages:
+
+1. **Dense linear algebra** (`Dot`, `LinearSolve`, `Inverse`, `SingularValueDecomposition`)
+   through NVIDIA's cuBLAS and cuSOLVER. For matrices of about 1,000 rows and more we
+   expect 5–15× over a good multithreaded CPU on a data-centre card. This is an estimate
+   from published benchmarks, not a measurement of ours.
+2. **Sparse systems** from about a million unknowns: direct and iterative solvers on
+   the device.
+3. **Many small problems at once:** ensembles of `NDSolve` runs and Monte Carlo over
+   functions built with `Compile`.
+4. **Routing:** the cloud sends a cell to a GPU only when that is clearly faster, and the
+   result says which device computed it.
+
+Symbolic algebra, exact and arbitrary-precision arithmetic stay on the CPU: a GPU does
+not help there. The CPU path also remains the reference that every GPU answer is
+checked against, within stated tolerances.
+
+### OCaml kernel
+
+[ocwl](https://gitlab.com/ispacex/ocwl) is a second, independent core of the language,
+written in OCaml 5 and built both natively and for WebAssembly. It is experimental. Two
+implementations of one specification check each other: where they disagree, either a
+kernel or the specification is wrong.
+
+On 11 December 2026 ocwl passed 1,315 of the 3,828 portable conformance cases (34%), and
+800 of 852 (94%) in the area of the language itself: evaluation, patterns, scoping. In the
+first measurements, a day earlier, its browser build was about 106 KB compressed against
+2.1 MB for wlr, which covers far more, and it ran four of five small symbolic benchmarks
+about 2–3 times faster natively.
+
+The next steps are lists and associations, strings and number theory, and then the same
+protocol as wlr's, so that the cloud and the browser notebook can run either kernel. We do
+not aim to repeat all of wlr in OCaml: calculus, equation solving and graphics are the
+bulk of wlr's code, and wlr remains the main kernel.
+
+### Rattle and formal verification
+
+Tests compare answers; a proof covers every input. We are studying which small,
+precisely specified parts of wlr, such as modular arithmetic, can be formally verified, and
+whether [Rattle](https://github.com/anthropics/rattle), Anthropic's research language with
+machine-checked proofs, has a place there. We will add the conclusions here when the study
+is finished.
