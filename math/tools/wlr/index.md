@@ -144,8 +144,19 @@ bulk of wlr's code, and wlr remains the main kernel.
 
 ### Rattle and formal verification
 
-Tests compare answers; a proof covers every input. We are studying which small,
-precisely specified parts of wlr, such as modular arithmetic, can be formally verified, and
-whether [Rattle](https://github.com/anthropics/rattle), Anthropic's research language with
-machine-checked proofs, has a place there. We will add the conclusions here when the study
-is finished.
+Tests compare answers; a proof covers every input. In December 2026 we studied which parts
+of wlr could be formally verified, and whether
+[Rattle](https://github.com/anthropics/rattle), Anthropic's research language with
+machine-checked proofs, has a place there.
+
+- **Rattle: not for now.** It compiles only for x86-64 Linux, while wlr also runs in the
+  browser, and its guarantees do not extend to code called from another language, which is
+  how wlr would use it. We will look again if that changes. These conclusions come from
+  its documentation and source code; we have not built a program in it.
+- **Verification without a rewrite.** Tools that work on Rust itself fit better. In the
+  study [Verus](https://github.com/verus-lang/verus) proved copies of our modular
+  multiplication and exponentiation, and [Kani](https://github.com/model-checking/kani)
+  checked properties of small models. The next step is Kani on the code that reads
+  outside data, where the input cannot be trusted.
+- **The limits.** Most of wlr's past bugs are answers that differ from Mathematica's. A
+  proof does not find those, so comparison tests remain the main check.
