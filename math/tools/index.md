@@ -34,6 +34,8 @@ Software we write for our own computations and publish openly.
 
 ## Audits
 
+* [Wolfram Language 15: a correctness audit](/math/wolfram/): thirteen defects found while
+  checking wlr against Mathematica, each with a reproducer and an independent right answer.
 * [ANUPQ: a correctness audit](/gap/): the GAP package for p-groups that the D₅
   computations rely on. It has nine defects, each with a reproducer, and the fixes
   proposed upstream.
