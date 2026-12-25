@@ -33,7 +33,7 @@ ourselves, and the software we rely on.
 * [Mistral models on research mathematics](/math/mistral/) — three case studies: reading a table
   of homotopy groups from a scan, two builtins for wlr, three Lean lemmas; every result checked
   against an independent reference, failures included
-* [Wolfram Language 15: a correctness audit](/math/wolfram/) — thirteen defects of Mathematica 15,
+* [Wolfram Language 15: a correctness audit](/math/wolfram/) — fourteen defects of Mathematica 15,
   among them wrong values without a message, with a reproducer each
 * [ANUPQ: a correctness audit](/gap/) — the GAP package for p-groups
   (`PqDescendants`, `PqPCover`, `PqStandardPresentation`) that the D₅ computations rely on:

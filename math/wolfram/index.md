@@ -2,17 +2,17 @@
 title: "Wolfram Language 15: a correctness audit"
 lang: en
 ru: /ru/math/wolfram/
-description: "Thirteen defects of Mathematica 15.0.0 with a reproducer each: wrong values of Gamma, Beta and ComplexExpand without a message, a boundary-value problem without a solution that gets one, missing eigenvalues, a computation that no time limit stops."
+description: "Fourteen defects of Mathematica 15.0.0 with a reproducer each: wrong values of Gamma, Beta and ComplexExpand without a message, a boundary-value problem without a solution that gets one, missing eigenvalues, a computation that no time limit stops."
 ---
 
 # Wolfram Language 15: a correctness audit
 
 [Mathematics](/math/) · [Research tools](/math/tools/) · [Back to main page](/)
 
-*19 December 2026.* We found thirteen defects in the Wolfram Language while checking
+*19 December 2026; number 14 added on 26 December.* We found fourteen defects in the Wolfram Language while checking
 [wlr](/math/tools/wlr/), our own interpreter of the language, against it. Six give a wrong
 result with no message. Four give a wrong result with a message that does not say so or
-names another cause. One is a computation that does not obey a time limit, and two are places
+names another cause. One is a computation that does not obey a time limit, and three are places
 where the system contradicts itself.
 
 Each one was run again for this page in a fresh kernel, and each is compared with something
@@ -34,6 +34,7 @@ that does not depend on our program. All the inputs are in one script,
 | [11](#f11) | `N[Beta[...]]` | ignores `TimeConstrained`, memory grows | none |
 | [12](#f12) | `Sort`, `Union` | the result depends on the input order | none |
 | [13](#f13) | `InterpolatingFunction` | the same call gives another kind of number | none |
+| [14](#f14) | `CovarianceFunction` | wrong at a single lag, right in a list of lags | none |
 
 ## Wrong result, no message
 
@@ -201,6 +202,20 @@ r[0.5]                       0.60653065954606125400854802108...
 The first call returns a machine number. After two calls with exact and high-precision arguments the
 same call returns a number with 29 digits. The values agree; the type of the result does not.
 
+### 14. A covariance that depends on how it is asked for {#f14}
+
+The process X<sub>t</sub> = ½ X<sub>t−1</sub> + e<sub>t</sub> with noise of variance 1 is
+`ARProcess[{1/2}, 1]`. Its covariance at lag h is (4/3)·2<sup>−|h|</sup>, since each step halves it.
+`CovarianceFunction` gives this for a list of lags and for a symbolic lag, but not for a single number:
+
+| lag | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| `CovarianceFunction[p, {0, 4}]` | 4/3 | 2/3 | 1/3 | 1/6 | 1/12 |
+| `CovarianceFunction[p, h]`, one number at a time | 4/3 | 7/6 | 7/12 | 5/12 | 7/48 |
+
+`CorrelationFunction[p, 1]` is 7/8 in place of 1/2 for the same reason, and `ARMAProcess` is affected
+too: `ARMAProcess[{1/2}, {1/3}, 1]` at lag 2 gives 31/27 alone and 35/54 in a list.
+
 ## How we checked
 
 * **Fresh kernel.** Every input was run in a new kernel, so no result depends on an earlier one.
@@ -215,7 +230,7 @@ closed, so this page describes behaviour and only guesses at causes. Some of the
 known to the developers already.
 
 **Environment.** Wolfram Language 15.0.0 for Mac OS X ARM (64-bit), 26 May 2026; runs of
-19 December 2026.
+19 December 2026, number 14 of 26 December 2026.
 
 **To repeat it.** `wolframscript -file findings.wls 3` runs one finding. Number 11 does not stop by
 itself, so watch its memory.
