@@ -102,5 +102,14 @@ finding["13"] := Module[{t, y, r, a, b},
   show["r[0.5]", a];
   show["r[0.5] again, after r[1/3] and r[N[1/2, 30]]", b]];
 
+finding["14"] := Module[{h, p = ARProcess[{1/2}, 1], q = ARMAProcess[{1/2}, {1/3}, 1]},
+  show["covariance at the lags 0 to 4, as a list", Normal[CovarianceFunction[p, {0, 4}]["Values"]]];
+  show["   at a symbolic lag", CovarianceFunction[p, h]];
+  show["   one lag at a time", Table[CovarianceFunction[p, k], {k, 0, 4}]];
+  show["CorrelationFunction[p, 1], must be 1/2", CorrelationFunction[p, 1]];
+  show["ARMA process at lag 2, in a list and alone",
+   {Normal[CovarianceFunction[q, {0, 2}]["Values"]][[3]], CovarianceFunction[q, 2]}];
+  show["messages", $MessageList]];
+
 Print[$Version];
 Scan[finding, Select[Rest[$ScriptCommandLine], StringMatchQ[#, DigitCharacter ..] &]];
